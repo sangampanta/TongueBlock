@@ -1,0 +1,1803 @@
+{
+ "insights": {
+  "et_allative_lle": {
+   "grammar": "Yönlük halı (-lle) faydalananı və ya dolayı tamamlığı bildirir („kiməsə / kimin üçün\"); bunun qarşısında üstündəlik halı (mul, sul, tal) sahibliyi bildirir („məndə var\").",
+   "child": "Hədiyyə etiketi: Eston dili əvəzliklərə hədiyyə etiketi kimi „-lle\" yapışdırır: „mulle\" (mənə, mənim üçün). Azərbaycan dilindəki *-a/-ə* yönlük halı kimi. Qucaq qaydası ilə müqayisə edin: „mul on\" (məndə var).",
+   "text": "Müəllim məsləhəti: Eston dilində hədiyyə etiketi. Hər iki halı müqayisə edin: mulle (mənə, mənim üçün) və mul on (məndə var). Həmçinin sulle (sənə) və sul on (səndə var).",
+   "examples": [
+    {
+     "target": "mulle",
+     "pron": "MUL-le",
+     "en": "mənə / mənim üçün (mənə tərəf hədiyyə etiketi)"
+    },
+    {
+     "target": "mul on",
+     "pron": "mul on",
+     "en": "məndə var (qucağımdadır)"
+    },
+    {
+     "target": "sulle",
+     "pron": "SUL-le",
+     "en": "sənə / sənin üçün"
+    },
+    {
+     "target": "sul on",
+     "pron": "sul on",
+     "en": "səndə var"
+    },
+    {
+     "target": "talle",
+     "pron": "TAL-le",
+     "en": "ona / onun üçün"
+    },
+    {
+     "target": "tal on",
+     "pron": "tal on",
+     "en": "onda var"
+    },
+    {
+     "target": "See on mulle võimalik.",
+     "pron": "see on MUL-le VIY-ma-lik.",
+     "en": "Bu, mənim üçün mümkündür."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində hədiyyə etiketi.",
+     "lang": "az"
+    },
+    {
+     "text": "Əvəzliyə yapışan `-lle` kiməsə, kimin üçünsə deməkdir — bizim *mənə* kimi. Müqayisə edin, mənə:",
+     "lang": "az"
+    },
+    {
+     "text": "mulle,",
+     "lang": "et"
+    },
+    {
+     "text": "məndə var isə:",
+     "lang": "az"
+    },
+    {
+     "text": "mul on.",
+     "lang": "et"
+    },
+    {
+     "text": "Sənə:",
+     "lang": "az"
+    },
+    {
+     "text": "sulle,",
+     "lang": "et"
+    },
+    {
+     "text": "səndə var:",
+     "lang": "az"
+    },
+    {
+     "text": "sul on.",
+     "lang": "et"
+    },
+    {
+     "text": "Deməli, bu, mənim üçün mümkündür:",
+     "lang": "az"
+    },
+    {
+     "text": "See on mulle võimalik.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_adessive_possession": {
+   "grammar": "Eston dilində sahiblik üstündəlik halı (mul, sul, tal) + 3-cü şəxs təkdə „on\" feli ilə ifadə olunur; bunun qarşısında yönlük halı (-lle) istiqamət bildirir.",
+   "child": "Qucaq qaydası: Eston dili „Mul on\" deyir — hərfən „məndə var\". Azərbaycan dilindəki *məndə kitab var* quruluşunun eynisidir! Hədiyyə etiketi ilə müqayisə edin: „mulle\" (mənə).",
+   "text": "Müəllim məsləhəti: Eston dilində „sahib olmaq\" feli yoxdur, sahiblik Azərbaycan dilindəki kimi „məndə var\" ilə deyilir. Müqayisə edin: Mul on (məndə var) və mulle (mənə). Həmçinin Sul on (səndə var) və sulle (sənə).",
+   "examples": [
+    {
+     "target": "Mul on",
+     "pron": "mul on",
+     "en": "Məndə var (qucağımdadır)"
+    },
+    {
+     "target": "mulle",
+     "pron": "MUL-le",
+     "en": "mənə / mənim üçün"
+    },
+    {
+     "target": "Sul on",
+     "pron": "sul on",
+     "en": "Səndə var"
+    },
+    {
+     "target": "sulle",
+     "pron": "SUL-le",
+     "en": "sənə / sənin üçün"
+    },
+    {
+     "target": "Tal on",
+     "pron": "tal on",
+     "en": "Onda var"
+    },
+    {
+     "target": "talle",
+     "pron": "TAL-le",
+     "en": "ona / onun üçün"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində sahiblik.",
+     "lang": "az"
+    },
+    {
+     "text": "Eston dilində ayrıca „sahib olmaq\" feli yoxdur; bizim kimi *məndə var* deyilir. Məndə var:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul on,",
+     "lang": "et"
+    },
+    {
+     "text": "mənə isə:",
+     "lang": "az"
+    },
+    {
+     "text": "mulle.",
+     "lang": "et"
+    },
+    {
+     "text": "Səndə var:",
+     "lang": "az"
+    },
+    {
+     "text": "Sul on,",
+     "lang": "et"
+    },
+    {
+     "text": "sənə isə:",
+     "lang": "az"
+    },
+    {
+     "text": "sulle.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_neg_possession_partitive": {
+   "grammar": "Varlıq və sahiblik cümlələrində təsdiqdə mübtəda adlıq halda olur (see, raamat), inkarda isə yoxluğu, sıfır miqdarı göstərmək üçün mütləq hissə halına keçir (seda, raamatut, aega).",
+   "child": "İtən əşya qaydası: Əşya əlinizdədirsə, sadə „see\" və ya əsas sözü işlədin! Amma onun olmadığını deyəndə əlinizdə sıfır var, ona görə söz „seda\" və ya „-t\" formasına keçir. Müqayisə edin: „Mul on see\" — „Mul ei ole seda\"; „Mul on aega\" — „Mul ei ole aega\"; „Mul on raamat\" — „Mul ei ole raamatut\".",
+   "text": "Müəllim məsləhəti: Eston dilində itən əşya qaydası. Müqayisə edin: Mul on see (o məndədir) və Mul ei ole seda (o məndə yoxdur). Mul on aega (vaxtım var) və Mul ei ole aega (vaxtım yoxdur). Mul on raamat (kitabım var) və Mul ei ole raamatut (kitabım yoxdur).",
+   "examples": [
+    {
+     "target": "Mul on see.",
+     "pron": "mul on see.",
+     "en": "O məndədir (əldə var → see)."
+    },
+    {
+     "target": "Mul ei ole seda.",
+     "pron": "mul ey O-le SE-da.",
+     "en": "O məndə yoxdur (əldə sıfır → seda)."
+    },
+    {
+     "target": "Mul on aega.",
+     "pron": "mul on AE-qa.",
+     "en": "Vaxtım var."
+    },
+    {
+     "target": "Mul ei ole aega.",
+     "pron": "mul ey O-le AE-qa.",
+     "en": "Vaxtım yoxdur (sıfır vaxt → aega)."
+    },
+    {
+     "target": "Mul on raamat.",
+     "pron": "mul on RAA-mat.",
+     "en": "Kitabım var (sadə əsas söz: raamat)."
+    },
+    {
+     "target": "Mul ei ole raamatut.",
+     "pron": "mul ey O-le RAA-ma-tut.",
+     "en": "Kitabım yoxdur (itən əşya → raamatut)."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində itən əşya qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Əşya əlinizdədirsə, sadə `see` sözünü işlədirsiniz. Olmadığını deyəndə isə əlinizdə sıfır var, ona görə söz `seda` olur, ya da sona `-t` gəlir.",
+     "lang": "az"
+    },
+    {
+     "text": "Müqayisə edin, o məndədir:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul on see.",
+     "lang": "et"
+    },
+    {
+     "text": "O məndə yoxdur:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul ei ole seda.",
+     "lang": "et"
+    },
+    {
+     "text": "İndi vaxt, vaxtım var:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul on aega.",
+     "lang": "et"
+    },
+    {
+     "text": "Vaxtım yoxdur:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul ei ole aega.",
+     "lang": "et"
+    },
+    {
+     "text": "Kitabla da belədir, kitabım var:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul on raamat.",
+     "lang": "et"
+    },
+    {
+     "text": "Kitabım yoxdur:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul ei ole raamatut.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_negation_ei": {
+   "grammar": "Eston dilində inkar dəyişməyən „ei\" inkar ədatı və ardınca felin inkar kökü ilə düzəlir; bunun qarşısında təsdiqdə fel şəxsə görə dəyişir.",
+   "child": "Asan „yox\" qaydası: Eston dilindəki „ei\" çox asandır və heç vaxt paltarını dəyişmir! Müqayisə edin: „Ma tean\" (bilirəm) — „Ma ei tea\" (bilmirəm); „Ma saan\" (bacarıram) — „Ma ei saa\" (bacarmıram).",
+   "text": "Müəllim məsləhəti: Asan „yox\" qaydası. Müqayisə edin: Ma tean (bilirəm) və Ma ei tea (bilmirəm). Ma saan (bacarıram) və Ma ei saa (bacarmıram). Me tahame (istəyirik) və Me ei taha (istəmirik).",
+   "examples": [
+    {
+     "target": "Ma tean.",
+     "pron": "ma tean.",
+     "en": "Bilirəm. (təsdiq)"
+    },
+    {
+     "target": "Ma ei tea.",
+     "pron": "ma ey tea.",
+     "en": "Bilmirəm. (sadə kökdən əvvəl asan „ei\")"
+    },
+    {
+     "target": "Ma saan.",
+     "pron": "ma saan.",
+     "en": "Bacarıram. (təsdiq)"
+    },
+    {
+     "target": "Ma ei saa.",
+     "pron": "ma ey saa.",
+     "en": "Bacarmıram. (sadə kökdən əvvəl asan „ei\")"
+    },
+    {
+     "target": "Me tahame.",
+     "pron": "me TA-ha-me.",
+     "en": "İstəyirik. (təsdiq)"
+    },
+    {
+     "target": "Me ei taha.",
+     "pron": "me ey TA-ha.",
+     "en": "İstəmirik."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində asan „yox\" qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Eston dilindəki `ei` şəxsə görə heç vaxt dəyişmir — bir kiçik söz altı işin hamısını görür. Müqayisə edin, bilirəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma tean,",
+     "lang": "et"
+    },
+    {
+     "text": "bilmirəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ei tea.",
+     "lang": "et"
+    },
+    {
+     "text": "Bacarıram:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma saan,",
+     "lang": "et"
+    },
+    {
+     "text": "bacarmıram:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ei saa.",
+     "lang": "et"
+    },
+    {
+     "text": "İstəyirik:",
+     "lang": "az"
+    },
+    {
+     "text": "Me tahame,",
+     "lang": "et"
+    },
+    {
+     "text": "istəmirik:",
+     "lang": "az"
+    },
+    {
+     "text": "Me ei taha.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_question_kas": {
+   "grammar": "Bəli/xeyr sualları cümlənin əvvəlində duran dəyişməz „kas\" sual ədatı ilə qurulur; adi nəqli cümlə ilə müqayisədə yalnız bu ədat əlavə olunur.",
+   "child": "Sual çubuğu: Adi cümlənin lap əvvəlinə „Kas\" qoyun — cümlə suala çevrilir! Azərbaycan dilindəki *-mı/-mi* sual ədatı kimidir, sadəcə sonda yox, əvvəldə durur. Müqayisə edin: „See on võimalik.\" (Bu, mümkündür.) — „Kas see on võimalik?\" (Bu, mümkündürmü?).",
+   "text": "Müəllim məsləhəti: Eston dilində istənilən cümləni bəli/xeyr sualına çevirmək üçün əvvəlinə Kas qoyun. Müqayisə edin: See on võimalik (bu, mümkündür) və Kas see on võimalik? (bu, mümkündürmü?). Sa tead (bilirsən) və Kas sa tead? (bilirsənmi?).",
+   "examples": [
+    {
+     "target": "See on võimalik.",
+     "pron": "see on VIY-ma-lik.",
+     "en": "Bu, mümkündür. (nəqli cümlə)"
+    },
+    {
+     "target": "Kas see on võimalik?",
+     "pron": "kas see on VIY-ma-lik?",
+     "en": "Bu, mümkündürmü? (önündə „Kas\" çubuğu)"
+    },
+    {
+     "target": "Sa tead.",
+     "pron": "sa tead.",
+     "en": "Bilirsən. (nəqli cümlə)"
+    },
+    {
+     "target": "Kas sa tead?",
+     "pron": "kas sa tead?",
+     "en": "Bilirsənmi? (önündə „Kas\" çubuğu)"
+    },
+    {
+     "target": "Teil on aega.",
+     "pron": "teyl on AE-qa.",
+     "en": "Vaxtınız var. (nəqli cümlə)"
+    },
+    {
+     "target": "Kas teil on aega?",
+     "pron": "kas teyl on AE-qa?",
+     "en": "Vaxtınız varmı? (önündə „Kas\" çubuğu)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində sual çubuğu.",
+     "lang": "az"
+    },
+    {
+     "text": "Cümləni bəli-xeyr sualına çevirmək üçün lap əvvəlinə `Kas` sözünü qoyun — bizim *-mı* ədatı kimi, amma əvvəldə. Bu, mümkündür:",
+     "lang": "az"
+    },
+    {
+     "text": "See on võimalik,",
+     "lang": "et"
+    },
+    {
+     "text": "bu, mümkündürmü?",
+     "lang": "az"
+    },
+    {
+     "text": "Kas see on võimalik?",
+     "lang": "et"
+    },
+    {
+     "text": "Bilirsən:",
+     "lang": "az"
+    },
+    {
+     "text": "Sa tead,",
+     "lang": "et"
+    },
+    {
+     "text": "bilirsənmi?",
+     "lang": "az"
+    },
+    {
+     "text": "Kas sa tead?",
+     "lang": "et"
+    },
+    {
+     "text": "Vaxtınız var:",
+     "lang": "az"
+    },
+    {
+     "text": "Teil on aega,",
+     "lang": "et"
+    },
+    {
+     "text": "vaxtınız varmı?",
+     "lang": "az"
+    },
+    {
+     "text": "Kas teil on aega?",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_predicative_nom": {
+   "grammar": "Eston dilində „See on\"-dan sonra gələn xəbər sifətləri adlıq halda, təkdə qalır: bağlayıcı feldən sonra lüğət forması saxlanılır və hissə halı sonluğu əlavə olunmur.",
+   "child": "Sadə sifət bonusu: „võimalik\" (mümkün) və „vajalik\" (lazım) kimi sözlər „See on\"-dan sonra sadə lüğət paltarında qalır! Müqayisə edin: „See on võimalik.\" (Bu, mümkündür) və „See ei ole võimalik.\" (Bu, mümkün deyil) — sifət heç dəyişmir.",
+   "text": "Müəllim məsləhəti: „See on\"-dan sonra sifət təsdiqdə də, inkarda da sadə əsas formada qalır. See on võimalik — bu, mümkündür. See ei ole võimalik — bu, mümkün deyil. See on vajalik — bu, lazımdır.",
+   "examples": [
+    {
+     "target": "võimalik -> See on võimalik.",
+     "pron": "VIY-ma-lik -> see on VIY-ma-lik.",
+     "en": "mümkün → Bu, mümkündür (əsas forma qalır!)"
+    },
+    {
+     "target": "See ei ole võimalik.",
+     "pron": "see ey O-le VIY-ma-lik.",
+     "en": "Bu, mümkün deyil (sifət yenə əsas formadadır)"
+    },
+    {
+     "target": "vajalik -> See on vajalik.",
+     "pron": "VA-ya-lik -> see on VA-ya-lik.",
+     "en": "lazım → Bu, lazımdır (əsas forma qalır!)"
+    },
+    {
+     "target": "See on mulle vajalik.",
+     "pron": "see on MUL-le VA-ya-lik.",
+     "en": "Bu, mənə lazımdır (yenə əsas forma)"
+    },
+    {
+     "target": "oluline -> See on oluline.",
+     "pron": "O-lu-li-ne -> see on O-lu-li-ne.",
+     "en": "vacib → Bu, vacibdir (əsas forma qalır!)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində `See on`-dan sonra sadə sifətlər.",
+     "lang": "az"
+    },
+    {
+     "text": "Mümkün sözü belədir:",
+     "lang": "az"
+    },
+    {
+     "text": "võimalik",
+     "lang": "et"
+    },
+    {
+     "text": "Cümlədə də eyni formanı saxlayın. Bu, mümkündür:",
+     "lang": "az"
+    },
+    {
+     "text": "See on võimalik.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_partitive_object_seda": {
+   "grammar": "Davam edən hərəkətlər, arzular və inkar cümlələri tamamlığı mütləq hissə halında tələb edir (seda / -t); bunun qarşısında bitmiş hərəkətlərdə tam tamamlıq (yiyəlik / ära / läbi) işlənir.",
+   "child": "Bir dilim və sınmış pizza qaydası: Hərəkət davam edirsə (dilim-dilim yeyirsiniz, oxuyursunuz) və ya „ei\" ilə YOX deyirsinizsə, pizza sınıb! „Onu\" sözü „seda\" olur, əşyalar „-t\" alır. Azərbaycan dilindəki *çörək yeyirəm* (bir az) və *çörəyi yedim* (hamısını) fərqi kimi. Müqayisə edin: „Ma söön pitsat\" (dilim yeyirəm) — „Ma sõin pitsa ära\" (bütün pizzanı yedim); „Ma ei saa seda teha\" (bunu edə bilmirəm) — „Ma saan seda teha\" (bunu edə bilərəm).",
+   "text": "Müəllim məsləhəti: Eston dilində bir dilim və sınmış pizza qaydası. Müqayisə edin: Ma söön pitsat (pizza yeyirəm, davam edir) və Ma sõin pitsa ära (bütün pizzanı yedim). Ma ei saa seda teha (bunu edə bilmirəm) və Ma saan seda teha (bunu edə bilərəm).",
+   "examples": [
+    {
+     "target": "Ma söön pitsat.",
+     "pron": "ma söön PİT-sat.",
+     "en": "Pizza yeyirəm (dilim / davam edir)."
+    },
+    {
+     "target": "Ma sõin pitsa ära.",
+     "pron": "ma sıyn PİT-sa Ə-ra.",
+     "en": "Bütün pizzanı yedim (tam tamamlıq)!"
+    },
+    {
+     "target": "Ma loen raamatut.",
+     "pron": "ma loen RAA-ma-tut.",
+     "en": "Kitab oxuyuram (davam edir)."
+    },
+    {
+     "target": "Ma lugesin raamatu läbi.",
+     "pron": "ma LU-ge-sin RAA-ma-tu LƏ-bi.",
+     "en": "Bütün kitabı oxudum (tam tamamlıq)!"
+    },
+    {
+     "target": "Ma ei söö pitsat.",
+     "pron": "ma ey söö PİT-sat.",
+     "en": "Pizza yemirəm (sınmış pizza / YOX demək)."
+    },
+    {
+     "target": "Ma ei saa seda teha.",
+     "pron": "ma ey saa SE-da TE-ha.",
+     "en": "Bunu edə bilmirəm (hərəkət əngəllənib → seda)."
+    },
+    {
+     "target": "Ma saan seda teha.",
+     "pron": "ma saan SE-da TE-ha.",
+     "en": "Bunu edə bilərəm."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində bir dilim və sınmış pizza qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Hərəkət davam edirsə və ya `ei` ilə yox deyirsinizsə, pizza sınıb! „Onu\" sözü `seda` olur, əşyalar `-t` alır. İndi pizza yeyirəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma söön pitsat.",
+     "lang": "et"
+    },
+    {
+     "text": "Bütün pizzanı yedim:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma sõin pitsa ära.",
+     "lang": "et"
+    },
+    {
+     "text": "Kitab oxuyuram:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma loen raamatut.",
+     "lang": "et"
+    },
+    {
+     "text": "Bütün kitabı oxudum:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma lugesin raamatu läbi.",
+     "lang": "et"
+    },
+    {
+     "text": "Yox deyəndə pizza sınır. Bunu edə bilmirəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ei saa seda teha.",
+     "lang": "et"
+    },
+    {
+     "text": "Bunu edə bilərəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma saan seda teha.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_total_object_genitive": {
+   "grammar": "Sayılan tamamlıq üzərində bitmiş, sərhədli hərəkət tam tamamlıq (yiyəlik) halını alır (pileti, pitsa ära, raamatu läbi); bunun qarşısında davam edən və ya inkar hərəkətlərdə hissə halı işlənir.",
+   "child": "Bütöv pizza qaydası: Hərəkəti əvvəldən axıra qədər bitirəndə Eston dili təmiz, tam formanı işlədir (çox vaxt „ära\" və ya „läbi\" ilə gücləndirilir). Bütün pizza yeyilib! Azərbaycan dilindəki *bileti aldım* (müəyyən, tam) kimi. Müqayisə edin: „Ma sõin pitsa ära\" — „Ma söön pitsat\"; „Ma ostsin pileti\" (bileti aldım) — „Ma ei osta piletit\" (bilet almıram).",
+   "text": "Müəllim məsləhəti: Eston dilində bütöv pizza qaydası. Müqayisə edin: Ma sõin pitsa ära (bütün pizzanı yedim) və Ma söön pitsat (pizza yeyirəm). Ma ostsin pileti (bileti aldım) və Ma ei osta piletit (bilet almıram).",
+   "examples": [
+    {
+     "target": "Ma sõin pitsa ära.",
+     "pron": "ma sıyn PİT-sa Ə-ra.",
+     "en": "Bütün pizzanı yedim (tam tamamlıq)!"
+    },
+    {
+     "target": "Ma söön pitsat.",
+     "pron": "ma söön PİT-sat.",
+     "en": "Pizza yeyirəm (dilim, davam edir → pitsat)."
+    },
+    {
+     "target": "Ma lugesin raamatu läbi.",
+     "pron": "ma LU-ge-sin RAA-ma-tu LƏ-bi.",
+     "en": "Kitabı tam oxudum (tam tamamlıq)!"
+    },
+    {
+     "target": "Ma loen raamatut.",
+     "pron": "ma loen RAA-ma-tut.",
+     "en": "Kitab oxuyuram (davam edir → raamatut)."
+    },
+    {
+     "target": "Ma ostsin pileti.",
+     "pron": "ma OST-sin Pİ-le-ti.",
+     "en": "Bileti aldım (tam tamamlıq)!"
+    },
+    {
+     "target": "Ma ei osta piletit.",
+     "pron": "ma ey OS-ta Pİ-le-tit.",
+     "en": "Bilet almıram (YOX demək → piletit)."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində bütöv pizza qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Hərəkəti əvvəldən axıra qədər bitirəndə bütün pizza yeyilib. Bütün pizzanı yedim:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma sõin pitsa ära.",
+     "lang": "et"
+    },
+    {
+     "text": "İndi bir dilim yeyirəm isə:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma söön pitsat.",
+     "lang": "et"
+    },
+    {
+     "text": "Bileti aldım:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ostsin pileti.",
+     "lang": "et"
+    },
+    {
+     "text": "Bilet almıram:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ei osta piletit.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_conditional_ks": {
+   "grammar": "Eston dilində şərt forması şəxs sonluğundan dərhal əvvəl gələn -ks- şəkilçisi ilə düzəlir; bunun qarşısında indiki zamanın birbaşa formaları durur.",
+   "child": "Nəzakətli arzu işarəsi: „-ks-\" eşidəndə nəzakətli arzu, Azərbaycan dilindəki *-ardı/-ərdi* yadınıza düşsün. Müqayisə edin: „Ma tahan\" (istəyirəm) — „Tahaksin\" (istərdim); „Ma olen\" (mənəm) — „Oleksin\" (olardım).",
+   "text": "Müəllim məsləhəti: Eston dilində nəzakətli arzu işarəsi. Müqayisə edin: Ma tahan (istəyirəm) və Tahaksin (istərdim). Ma olen (mənəm) və Oleksin (olardım). Ma saan (bacarıram) və Saaksin (bacarardım).",
+   "examples": [
+    {
+     "target": "Ma tahan",
+     "pron": "ma TA-han",
+     "en": "İstəyirəm (birbaşa indiki zaman)"
+    },
+    {
+     "target": "Tahaksin",
+     "pron": "TA-hak-sin",
+     "en": "İstərdim (-ks- ilə nəzakətli arzu)"
+    },
+    {
+     "target": "Ma olen",
+     "pron": "ma O-len",
+     "en": "Mənəm (birbaşa indiki zaman)"
+    },
+    {
+     "target": "Oleksin",
+     "pron": "O-lek-sin",
+     "en": "Olardım (-ks- ilə şərt forması)"
+    },
+    {
+     "target": "Ma saan",
+     "pron": "ma saan",
+     "en": "Bacarıram (birbaşa indiki zaman)"
+    },
+    {
+     "target": "Saaksin",
+     "pron": "SAAK-sin",
+     "en": "Bacarardım / ala bilərdim (-ks- ilə)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində nəzakətli arzu işarəsi.",
+     "lang": "az"
+    },
+    {
+     "text": "`-ks` səsini eşidəndə bizim *-ardı* yumşaltmasını düşünün. İstəyirəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma tahan,",
+     "lang": "et"
+    },
+    {
+     "text": "istərdim:",
+     "lang": "az"
+    },
+    {
+     "text": "Tahaksin.",
+     "lang": "et"
+    },
+    {
+     "text": "Mənəm:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma olen,",
+     "lang": "et"
+    },
+    {
+     "text": "olardım:",
+     "lang": "az"
+    },
+    {
+     "text": "Oleksin.",
+     "lang": "et"
+    },
+    {
+     "text": "Bacarıram:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma saan,",
+     "lang": "et"
+    },
+    {
+     "text": "bacarardım:",
+     "lang": "az"
+    },
+    {
+     "text": "Saaksin.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_inessive_s": {
+   "grammar": "İçlik halı (-s) daxili yeri bildirir („içində\"); bunun qarşısında çıxışlıq halı (-st) mənşəyi və ya içəridən çıxmağı bildirir.",
+   "child": "Qutu stikeri: Eston dili Azərbaycan dili kimi qoşma əvəzinə şəkilçini sözün sonuna yapışdırır: „Tallinnas\" (Tallində — bizim *-da*). Çıxış stikeri „-st\" ilə müqayisə edin: „Tallinnast\" (Tallindən — bizim *-dan*).",
+   "text": "Müəllim məsləhəti: Eston dilində hal stikerləri. Müqayisə edin: Tallinnas (Tallində) və Tallinnast (Tallindən). toas (otaqda) və toast (otaqdan). Eestis (Estoniyada) və Eestist (Estoniyadan).",
+   "examples": [
+    {
+     "target": "Tallinnas",
+     "pron": "TAL-lin-nas",
+     "en": "Tallində (içində: -s)"
+    },
+    {
+     "target": "Tallinnast",
+     "pron": "TAL-lin-nast",
+     "en": "Tallindən (mənşə / içəridən: -st)"
+    },
+    {
+     "target": "toas",
+     "pron": "TOAS",
+     "en": "otaqda (içində: -s)"
+    },
+    {
+     "target": "toast",
+     "pron": "TOAST",
+     "en": "otaqdan (mənşə / içəridən: -st)"
+    },
+    {
+     "target": "Eestis",
+     "pron": "EES-tis",
+     "en": "Estoniyada (içində: -s)"
+    },
+    {
+     "target": "Eestist",
+     "pron": "EES-tist",
+     "en": "Estoniyadan (mənşə / içəridən: -st)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində hal stikerləri.",
+     "lang": "az"
+    },
+    {
+     "text": "Eston dili də bizim kimi hal şəkilçisini sözün sonuna yapışdırır: `-s` bizim *-da*, `-st` bizim *-dan* kimidir. Tallində:",
+     "lang": "az"
+    },
+    {
+     "text": "Tallinnas,",
+     "lang": "et"
+    },
+    {
+     "text": "Tallindən:",
+     "lang": "az"
+    },
+    {
+     "text": "Tallinnast.",
+     "lang": "et"
+    },
+    {
+     "text": "Otaqda:",
+     "lang": "az"
+    },
+    {
+     "text": "toas,",
+     "lang": "et"
+    },
+    {
+     "text": "otaqdan:",
+     "lang": "az"
+    },
+    {
+     "text": "toast.",
+     "lang": "et"
+    },
+    {
+     "text": "Estoniyada:",
+     "lang": "az"
+    },
+    {
+     "text": "Eestis,",
+     "lang": "et"
+    },
+    {
+     "text": "Estoniyadan:",
+     "lang": "az"
+    },
+    {
+     "text": "Eestist.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_numbers_partitive": {
+   "grammar": "Birdən böyük bütün miqdar sayları ismi mütləq təkdə, hissə halında (-t) tələb edir; bunun qarşısında „üks\" (bir) sayından sonra isim sadə adlıq halda qalır.",
+   "child": "Sayma qaydası: Eston dilində 1 sadədir („üks raamat\"), amma 2-dən başlayaraq sona „-t\" qoymalısınız: „kaks raamatut\" (iki kitab). Azərbaycan dilindəki kimi saydan sonra isim təkdə qalır — sadəcə üstəlik „-t\" alır. Müqayisə edin: „üks raamat\" — „kaks raamatut\"; „üks pilet\" — „kaks piletit\".",
+   "text": "Müəllim məsləhəti: Eston dilində sayma qaydası. Müqayisə edin: üks raamat (bir kitab) və kaks raamatut (iki kitab). üks pilet (bir bilet) və kaks piletit (iki bilet). üks euro (bir avro) və viis eurot (beş avro).",
+   "examples": [
+    {
+     "target": "üks raamat",
+     "pron": "üks RAA-mat",
+     "en": "bir kitab (sadə 1: əsas forma)"
+    },
+    {
+     "target": "kaks raamatut",
+     "pron": "kaks RAA-ma-tut",
+     "en": "iki kitab (2+ sona -t gətirir)"
+    },
+    {
+     "target": "üks pilet",
+     "pron": "üks Pİ-let",
+     "en": "bir bilet (sadə 1: əsas forma)"
+    },
+    {
+     "target": "kaks piletit",
+     "pron": "kaks Pİ-le-tit",
+     "en": "iki bilet (2+ sona -t gətirir)"
+    },
+    {
+     "target": "üks euro",
+     "pron": "üks EU-ro",
+     "en": "bir avro (sadə 1)"
+    },
+    {
+     "target": "viis eurot",
+     "pron": "viis EU-rot",
+     "en": "beş avro (2+ sona -t gətirir)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində sayma qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Bizim kimi saydan sonra isim təkdə qalır, amma ikidən başlayaraq sona `-t` gəlir. Bir kitab:",
+     "lang": "az"
+    },
+    {
+     "text": "üks raamat.",
+     "lang": "et"
+    },
+    {
+     "text": "İki kitab:",
+     "lang": "az"
+    },
+    {
+     "text": "kaks raamatut.",
+     "lang": "et"
+    },
+    {
+     "text": "Bir bilet:",
+     "lang": "az"
+    },
+    {
+     "text": "üks pilet,",
+     "lang": "et"
+    },
+    {
+     "text": "iki bilet:",
+     "lang": "az"
+    },
+    {
+     "text": "kaks piletit.",
+     "lang": "et"
+    },
+    {
+     "text": "Bir avro:",
+     "lang": "az"
+    },
+    {
+     "text": "üks euro,",
+     "lang": "et"
+    },
+    {
+     "text": "beş avro:",
+     "lang": "az"
+    },
+    {
+     "text": "viis eurot.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_smiling_oo": {
+   "grammar": "Eston dilindəki õ hərfi həm o, həm də ö-dən fərqli mərkəzi saitdir: dodaqlar yuvarlaqlaşmadan, ağızın orta-mərkəz hissəsində tələffüz olunur. Bu, əlifbanın sonunda (õ, ä, ö, ü) duran tam hüquqlu hərfdir.",
+   "child": "Təəccüblü təbəssüm: adi O deməyə başlayın, sonra dodaqlarınızı yuvarlaqlaşdırmağı dayandırın — dilinizi tərpətmədən dodaqlarınızı geniş, təəccüblü təbəssümə açın. Səs Azərbaycan dilindəki *ı*-ya yaxındır, amma bir az daha açıqdır. Məşq edin: õhtu (axşam), õun (alma), või (yağ).",
+   "text": "Müəllim məsləhəti: Eston dilində gülümsəyən õ. O deyin, sonra dodaqları yuvarlaqlaşdırmadan geniş gülümsəyin. õhtu — axşam, õun — alma, või — yağ.",
+   "examples": [
+    {
+     "target": "õhtu",
+     "pron": "IH-tu",
+     "en": "axşam (yuvarlaqlaşmamış, geniş təbəssüm)"
+    },
+    {
+     "target": "õun",
+     "pron": "IUN",
+     "en": "alma"
+    },
+    {
+     "target": "või",
+     "pron": "VIY",
+     "en": "yağ (həm də: və ya)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində gülümsəyən `õ`.",
+     "lang": "az"
+    },
+    {
+     "text": "O deyin, sonra dodaqları yuvarlaqlaşdırmadan geniş gülümsəyin. Axşam:",
+     "lang": "az"
+    },
+    {
+     "text": "õhtu,",
+     "lang": "et"
+    },
+    {
+     "text": "alma:",
+     "lang": "az"
+    },
+    {
+     "text": "õun,",
+     "lang": "et"
+    },
+    {
+     "text": "yağ isə:",
+     "lang": "az"
+    },
+    {
+     "text": "või.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_whistle_uu": {
+   "grammar": "Eston dilindəki ü hərfi yüksək, ön sıra, dodaqlanan saitdir: dodaqların yuvarlaqlaşması ön (i-yə bənzər) dil mövqeyi ilə birləşir; adi u isə arxa sıra və dodaqlanandır.",
+   "child": "İçində İ olan fit: dodaqlarınızı sıx fit dairəsinə salın, sonra dodaqları dəyişmədən boğazdan İ deməyə çalışın. Bu, Azərbaycan dilindəki *ü* səsidir — sizə tanışdır! tühi (boş), süda (ürək), küla (kənd).",
+   "text": "Müəllim məsləhəti: Eston dilində fit çalan ü. Dodaqları fit kimi yuvarlaqlaşdırın, içəridə İ deyin — Azərbaycan dilindəki ü səsi. tühi — boş, süda — ürək, küla — kənd.",
+   "examples": [
+    {
+     "target": "tühi",
+     "pron": "TÜ-hi",
+     "en": "boş (fit çalan ü)"
+    },
+    {
+     "target": "süda",
+     "pron": "SÜ-da",
+     "en": "ürək"
+    },
+    {
+     "target": "küla",
+     "pron": "KÜ-la",
+     "en": "kənd"
+    },
+    {
+     "target": "külas",
+     "pron": "KÜ-las",
+     "en": "kənddə"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində fit çalan `ü`.",
+     "lang": "az"
+    },
+    {
+     "text": "Dodaqları fit kimi yuvarlaqlaşdırın, içəridə İ deyin — bu, bizim *ü* səsimizdir. Boş:",
+     "lang": "az"
+    },
+    {
+     "text": "tühi,",
+     "lang": "et"
+    },
+    {
+     "text": "ürək:",
+     "lang": "az"
+    },
+    {
+     "text": "süda,",
+     "lang": "et"
+    },
+    {
+     "text": "kənd isə:",
+     "lang": "az"
+    },
+    {
+     "text": "küla.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_beat_long": {
+   "grammar": "Eston dili səs uzunluğunu fərqləndirir: qısa sait (tuli) və onun uzun qarşılığı (tuul) ayrı-ayrı sözlərə aiddir və fərqi vurğu deyil, səsin uzunluğu daşıyır.",
+   "child": "Nağara zərbəsi qaydası: hər heca bir nağara zərbəsidir. Tək sait cəld bir toxunuşdur (tuli = od), uzun səs isə saxlanılan nağara gurultusudur (tuul = külək) — onu tam bir zərbə də davam etdirin. Müqayisə edin: tuli (toxun) və tuul (saxla).",
+   "text": "Müəllim məsləhəti: Eston dilində zərbə qaydası. Müqayisə edin: tuli (od, qısa) və tuul (külək, uzun). Tuul on külm — külək soyuqdur.",
+   "examples": [
+    {
+     "target": "tuli",
+     "pron": "TU-li",
+     "en": "od (qısa sait: bir cəld toxunuş)"
+    },
+    {
+     "target": "tuul",
+     "pron": "TUUL",
+     "en": "külək (uzun səs: iki zərbə saxla)"
+    },
+    {
+     "target": "Tuul on külm.",
+     "pron": "tuul on külm.",
+     "en": "Külək soyuqdur."
+    },
+    {
+     "target": "Tuli on kuum.",
+     "pron": "TU-li on kuum.",
+     "en": "Od istidir."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində zərbə qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Tək sait bir cəld toxunuşdur. Od:",
+     "lang": "az"
+    },
+    {
+     "text": "tuli.",
+     "lang": "et"
+    },
+    {
+     "text": "Uzun səs saxlanılan nağara gurultusudur. Külək:",
+     "lang": "az"
+    },
+    {
+     "text": "tuul.",
+     "lang": "et"
+    },
+    {
+     "text": "Deməli, külək soyuqdur:",
+     "lang": "az"
+    },
+    {
+     "text": "Tuul on külm.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_geminate_trampoline": {
+   "grammar": "Eston dilində samitin uzunluğu məna fərqləndirir: tək samit (kas) və onun uzun qarşılığı (kass) müddətə görə fərqlənir; bu, eyni səsin uzadılmış saxlanmasıdır, heç vaxt iki ayrı tələffüz deyil.",
+   "child": "Batut qaydası: iki hərf deməyin. Batut təsəvvür edin — üstünə düşürsünüz, yarım zərbə dayanırsınız, sonra tullanırsınız. Azərbaycan dilindəki *əlli*, *otta* sözlərindəki qoşa samit kimi. Deməli, kass (pişik) KASS-dır: s-in üstünə düş, dayan, tullan.",
+   "text": "Müəllim məsləhəti: Eston dilində batut dayanması. Uzun samit iki hərf deyil, bir sıçrayışdır. kass — pişik, sokk — corab, kott — çanta.",
+   "examples": [
+    {
+     "target": "kass",
+     "pron": "KASS",
+     "en": "pişik (s-ə düş, dayan, tullan)"
+    },
+    {
+     "target": "sokk",
+     "pron": "SOKK",
+     "en": "corab (k-nı saxla)"
+    },
+    {
+     "target": "kott",
+     "pron": "KOTT",
+     "en": "çanta (t-ni saxla)"
+    },
+    {
+     "target": "lill",
+     "pron": "LİLL",
+     "en": "gül"
+    },
+    {
+     "target": "Kass on väike loom.",
+     "pron": "kass on VƏY-ke loom.",
+     "en": "Pişik kiçik heyvandır."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində batut dayanması.",
+     "lang": "az"
+    },
+    {
+     "text": "Uzun samit iki hərf deyil, bir sıçrayışdır — bizim *əlli* sözündəki kimi. Düş, yarım zərbə dayan, tullan. Pişik:",
+     "lang": "az"
+    },
+    {
+     "text": "kass,",
+     "lang": "et"
+    },
+    {
+     "text": "corab:",
+     "lang": "az"
+    },
+    {
+     "text": "sokk,",
+     "lang": "et"
+    },
+    {
+     "text": "çanta isə:",
+     "lang": "az"
+    },
+    {
+     "text": "kott.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_spoken_alphabet": {
+   "grammar": "Eston dilində hərf adları qısadır, adətən samit və kiçik köməkçi saitdən ibarətdir (kaa, emm, err, ess, iks). Hərf-hərf demə məşqində hərflər, o cümlədən əlavə hərflər š, ž, õ, ä, ö, ü, ardıcıl ucadan oxunur.",
+   "child": "Çırtma adları: Eston dilində hərf adları uzun nəğmə yox, cəld çırtmalardır — kaa, emm, err, ess, iks. Sözü hərf-hərf demək üçün adları ardıcıl oxuyun: kodu K-O-D-U-dur, yəni kaa-oo-dee-uu.",
+   "text": "Müəllim məsləhəti: Eston dilində danışıq əlifbası. Hər hərf adı cəld bir çırtmadır: K — kaa, M — emm, S — ess. Ev sözünü hərf-hərf demək üçün adları oxuyun: K-O-D-U.",
+   "examples": [
+    {
+     "target": "kaa",
+     "pron": "KAA",
+     "en": "K hərfi"
+    },
+    {
+     "target": "emm",
+     "pron": "EMM",
+     "en": "M hərfi"
+    },
+    {
+     "target": "err",
+     "pron": "ERR",
+     "en": "R hərfi (titrək dil)"
+    },
+    {
+     "target": "ess",
+     "pron": "ESS",
+     "en": "S hərfi"
+    },
+    {
+     "target": "K-O-D-U",
+     "pron": "kaa-oo-dee-uu",
+     "en": "„kodu\" (ev) sözünün hərf-hərf deyilişi"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində danışıq əlifbası.",
+     "lang": "az"
+    },
+    {
+     "text": "Hər hərf adı cəld bir çırtmadır. K hərfi:",
+     "lang": "az"
+    },
+    {
+     "text": "kaa,",
+     "lang": "et"
+    },
+    {
+     "text": "M hərfi:",
+     "lang": "az"
+    },
+    {
+     "text": "emm,",
+     "lang": "et"
+    },
+    {
+     "text": "S hərfi isə:",
+     "lang": "az"
+    },
+    {
+     "text": "ess.",
+     "lang": "et"
+    },
+    {
+     "text": "Ev sözünü hərf-hərf demək üçün adları oxuyun:",
+     "lang": "az"
+    },
+    {
+     "text": "K-O-D-U.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_email_symbols": {
+   "grammar": "Eston dilində rəqəmsal simvolların xüsusi adları var: @ — ätt, . — punkt, - — kriips, / — kaldkriips, _ — alakriips.",
+   "child": "Ünvan parçaları: e-poçtu ucadan oxuyanda hər parçanı adlandırın: @ üçün ätt, nöqtə üçün punkt, defis üçün kriips. Əvvəlcə parça-parça, sonra bir sətir kimi oxuyun.",
+   "text": "Müəllim məsləhəti: Eston dilində rəqəmsal simvollar. @ — ätt, nöqtə — punkt, defis — kriips.",
+   "examples": [
+    {
+     "target": "ätt",
+     "pron": "ƏTT",
+     "en": "@ işarəsi"
+    },
+    {
+     "target": "punkt",
+     "pron": "PUNKT",
+     "en": "nöqtə (.)"
+    },
+    {
+     "target": "kriips",
+     "pron": "KRİİPS",
+     "en": "defis (-)"
+    },
+    {
+     "target": "kaldkriips",
+     "pron": "KALDK-riips",
+     "en": "çəp xətt (/)"
+    },
+    {
+     "target": "alakriips",
+     "pron": "A-lak-riips",
+     "en": "alt xətt (_)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində rəqəmsal simvollar.",
+     "lang": "az"
+    },
+    {
+     "text": "@ işarəsi:",
+     "lang": "az"
+    },
+    {
+     "text": "ätt,",
+     "lang": "et"
+    },
+    {
+     "text": "nöqtə:",
+     "lang": "az"
+    },
+    {
+     "text": "punkt,",
+     "lang": "et"
+    },
+    {
+     "text": "defis isə:",
+     "lang": "az"
+    },
+    {
+     "text": "kriips.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_teens_teist": {
+   "grammar": "11–19 sayları təkliklər rəqəmi və -teist ünsüründən düzəlir; -teist „teine\" (ikinci) sözünün daşlaşmış hissə halıdır və „ikinci onluqdan\" deməkdir. Rəqəm öz əsas formasını saxlayır.",
+   "child": "İkinci rəf: təsəvvür edin, bir rəfdə tam on qutu var. 11, 12, 13 saymaq üçün ikinci rəfə uzanırsınız və götürdüyünüzü deyirsiniz: üks teist — ikinci onluqdan bir. Deməli, üksteist on bir, kaksteist on iki, kolmteist on üçdür.",
+   "text": "Müəllim məsləhəti: Eston dilində on-lu saylar. İkinci on rəfinə uzanın və rəqəmi deyin: üksteist — on bir, kaksteist — on iki, viisteist — on beş.",
+   "examples": [
+    {
+     "target": "üksteist",
+     "pron": "ÜKS-teyst",
+     "en": "on bir (ikinci onluqdan bir)"
+    },
+    {
+     "target": "kaksteist",
+     "pron": "KAKS-teyst",
+     "en": "on iki (ikinci onluqdan iki)"
+    },
+    {
+     "target": "kolmteist",
+     "pron": "KOLM-teyst",
+     "en": "on üç"
+    },
+    {
+     "target": "viisteist",
+     "pron": "VİİS-teyst",
+     "en": "on beş"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində on bir – on doqquz.",
+     "lang": "az"
+    },
+    {
+     "text": "İkinci on rəfinə uzanın və rəqəmi deyin. On bir:",
+     "lang": "az"
+    },
+    {
+     "text": "üksteist,",
+     "lang": "et"
+    },
+    {
+     "text": "on iki:",
+     "lang": "az"
+    },
+    {
+     "text": "kaksteist,",
+     "lang": "et"
+    },
+    {
+     "text": "on beş isə:",
+     "lang": "az"
+    },
+    {
+     "text": "viisteist.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_tens_kummend": {
+   "grammar": "20–90 onluqları təkliklər rəqəmi və kümmend ünsüründən düzəlir; kümmend „kümme\" (on) sözünün qısalmış hissə halıdır. Miqdar birdən çox olduğu üçün sayma qanunu mürəkkəb söz daxilində „kümme\"-ni hissə halına salır.",
+   "child": "Stiker yenə işdədir: artıq bilirsiniz ki, 2-dən yuxarı əşya „-t\" stikeri taxır. Burada əşya „on\" sözünün özüdür, ona görə kümme mürəkkəb formaya keçir: kaks + kümmend = kakskümmend. Azərbaycan dilindəki *iyirmi*, *otuz* kimi ayrı söz deyil — sözün özü „iki on\"dur. kaks raamatut verən qanun kakskümmend də verir.",
+   "text": "Müəllim məsləhəti: Eston dilində onluqlar. İki on birdən çoxdur, ona görə „on\" qısalır: kakskümmend — iyirmi, kolmkümmend — otuz, viiskümmend — əlli.",
+   "examples": [
+    {
+     "target": "kakskümmend",
+     "pron": "KAKS-küm-mend",
+     "en": "iyirmi (iki on)"
+    },
+    {
+     "target": "kolmkümmend",
+     "pron": "KOLM-küm-mend",
+     "en": "otuz (üç on)"
+    },
+    {
+     "target": "viiskümmend",
+     "pron": "VİİS-küm-mend",
+     "en": "əlli (beş on)"
+    },
+    {
+     "target": "kakskümmend eurot",
+     "pron": "KAKS-küm-mend EU-rot",
+     "en": "iyirmi avro"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində onluqlar.",
+     "lang": "az"
+    },
+    {
+     "text": "Eston dilində iyirmi sözün özü „iki on\"dur, və on birdən çox olduğu üçün qısalır. İyirmi:",
+     "lang": "az"
+    },
+    {
+     "text": "kakskümmend,",
+     "lang": "et"
+    },
+    {
+     "text": "otuz:",
+     "lang": "az"
+    },
+    {
+     "text": "kolmkümmend,",
+     "lang": "et"
+    },
+    {
+     "text": "əlli isə:",
+     "lang": "az"
+    },
+    {
+     "text": "viiskümmend.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_hundreds_thousands": {
+   "grammar": "sada (100) və tuhat (1000) vahidləri də eyni qanuna tabedir: birdən böyük istənilən saydan sonra mürəkkəb formaya keçir (kakssada, kaks tuhat), „üks\"-dən sonra isə əsas formada qalır.",
+   "child": "Həmin köhnə stiker: bu, kitaba (kaks raamatut) və ona (kakskümmend) taxdığınız eyni stikerdir. İndi o, yüzə keçir: kaks sada = kakssada; minə də: kaks tuhat. Bir qayda, təkrar-təkrar.",
+   "text": "Müəllim məsləhəti: Eston dilində yüzlər və minlər. sada — yüz, kakssada — iki yüz. tuhat — min, kaks tuhat — iki min.",
+   "examples": [
+    {
+     "target": "sada",
+     "pron": "SA-da",
+     "en": "yüz (sadə, birdən sonra)"
+    },
+    {
+     "target": "kakssada",
+     "pron": "KAKS-sa-da",
+     "en": "iki yüz"
+    },
+    {
+     "target": "tuhat",
+     "pron": "TU-hat",
+     "en": "min (sadə, birdən sonra)"
+    },
+    {
+     "target": "kaks tuhat",
+     "pron": "kaks TU-hat",
+     "en": "iki min (iki söz)"
+    },
+    {
+     "target": "kolmsada viiskümmend",
+     "pron": "KOLM-sa-da VİİS-küm-mend",
+     "en": "üç yüz əlli"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində yüzlər və minlər.",
+     "lang": "az"
+    },
+    {
+     "text": "Tanış stiker yüzə də keçir. Yüz:",
+     "lang": "az"
+    },
+    {
+     "text": "sada,",
+     "lang": "et"
+    },
+    {
+     "text": "iki yüz:",
+     "lang": "az"
+    },
+    {
+     "text": "kakssada.",
+     "lang": "et"
+    },
+    {
+     "text": "Min:",
+     "lang": "az"
+    },
+    {
+     "text": "tuhat,",
+     "lang": "et"
+    },
+    {
+     "text": "iki min isə:",
+     "lang": "az"
+    },
+    {
+     "text": "kaks tuhat.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_ordinals": {
+   "grammar": "Eston dilində sıra sayları ayrı söz ailəsidir: üks → esimene və kaks → teine kökcə fərqlidir, kolm → kolmas, neli → neljas, viis → viies isə -s sıra modelinə uyğundur. Sıra sayları cümlənin tələb etdiyi halda dəyişir (teisel korrusel).",
+   "child": "Yarış kürsüsü: lap öndə qaçan esimene (birinci), ondan sonrakı teine (ikinci), sonra kolmas, neljas, viies. İlk ikisi sadəcə əzbərlədiyiniz xüsusi sözlərdir; üçüncüdən başlayaraq hamısı -s ilə bitir — Azərbaycan dilindəki *-ıncı/-inci* kimi.",
+   "text": "Müəllim məsləhəti: Eston dilində sıra sayları. esimene — birinci, teine — ikinci, kolmas — üçüncü, teisel korrusel — ikinci mərtəbədə.",
+   "examples": [
+    {
+     "target": "esimene",
+     "pron": "E-si-me-ne",
+     "en": "birinci"
+    },
+    {
+     "target": "teine",
+     "pron": "TEY-ne",
+     "en": "ikinci"
+    },
+    {
+     "target": "kolmas",
+     "pron": "KOL-mas",
+     "en": "üçüncü"
+    },
+    {
+     "target": "neljas",
+     "pron": "NEL-yas",
+     "en": "dördüncü"
+    },
+    {
+     "target": "viies",
+     "pron": "VİİES",
+     "en": "beşinci"
+    },
+    {
+     "target": "teisel korrusel",
+     "pron": "TEY-sel KOR-ru-sel",
+     "en": "ikinci mərtəbədə"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində sıra sayları.",
+     "lang": "az"
+    },
+    {
+     "text": "Yarış kürsüsünü düşünün. Birinci:",
+     "lang": "az"
+    },
+    {
+     "text": "esimene,",
+     "lang": "et"
+    },
+    {
+     "text": "ikinci:",
+     "lang": "az"
+    },
+    {
+     "text": "teine,",
+     "lang": "et"
+    },
+    {
+     "text": "üçüncü:",
+     "lang": "az"
+    },
+    {
+     "text": "kolmas,",
+     "lang": "et"
+    },
+    {
+     "text": "ikinci mərtəbədə isə:",
+     "lang": "az"
+    },
+    {
+     "text": "teisel korrusel.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_register_participle_nd": {
+   "grammar": "Spontan danışıq eston dilində (kõnekeel) keçmiş zamanın -nud feli sifəti şəkilçisi vurğusuz -u- saitini itirir və -nd samit qrupuna qısalır (olnud → olnd, teinud → teind, ei olnud → polnud → polnd).",
+   "child": "Kəsilmiş plaş qaydası (-nud → -nd): Rəsmi kitabda feli sifət -nud ilə bitən uzun plaş geyinir (olnud, teinud, läinud). Küçədə ortadakı -u- kəsilir ki, söz daha sürətlə qaçsın: olnd, teind, läind, polnd! Azərbaycan dilindəki *gedəcəyəm → gedəcəm* qısalması kimi.",
+   "text": "Müəllim məsləhəti: Danışıq eston dilində kəsilmiş plaş qaydası. Sürətli danışıqda -nud saitini itirib -nd olur. Standart: Ma olen seda näinud. Danışıq: Ma olen seda näind.",
+   "examples": [
+    {
+     "target": "Ma olen seda näinud.",
+     "pron": "ma O-len SE-da NƏY-nud.",
+     "en": "Bunu görmüşəm (standart kirjakeel: -nud)."
+    },
+    {
+     "target": "Ma olen seda näind.",
+     "pron": "ma O-len SE-da nəynd.",
+     "en": "Bunu görmüşəm (danışıq kõnekeel: -nd)."
+    },
+    {
+     "target": "Ma ei ole seda teinud.",
+     "pron": "ma ey O-le SE-da TEY-nud.",
+     "en": "Bunu etməmişəm (standart)."
+    },
+    {
+     "target": "Ma pole seda teind.",
+     "pron": "ma PO-le SE-da teynd.",
+     "en": "Bunu etməmişəm (danışıq)."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Danışıq eston dilində kəsilmiş plaş qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Sürətli danışıqda keçmiş şəkilçisi `-nud` saitini itirir və `-nd` olur, bizim *gedəcəm* kimi. Standart dil:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma olen seda näinud.",
+     "lang": "et"
+    },
+    {
+     "text": "Danışıq dili:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma olen seda näind.",
+     "lang": "et"
+    },
+    {
+     "text": "İnkarda isə:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma pole seda teind.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_register_conditional_ks": {
+   "grammar": "Ədəbi eston dilində şərt forması şəxsə görə dəyişir (oleksin, oleksid, oleksime, oleksite), danışıq dilində isə adətən bütün şəxslərdə çılpaq -ks kökü işlənir, şəxsi isə açıq əvəzlik göstərir (ma oleks, sa tahaks, me teeks).",
+   "child": "Hamıya uyğun kapüşon (-ks): Rəsmi yazıda hər şəxs -ks şərt formasına öz ad etiketini tikir (ma tahaksin, me teeksime). Gündəlik danışıqda hamı eyni rahat -ks kapüşonunu geyinir — kimin danışdığını əvəzlik (ma, sa, me) artıq deyir!",
+   "text": "Müəllim məsləhəti: Eston dilində hamıya uyğun şərt forması. Gündəlik danışıqda şəxs sonluqları düşür. Rəsmi: Ma tahaksin minna. Danışıq: Ma tahaks minna. Biz üçün: Me teeks seda.",
+   "examples": [
+    {
+     "target": "Ma tahaksin minna.",
+     "pron": "ma TA-hak-sin MİN-na.",
+     "en": "Getmək istərdim (rəsmi yazı: -ksin)."
+    },
+    {
+     "target": "Ma tahaks minna.",
+     "pron": "ma TA-haks MİN-na.",
+     "en": "Getmək istərdim (danışıq: çılpaq -ks)."
+    },
+    {
+     "target": "Me teeksime seda.",
+     "pron": "me TEEK-si-me SE-da.",
+     "en": "Bunu edərdik (rəsmi yazı: -ksime)."
+    },
+    {
+     "target": "Me teeks seda.",
+     "pron": "me teeks SE-da.",
+     "en": "Bunu edərdik (danışıq: çılpaq -ks)."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində hamıya uyğun şərt forması.",
+     "lang": "az"
+    },
+    {
+     "text": "Gündəlik danışıqda `-ks` şərt formasından şəxs sonluğu düşür. Rəsmi:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma tahaksin minna.",
+     "lang": "et"
+    },
+    {
+     "text": "Danışıq:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma tahaks minna.",
+     "lang": "et"
+    },
+    {
+     "text": "Biz üçün isə:",
+     "lang": "az"
+    },
+    {
+     "text": "Me teeks seda.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_register_tens_kend": {
+   "grammar": "Danışıq eston dilində onluq şəkilçisi -kümmend sürətli saymada, qiymətlərdə və rəqəmsal saat ifadələrində -kend-ə qısalır (kakskümmend → kakskend, kolmkümmend → kolmkend, viiskümmend → viiskend).",
+   "child": "Tələsən kassir qaydası (-kümmend → -kend): Bazarda və ya avtobusda heç kim -küm-mend-in üç hecasını tam demək istəmir. Danışanlar onu bir cəld hecaya yığır: -kend! Kakskend (20), kolmkend (30), viiskend (50). Azərbaycan dilindəki *nə təhər → nətər* kimi.",
+   "text": "Müəllim məsləhəti: Danışıq eston dilində tələsən kassir qaydası. Gündəlik qiymətlərdə və saatda -kümmend -kend olur. Standart: See maksab kakskümmend eurot. Danışıq: See maksab kakskend eurot.",
+   "examples": [
+    {
+     "target": "See maksab kakskümmend eurot.",
+     "pron": "see MAK-sab KAKS-küm-mend EU-rot.",
+     "en": "Bu, iyirmi avrodur (standart)."
+    },
+    {
+     "target": "See maksab kakskend eurot.",
+     "pron": "see MAK-sab KAKS-kend EU-rot.",
+     "en": "Bu, iyirmi avrodur (danışıq -kend)."
+    },
+    {
+     "target": "Viiskend senti.",
+     "pron": "VİİS-kend SEN-ti.",
+     "en": "Əlli sent (danışıq -kend)."
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Danışıq eston dilində tələsən kassir qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Gündəlik qiymətlərdə və saatda `-kümmend` qısalıb `-kend` olur. Standart:",
+     "lang": "az"
+    },
+    {
+     "text": "See maksab kakskümmend eurot.",
+     "lang": "et"
+    },
+    {
+     "text": "Danışıq:",
+     "lang": "az"
+    },
+    {
+     "text": "See maksab kakskend eurot.",
+     "lang": "et"
+    }
+   ]
+  },
+  "et_spoken_neg_pole": {
+   "grammar": "Standart yazılı eston dilində (kirjakeel) olema felinin inkarı iki sözlə olur: „ei ole\" (deyil / deyiləm). Danışıq və qeyri-rəsmi dildə (kõnekeel) bunlar bir sözə — „pole\"-yə birləşir.",
+   "child": "Tez birləşdir qaydası: Gündəlik eston söhbətində iki ayrı söz — „ei ole\" — demək əvəzinə estonlar onları bir cəld, mehriban sözə birləşdirir: „pole\"! Azərbaycan dilindəki *gedəcəyəm → gedəcəm* kimi. Müqayisə edin: „Ma ei ole siin\" → „Ma pole siin!\"",
+   "text": "Müəllim məsləhəti: Eston dilində tez birləşdir qaydası. Gündəlik söhbətdə ei ole bir sözə — pole-yə birləşir. Kitab dili: Ma ei ole siin. Canlı danışıq: Ma pole siin! Kitab dili: Ta ei ole kodus. Danışıq: Ta pole kodus. Və: Mul pole aega.",
+   "examples": [
+    {
+     "target": "Ma ei ole siin.",
+     "pron": "ma ey O-le siin.",
+     "en": "Burada deyiləm (rəsmi kitab dili: kirjakeel)"
+    },
+    {
+     "target": "Ma pole siin!",
+     "pron": "ma PO-le siin!",
+     "en": "Burada deyiləm (canlı danışıq: kõnekeel)"
+    },
+    {
+     "target": "Ta ei ole kodus.",
+     "pron": "ta ey O-le KO-dus.",
+     "en": "O, evdə deyil (rəsmi kitab dili)"
+    },
+    {
+     "target": "Ta pole kodus.",
+     "pron": "ta PO-le KO-dus.",
+     "en": "O, evdə deyil (canlı danışıq)"
+    },
+    {
+     "target": "Mul ei ole aega.",
+     "pron": "mul ey O-le AE-qa.",
+     "en": "Vaxtım yoxdur (rəsmi kitab dili)"
+    },
+    {
+     "target": "Mul pole aega.",
+     "pron": "mul PO-le AE-qa.",
+     "en": "Vaxtım yoxdur (canlı danışıq)"
+    }
+   ],
+   "parts": [
+    {
+     "text": "Müəllim məsləhəti: Eston dilində tez birləşdir qaydası.",
+     "lang": "az"
+    },
+    {
+     "text": "Gündəlik söhbətdə iki ayrı söz `ei ole` bir mehriban sözə — `pole`-yə birləşir. Kitab dili:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma ei ole siin.",
+     "lang": "et"
+    },
+    {
+     "text": "Canlı danışıq:",
+     "lang": "az"
+    },
+    {
+     "text": "Ma pole siin!",
+     "lang": "et"
+    },
+    {
+     "text": "O, evdə deyil — kitab dilində:",
+     "lang": "az"
+    },
+    {
+     "text": "Ta ei ole kodus.",
+     "lang": "et"
+    },
+    {
+     "text": "Canlı danışıqda:",
+     "lang": "az"
+    },
+    {
+     "text": "Ta pole kodus.",
+     "lang": "et"
+    },
+    {
+     "text": "Və vaxtım yoxdur:",
+     "lang": "az"
+    },
+    {
+     "text": "Mul pole aega.",
+     "lang": "et"
+    }
+   ]
+  }
+ },
+ "fallback": "Müəllim məsləhəti: Eston dilində vurğu həmişə sözün birinci hecasına düşür; uzun saitləri və qoşa samitləri tam bir zərbə saxlayın. Cümləni əvvəlcə quruluş üçün bir dəfə yavaş, sonra normal sürətlə təbii deyin."
+}

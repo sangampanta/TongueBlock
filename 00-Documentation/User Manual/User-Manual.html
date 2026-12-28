@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="copyright" content="© 2026 Sangam Panta — CC BY-NC-ND 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<title>TongueBlock — User Manual (v2026.12.0403)</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+    --text: #0F172A;
+    --muted: #5E6E85;
+    --border: #E2E8F0;
+    --accent: #2563EB;
+    --accent-ink: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --surface: #F1F5F9;
+    --teacher: #F0F7FF;
+    --ok: #059669;
+    --ok-soft: #ECFDF5;
+    --ok-ink: #065F46;
+    --radius: 16px;
+    --radius-sm: 10px;
+    --radius-md: 12px;
+    --shadow-sm: 0 1px 2px 0 rgba(15,23,42,.04), 0 1px 3px 0 rgba(15,23,42,.05);
+    --shadow: 0 2px 4px -1px rgba(15,23,42,.05), 0 4px 12px -2px rgba(15,23,42,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #0B0F19;
+      --card: #151D2F;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --border: #26354D;
+      --accent: #3B82F6;
+      --accent-ink: #93C5FD;
+      --accent-soft: #17253D;
+      --surface: #1B263B;
+      --teacher: #16243A;
+      --ok: #10B981;
+      --ok-soft: #062D24;
+      --ok-ink: #6EE7B7;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; }
+  header.hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 28px 28px 24px;
+    margin-bottom: 28px;
+  }
+  header.hero h1 { margin: 0 0 8px; font-size: 1.9rem; line-height: 1.2; letter-spacing: -.02em; }
+  header.hero .meta { margin: 0; color: var(--muted); font-size: .95rem; }
+  header.hero .meta strong { color: var(--text); }
+  .intro { margin: 16px 0 0; }
+  nav.toc {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 20px 24px;
+    margin-bottom: 32px;
+  }
+  nav.toc h2 { margin: 0 0 12px; font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+  nav.toc li { margin: 4px 0; break-inside: avoid; }
+  @media (max-width: 640px) { nav.toc ol { columns: 1; } }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 24px 26px;
+    margin-bottom: 20px;
+  }
+  h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 14px; letter-spacing: -.01em; }
+  h3 { font-size: 1.05rem; margin: 22px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 5px 0; }
+  a { color: var(--accent-ink); text-underline-offset: 2px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  code, kbd {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .9em;
+  }
+  kbd {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-bottom-width: 2px;
+    border-radius: 6px;
+    padding: 1px 6px;
+    white-space: nowrap;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; font-size: .96rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  thead th { background: var(--surface); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tbody tr:last-child td { border-bottom: 0; }
+  .table-scroll { overflow-x: auto; }
+  .callout {
+    background: var(--teacher);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  .yes { color: var(--ok-ink); }
+  .no { color: var(--muted); }
+  footer.site {
+    color: var(--muted);
+    font-size: .88rem;
+    text-align: center;
+    padding-top: 12px;
+  }
+  footer.site a { color: var(--muted); }
+  @media print {
+    body { background: #fff; }
+    section, header.hero, nav.toc { box-shadow: none; border-color: #ccc; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>TongueBlock — User Manual</h1>
+  <p class="meta"><strong>Version:</strong> v2026.12.0403 · <strong>Updated:</strong> 4 December 2026<br>
+  <strong>© 2026 Sangam Panta — CC BY-NC-ND 4.0.</strong> Free to use, download and share; no modification, no commercial use. See <a href="#13-licence-and-credits">Licence and credits</a>.</p>
+  <p class="intro">TongueBlock teaches a language the way you actually speak it: you read a thought in English, say it in the language you are learning, and then check yourself. Nothing is a wall of vocabulary to memorise. You build sentences one block at a time.</p>
+</header>
+
+<nav class="toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#1-what-tongueblock-is">What TongueBlock is</a></li>
+    <li><a href="#2-choosing-a-course">Choosing a course</a></li>
+    <li><a href="#3-how-a-lesson-works">How a lesson works</a></li>
+    <li><a href="#4-the-five-ways-to-practise">The five ways to practise</a></li>
+    <li><a href="#5-practice-tools-in-the-lesson-toolbar">Practice tools in the lesson toolbar</a></li>
+    <li><a href="#6-daily-review-and-quick-sprints">Daily review and quick sprints</a></li>
+    <li><a href="#7-tests-scores-and-reports">Tests, scores and reports</a></li>
+    <li><a href="#8-finding-anything-with-search">Finding anything with search</a></li>
+    <li><a href="#9-settings">Settings</a></li>
+    <li><a href="#10-offline-use-and-installing-the-app">Offline use and installing the app</a></li>
+    <li><a href="#11-keyboard-sound-and-accessibility">Keyboard, sound and accessibility</a></li>
+    <li><a href="#12-courses-and-levels-at-a-glance">Courses and levels at a glance</a></li>
+    <li><a href="#13-licence-and-credits">Licence and credits</a></li>
+  </ol>
+</nav>
+
+<section id="1-what-tongueblock-is">
+  <h2>1. What TongueBlock is</h2>
+  <p>TongueBlock is a self-study app built on <strong>the Building-Block Method</strong>:</p>
+  <ol>
+    <li>Read the English prompt and pause.</li>
+    <li>Build the sentence in the target language <strong>aloud</strong> before looking at the answer.</li>
+    <li>Say the answer twice — once slowly for structure, once naturally for rhythm.</li>
+    <li>Compare what you said with the answer and its pronunciation guide.</li>
+  </ol>
+  <p>Each new lesson introduces one small piece — a word, an ending, a change of word order — and then immediately mixes it with what you already know. You are never handed a bare conjugation table to memorise.</p>
+  <p>Every grammar point comes with <strong>Teacher Insights</strong> in two layers: a precise grammar rule, and a plain analogy written for someone who has never studied grammar before, plus paired examples that show the old form and the new form side by side. The <strong>Spoken Audio Coach</strong> can read those insights aloud for you, in the right voice for each language.</p>
+</section>
+
+<section id="2-choosing-a-course">
+  <h2>2. Choosing a course</h2>
+  <p>Courses are chosen on the <strong>Home</strong> screen. There you will find:</p>
+  <ul>
+    <li><strong>The Continue card</strong> — the course you studied most recently, with its level, lesson, progress and when you were last there. <strong>Continue Lesson</strong> picks up at the exact prompt, <strong>Hands-Free Loop</strong> plays the lesson as an audio loop, and <strong>Start Over</strong> restarts that one lesson (after you confirm).</li>
+    <li><strong>The course list</strong> — one compact row per course. <strong>Your courses</strong> lists the other courses you have started, each with its progress; a tap continues it where you left it. <strong>More courses</strong> lists the rest. Switching courses never clears progress — each course keeps its own.</li>
+    <li><strong>Find a course</strong> — type a course name in English or in its own language (<code>Suomi</code>, <code>Eesti</code>, <code>espanol</code>) to filter the list.</li>
+    <li><strong>I speak</strong> — one button above the list; tap it to choose the language you speak, and the list shows the courses taught from it.</li>
+    <li><strong>Today's momentum</strong> — your streak, the prompts you have completed today, and a daily goal ring if you have set one.</li>
+    <li><strong>Daily Smart Review</strong> and <strong>Quick 3-Min Sprint</strong> — see <a href="#6-daily-review-and-quick-sprints">section 6</a>.</li>
+  </ul>
+  <p>Course switching happens here only. Inside a lesson, the header names the course you are in, and the small language link above the lesson takes you back to the chooser.</p>
+</section>
+
+<section id="3-how-a-lesson-works">
+  <h2>3. How a lesson works</h2>
+  <p>Open a lesson from the <strong>Roadmap</strong> on the left (or from the Roadmap tab on a phone). A lesson shows one prompt at a time:</p>
+  <ul>
+    <li>The <strong>English prompt</strong> sits at the top.</li>
+    <li>You say the answer aloud during the pause.</li>
+    <li><strong>Reveal the answer</strong> to see the target sentence, its pronunciation guide, and a reminder to say it once slowly and once naturally.</li>
+    <li><strong>Previous / Next</strong> move you through the lesson; <strong>Next</strong> on the last prompt becomes <strong>Finish Stage</strong>.</li>
+  </ul>
+  <p>Above the prompt you can open <strong>Lesson Notes, Guide &amp; Insights</strong> — the orientation for that lesson, the key patterns being taught, and the Teacher Insights that explain each shift. The <strong>Key patterns today</strong> row lists the constructions you are practising, so you can see the shape of the lesson before you start. A Nepali lesson always shows the Devanagari script together with its Romanised reading, so you can pronounce a phrase even before you can read the script.</p>
+  <p>The <strong>breadcrumb</strong> above the lesson reads <em>language › stage › lesson</em> on a wide screen; each part is a shortcut back to that place. On a phone the same destinations are in the header and the tab bar.</p>
+</section>
+
+<section id="4-the-five-ways-to-practise">
+  <h2>4. The five ways to practise</h2>
+  <p>The same prompts can be drilled five ways. Switch between them in the lesson toolbar:</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">Mode</th><th scope="col">What you do</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Spoken</strong></td><td>Say the answer out loud; the app listens and shows how close you were.</td></tr>
+        <tr><td><strong>Blocks</strong></td><td>Tap word blocks in the right order to build the sentence. Tiles that look plausible but do not fit are mixed in, so guessing does not work.</td></tr>
+        <tr><td><strong>Written</strong></td><td>Type the answer and check it, with the answer's structure and pronunciation shown after.</td></tr>
+        <tr><td><strong>Match</strong></td><td>Pair English cues with the correct target phrases on a board.</td></tr>
+        <tr><td><strong>Mix of All</strong></td><td>Rotates through the other modes so one lesson does not settle into a single habit.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Each mode can be drilled in <strong>Learn</strong> mode (help available) or checked in a test — see <a href="#7-tests-scores-and-reports">section 7</a>.</p>
+</section>
+
+<section id="5-practice-tools-in-the-lesson-toolbar">
+  <h2>5. Practice tools in the lesson toolbar</h2>
+  <p>Beside the mode switch, the toolbar carries:</p>
+  <ul>
+    <li><strong>Hands-Free</strong> — plays the prompts and answers for you, with a pause long enough to say each answer yourself.</li>
+    <li><strong>Loop</strong> — repeats the current lesson until you stop it.</li>
+    <li><strong>Polish</strong> — drills the prompts you hesitated on. The badge shows how many are waiting.</li>
+    <li><strong>Test Lesson</strong> — runs the current lesson as a short check.</li>
+    <li><strong>Flow speed</strong> and <strong>audio speed</strong> — how long the hands-free pause is, and how fast the voice speaks.</li>
+    <li><strong>Coach</strong> — plays the Teacher Insights for the lesson aloud.</li>
+    <li><strong>Reset Lesson</strong> — clears your progress for this lesson after you confirm.</li>
+  </ul>
+  <p>On a narrow screen some of these move into the <strong>⋯</strong> menu, so the row always fits. A chip is never removed — only relocated.</p>
+</section>
+
+<section id="6-daily-review-and-quick-sprints">
+  <h2>6. Daily review and quick sprints</h2>
+  <p>Two short routines keep earlier material alive:</p>
+  <ul>
+    <li><strong>Daily Smart Review</strong> — shows the prompts that are due for review today. Prompts you found hard come back sooner; ones you know well come back later. When nothing is due, the card still opens the review hub and tells you what is next.</li>
+    <li><strong>Quick 3-Min Sprint</strong> — a short mixed session drawn only from material you have already reached. You choose the course, the scope (all your progress, this stage, or this lesson) and the mode, and Start tells you the exact session size. If fewer than four prompts are available, the sprint stays locked rather than sampling material you have not learned.</li>
+  </ul>
+</section>
+
+<section id="7-tests-scores-and-reports">
+  <h2>7. Tests, scores and reports</h2>
+  <ul>
+    <li><strong>Stage test</strong> — offered at the end of every stage in the Roadmap.</li>
+    <li><strong>Level test</strong> — offered from the level banner at the top of the Plan card; you can retake it.</li>
+    <li><strong>Scorecard</strong> — appears after a test or sprint, with the result and the next action: retake, polish the missed prompts, or move on.</li>
+  </ul>
+  <p><strong>Reports &amp; Diagnostics</strong> (from the streak button on Home, or the Reports tab) has two tabs:</p>
+  <ul>
+    <li><strong>Test Report</strong> — overview figures, a 30-day activity heatmap, a grammar radar of what you have covered, and your test history. Tap a history row to open that test's scorecard.</li>
+    <li><strong>Lesson Report</strong> — your polish list, and a <strong>re-study</strong> section that can drill every unresolved miss from a past test, cleared by one short gate test.</li>
+  </ul>
+</section>
+
+<section id="8-finding-anything-with-search">
+  <h2>8. Finding anything with search</h2>
+  <p>Press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd> on Windows and Linux), or use the search control in the header — on a phone it rides the lesson toolbar. Search reaches every part of the curriculum: level names, stage names, lesson titles, lesson notes and guides, key-pattern chips, and every prompt's English text, target answer and pronunciation.</p>
+</section>
+
+<section id="9-settings">
+  <h2>9. Settings</h2>
+  <p>Settings is one panel with seven tabs:</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">Tab</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Audio &amp; Voice</strong></td><td>Voice choice per language, speech tempo, spoken voice volume and interface sound volume.</td></tr>
+        <tr><td><strong>Practice</strong></td><td>Hands-Free Flow Speed, and Thinking Time — how long the pause is before the answer.</td></tr>
+        <tr><td><strong>Appearance</strong></td><td>Light or dark theme.</td></tr>
+        <tr><td><strong>Progress &amp; Backup</strong></td><td>Your progress, and how to keep or restore it.</td></tr>
+        <tr><td><strong>Shortcuts</strong></td><td>The full keyboard shortcut list.</td></tr>
+        <tr><td><strong>Community Stats</strong></td><td>Aggregate course statistics shared by learners.</td></tr>
+        <tr><td><strong>About</strong></td><td>The version you are running, credits, the website, and <strong>Download App</strong>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Sound effects and haptics can be switched off independently. Interface sounds never play while the voice is speaking, and haptic feedback appears only on devices that support it.</p>
+</section>
+
+<section id="10-offline-use-and-installing-the-app">
+  <h2>10. Offline use and installing the app</h2>
+  <p>TongueBlock works without a connection once it has loaded. To keep it on your device:</p>
+  <ul>
+    <li>Open <strong>Download App</strong> (in the footer on a wide screen, or in <strong>Settings → About</strong> on a phone) and install it. It then opens like any other app, and updates itself when you are online.</li>
+    <li><strong>Downloadable course files</strong> are also available for each course: a single self-contained file that runs offline in any browser, with no installation and no account.</li>
+  </ul>
+  <p>If a new version is ready while the app is open, a small banner offers to reload into it.</p>
+</section>
+
+<section id="11-keyboard-sound-and-accessibility">
+  <h2>11. Keyboard, sound and accessibility</h2>
+  <ul>
+    <li><kbd>⌘K</kbd> / <kbd>Ctrl+K</kbd> opens search; <kbd>P</kbd> opens Polish mode; <kbd>Esc</kbd> closes a dialog. The <strong>Shortcuts</strong> tab lists the rest.</li>
+    <li>Rows, cards and history entries can be reached and activated with <kbd>Tab</kbd>, <kbd>Enter</kbd> and <kbd>Space</kbd>.</li>
+    <li>The interface has visible focus outlines, readable contrast in both themes, and respects the system reduced-motion preference.</li>
+    <li>Haptics are available on supported devices only — iPhones and iPads do not offer them in any browser, so the setting simply has no effect there.</li>
+  </ul>
+</section>
+
+<section id="12-courses-and-levels-at-a-glance">
+  <h2>12. Courses and levels at a glance</h2>
+  <p><strong>Courses:</strong> Finnish, Estonian, Nepali and Spanish (Spain), plus <strong>English</strong> taught from Finnish, Estonian, Spanish and Nepali.</p>
+  <p><strong>Levels</strong> (identical scope in every course, with each language's own appendix where its grammar needs one):</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">Level</th><th scope="col">Focus</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Level 1 — Foundation Blocks</strong></td><td>Building sentences: present tense, cases, negation, questions, commands, future and past.</td></tr>
+        <tr><td><strong>Level 1.1 — Sound &amp; Numbers</strong></td><td>Vowels, rhythm, the spoken alphabet, counting, money and ordinals.</td></tr>
+        <tr><td><strong>Level 1.2 — Grammar Inventory</strong></td><td>A lookup shelf: pronouns, cases, the present-tense person matrix, negation and question patterns.</td></tr>
+        <tr><td><strong>Level 2 — Structural Expansion</strong></td><td>Conditionals, reported speech, participles, complex clauses and repairing a sentence mid-flow.</td></tr>
+        <tr><td><strong>Level 3 — Conversational Flow</strong></td><td>Everyday expressions and conversational fluency.</td></tr>
+        <tr><td><strong>Level 3.1 — Spoken &amp; Written Registers</strong></td><td>Formal versus casual language, in writing and in speech. Available for Finnish, Estonian and Spanish so far.</td></tr>
+        <tr><td><strong>Level 4 — Word Architecture</strong></td><td>Word families, compounds, endings, case families and high-frequency vocabulary.</td></tr>
+        <tr><td><strong>Level 5 — Real-World Scenarios</strong></td><td>Applied translation: first contact, travel, requests, conversation, and filling the gaps.</td></tr>
+        <tr><td><strong>Level 6 — Master Dialogues</strong></td><td>Narrative dialogue built from each country's own folklore.</td></tr>
+        <tr><td><strong>Level 7 — Exam &amp; Certification</strong></td><td>A CEFR examination path from A1 to C2.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="13-licence-and-credits">
+  <h2>13. Licence and credits</h2>
+  <p><strong>© 2026 Sangam Panta.</strong> TongueBlock is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">&nbsp;</th><th scope="col">&nbsp;</th></tr></thead>
+      <tbody>
+        <tr><td class="yes">✅ <strong>Share</strong></td><td>Copy and redistribute the app and its lessons in any medium or format.</td></tr>
+        <tr><td class="yes">✅ <strong>Attribution</strong></td><td>Give appropriate credit, link to the licence, and indicate if changes were made.</td></tr>
+        <tr><td class="no">❌ <strong>NonCommercial</strong></td><td>You may not use the material for commercial purposes.</td></tr>
+        <tr><td class="no">❌ <strong>NoDerivatives</strong></td><td>If you remix, transform or build upon the material, you may not distribute the modified material.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The licence notice travels with the app: it is embedded in every distributed page, shown in <strong>Settings → About</strong>, and printed in the site footer.</p>
+</section>
+
+<footer class="site">
+  <p>TongueBlock User Manual · v2026.12.0403 · © 2026 Sangam Panta · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></p>
+</footer>
+
+</div>
+</body>
+</html>

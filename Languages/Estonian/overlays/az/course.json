@@ -1,0 +1,49 @@
+{
+  "id": "az-et",
+  "order": 110,
+  "from": "az",
+  "to": "et",
+  "nativeName": "Eston dili",
+  "title": "TongueBlock Eesti — Eston dili",
+  "pause": "PAUS / FASİLƏ — Estonca ucadan qurun",
+  "pause_roman": "",
+  "micro": "Rahat olun. Əzbərləməyin. Sadəcə ucadan qurun.",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "Cümlə qurmağın əsasları · əsas fellər, suallar və inkar"
+    },
+    "sound_and_numbers": {
+      "desc": "Səs laboratoriyası və rəqəmlər · eston əlifbası, uzun və qısa səslər, qoşa samitlər və saymaq qaydası"
+    },
+    "grammar_inventory": {
+      "desc": "Sürətli rəf · əvəzlik və hal cədvəli, indiki zaman, inkar mexanizmi və sual pilləkəni"
+    },
+    "structural_expansion": {
+      "desc": "Budaq cümlələr, şərt forması, keçmiş zamanlar və mürəkkəb cümlələrin düzəldilməsi"
+    },
+    "conversational_flow": {
+      "desc": "Təbii danışıq blokları, bağlayıcılar və gündəlik axıcılıq"
+    },
+    "register": {
+      "desc": "Canlı eston dili · qısalmış formalar, aşınmış sonluqlar, birləşən bağlayıcılar və üslub seçimi"
+    },
+    "word_architecture": {
+      "desc": "Söz ailələri, mürəkkəb sözlər, şəkilçilər və hal qəlibləri"
+    },
+    "real_world_scenarios": {
+      "desc": "Praktiki tapşırıqlar · səyahət, xahişlər, söhbət və anlaşılmazlığın düzəldilməsi"
+    },
+    "master_dialogues": {
+      "desc": "Eston xalq nağılları, Estoniyada gündəlik həyat, danışıq blokları və canlı nitq"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · rəsmi yaşayış icazəsi və vətəndaşlıq imtahanları"
+    }
+  },
+  "download": {
+    "title": "TongueBlock Eesti — Azərbaycan → Eston",
+    "meta": "Azerbaijani → Estonian · 10 Levels · Standalone Offline",
+    "desc": "Azərbaycan dilində danışanlar üçün telefon və kompüterdə oflayn işləyən tam eston dili kursu.",
+    "button": "Download Azerbaijani → Estonian (.html)"
+  }
+}

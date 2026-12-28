@@ -1,0 +1,19 @@
+{
+  "code": "az",
+  "name": "Azerbaijani",
+  "autonym": "Azərbaycan",
+  "flag": "🇦🇿",
+  "file": "Azerbaijani",
+  "levelNames": {
+    "foundation_blocks": "Səviyyə 1: Əsas bloklar",
+    "sound_and_numbers": "Səviyyə 1.1: Səslər və rəqəmlər",
+    "grammar_inventory": "Səviyyə 1.2: Qrammatika rəfi",
+    "structural_expansion": "Səviyyə 2: Strukturun genişlənməsi",
+    "conversational_flow": "Səviyyə 3: Danışıq axını",
+    "register": "Səviyyə 3.1: Danışıq və yazı üslubu",
+    "word_architecture": "Səviyyə 4: Söz quruluşu",
+    "real_world_scenarios": "Səviyyə 5: Real həyat situasiyaları",
+    "master_dialogues": "Səviyyə 6: Ustalıq dialoqları",
+    "exam_certification": "Səviyyə 7: İmtahanlar və C2 səviyyəsi"
+  }
+}

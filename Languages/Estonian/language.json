@@ -1,0 +1,19 @@
+{
+  "code": "et",
+  "name": "Estonian",
+  "autonym": "Eesti",
+  "flag": "🇪🇪",
+  "file": "Estonian",
+  "levelNames": {
+    "foundation_blocks": "Tase 1: Põhiplokid",
+    "sound_and_numbers": "Tase 1.1: Häälikud ja numbrid",
+    "grammar_inventory": "Tase 1.2: Grammatikariiul",
+    "structural_expansion": "Tase 2: Struktuuri laiendamine",
+    "conversational_flow": "Tase 3: Vestluse voolavus",
+    "register": "Tase 3.1: Kõnekeel ja kirjakeel",
+    "word_architecture": "Tase 4: Sõnaehitus",
+    "real_world_scenarios": "Tase 5: Päriselu olukorrad",
+    "master_dialogues": "Tase 6: Meisterdialoogid",
+    "exam_certification": "Tase 7: Eksamid ja C2-tase"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "en-es",
+  "order": 40,
+  "from": "en",
+  "to": "es",
+  "title": "TongueBlock Español — Spanish",
+  "pause": "PAUSA / PAUSE — Constrúyelo en voz alta",
+  "pause_roman": "",
+  "micro": "Relax. Do not memorize. Just build aloud.",
+  "levels": {
+    "sound_and_numbers": {
+      "desc": "The Toolkit & Momentum Bridge · Castilian sounds (th, kh, the trilled rr, ñ), the spoken alphabet & counting architecture"
+    },
+    "grammar_inventory": {
+      "desc": "The Lookup Shelf · pronoun table, present-tense matrix, negative engine & question ladder"
+    },
+    "structural_expansion": {
+      "desc": "The subjunctive switch, future & conditional, preterite vs imperfect, irregular families, por / para"
+    },
+    "register": {
+      "desc": "Real street speech in Spain · tú / usted, cansao and pa, colloquial words, vale / venga / o sea & WhatsApp Spanish"
+    },
+    "word_architecture": {
+      "desc": "Word families, verb + noun compounds, -ero / -ería / -ción / -mente, diminutives & verb prepositions"
+    },
+    "real_world_scenarios": {
+      "desc": "Practical drills · bars and markets, travel, plans and requests, health & the preposition ladder"
+    },
+    "master_dialogues": {
+      "desc": "Spanish folk tales (the fox and the wolf, Medio Pollito, Juan sin Miedo), culture and daily life & storytelling"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · DELE, CCSE & SIELE situations for living in Spain"
+    }
+  },
+  "download": {
+    "title": "TongueBlock Español (Spanish Standalone)",
+    "meta": "Spanish (Spain) Only · 10 Levels",
+    "desc": "Dedicated single-language file for focused Spanish learning on mobile.",
+    "button": "Download Spanish Standalone (.html)"
+  }
+}

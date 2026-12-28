@@ -1,0 +1,19 @@
+{
+  "code": "fi",
+  "name": "Finnish",
+  "autonym": "Suomi",
+  "flag": "🇫🇮",
+  "file": "Finnish",
+  "levelNames": {
+    "foundation_blocks": "Taso 1: Peruspalikat",
+    "sound_and_numbers": "Taso 1.1: Äänteet ja numerot",
+    "grammar_inventory": "Taso 1.2: Kielioppihylly",
+    "structural_expansion": "Taso 2: Rakenteiden laajennus",
+    "conversational_flow": "Taso 3: Keskustelun virtaus",
+    "register": "Taso 3.1: Puhekieli ja yleiskieli",
+    "word_architecture": "Taso 4: Sanojen rakennus",
+    "real_world_scenarios": "Taso 5: Arjen tilanteet",
+    "master_dialogues": "Taso 6: Mestaridialogit",
+    "exam_certification": "Taso 7: Tutkinnot ja C2-taso"
+  }
+}

@@ -1,0 +1,292 @@
+/* TongueBlock shared visual and responsive contract.
+   © 2026 Sangam Panta — CC BY-NC-ND 4.0.
+   Width chooses navigation; height chooses density; installation supplies safe areas. */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --control-h: 44px;
+  --page-gutter: clamp(14px, 2.5vw, 24px);
+  /* Mobile-first: the phone's bottom tab bar is the default footprint; >=921px removes it. */
+  --tabbar-h: calc(64px + env(safe-area-inset-bottom, 0px));
+  --actionbar-h: 0px;
+  --keyboard-inset: 0px;
+  --viewport-offset-top: 0px;
+  --viewport-height: 100dvh;
+  --bottom-chrome: calc(var(--tabbar-h) + var(--actionbar-h));
+}
+
+body { --bottom-chrome: calc(var(--tabbar-h) + var(--actionbar-h)); }
+
+/* The controls keep the brand; sentence content receives the strongest visual weight. */
+/* Mobile-first shell: one column with clearance for the tab bar; the sidebar column arrives at >=921px. */
+.shell { display: block; max-width: 1280px; padding: var(--page-gutter);
+  padding-bottom: calc(var(--tabbar-h) + 24px); }
+#player, .bubble .body, .match-column, .written-zone { min-width: 0; }
+.card { padding: clamp(16px, 2vw, 24px); box-shadow: var(--shadow-sm); }
+.side-card, .bubble .body, .insight-box, .match-zone { box-shadow: none; }
+.bubble .body { padding: clamp(12px, 2vw, 20px); border-color: var(--border); }
+.bubble.correction .body { background: var(--card); border-left: 3px solid var(--accent); }
+.day-title { font-size: clamp(1.25rem, 2.2vw, 1.625rem); line-height: 1.4; overflow-wrap: anywhere; }
+.bubble .en { font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.55; }
+.bubble .ans, .bubble.correction .ans { font-size: clamp(1.4rem, 2.4vw, 1.875rem); line-height: 1.5; }
+.bubble .ans-roman, .bubble.correction .pron, .hook-ans-rom, .hook-ans-pron { font-size: 1rem; line-height: 1.6; }
+.bubble .ans-roman { color: var(--text); font-weight: 500; }
+.bubble.correction .pron { color: var(--muted); background: transparent; border-color: transparent; padding: 4px 0; letter-spacing: normal; }
+.bubble .en, .ans, .ans-roman, .pron, .match-tile-text, .match-tile-roman,
+.hook-en, .hook-ans-main, .chip-text { overflow-wrap: anywhere; word-break: normal; }
+.bubble.correction .ans[lang="ne"], [lang="ne"] { line-height: 1.65; letter-spacing: normal; }
+.insight-box, .insight-box p, .insight-examples .insight-ex-row,
+.source-guide, .guide-accordion-content { font-size: 1rem; line-height: 1.7; }
+.source-guide p, .source-guide li, .insight-box p { max-width: 70ch; }
+.insight-examples { padding: 12px; border: 0; background: var(--surface); }
+.insight-box .insight-title, .insight-examples .insight-ex-title,
+.bubble .who, .section-label, .mod-label, .natural-cue, .confidence-bar .cue,
+.sticky-counter, .dialogue-turn-rom, .dialogue-turn-en { font-size: .875rem; line-height: 1.5; }
+.insight-box .insight-title, .insight-examples .insight-ex-title, .bubble .who {
+  text-transform: none; letter-spacing: .01em;
+}
+.pause-btn .sub-text, .guide-callout { font-size: 1rem; line-height: 1.6; }
+.insight-box { padding: 16px; background: var(--surface); border: 0; border-left: 3px solid var(--accent); }
+.side-card h3 { font-size: .8125rem; letter-spacing: .05em; }
+.tab-item { font-size: .8125rem; }
+
+/* Learning text can be copied; draggable/tappable drill tiles retain their own selection rules. */
+.bubble .en, .bubble .ans, .bubble .ans-roman, .bubble .pron,
+.source-guide, .insight-box, .hook-en, .hook-ans-box, .journey-sample {
+  user-select: text; -webkit-user-select: text; -webkit-touch-callout: default;
+}
+
+/* Shared controls: space gives way before words do. */
+.nav-btn, .rate-btn, .icon-btn, .pill, .settings-tab-btn, .test-quit-btn,
+.hf-button, .hf-close { min-height: var(--control-h); }
+.nav-btn, .rate-btn { min-width: 0; font-size: .875rem; line-height: 1.4; }
+.nav-btn { padding: 10px 14px; box-shadow: none; }
+.confidence-actions { flex-wrap: wrap; }
+.rate-btn { padding: 10px 14px; }
+.resume-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); width: 100%; }
+.resume-actions .nav-btn { max-width: none; white-space: normal; }
+.journey-body .nav-btn, .journey-entry-actions .nav-btn { white-space: normal; overflow-wrap: normal; }
+.bubble-head { flex-wrap: wrap; gap: 8px; }
+.bubble-tools { flex-wrap: wrap; }
+body :is(button, a[href], input, select, textarea, summary, [tabindex]):not([role="dialog"]):focus-visible {
+  outline: 3px solid var(--border-focus); outline-offset: 3px;
+}
+button:disabled { cursor: default; opacity: .55; transform: none; box-shadow: none; }
+.chip-badge { background: var(--amber-ink); color: var(--card); }
+.update-btn-action { background: var(--accent-solid); box-shadow: none; }
+.settings-tab-btn { font-size: .875rem; }
+.test-quit-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; }
+
+/* Opaque theme surfaces avoid a white navigation bar or blue-black sheet in Sepia/OLED. */
+:root[data-theme] .tabbar,
+:root[data-theme] #drillCard .player-nav,
+:root[data-theme] .toolbar-more-menu,
+:root[data-theme] .update-banner {
+  background: var(--card); color: var(--text); border-color: var(--border);
+}
+.toast, .update-banner { bottom: calc(var(--actionbar-h) + 16px); }
+.toast { background: var(--text); color: var(--card); border-radius: 12px;
+  max-width: min(440px, calc(100% - 2 * var(--page-gutter))); width: max-content;
+  white-space: normal; text-align: center; line-height: 1.5; }
+
+/* Hands-free is a labelled player, not another toolbar chip. */
+.hf-transport {
+  position: sticky; top: calc(12px + env(safe-area-inset-top, 0px)); z-index: 45;
+  container-type: inline-size; container-name: handsfree;
+  padding: 16px; margin: 0 0 20px; background: var(--card);
+  border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow);
+}
+.hf-head { position: relative; padding-right: 44px; min-height: 28px; }
+.hf-title { font-size: 1rem; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
+.hf-close { position: absolute; right: -6px; top: -10px; min-width: 44px;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; color: var(--muted); }
+.hf-meta, .hf-status { font-size: .875rem; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
+.hf-meta { margin-top: 4px; }
+.hf-status { min-height: 1.5em; color: var(--accent-ink); margin-top: 2px; }
+.hf-controls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.hf-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-width: 0; padding: 10px 8px; border: 1px solid var(--border); border-radius: 10px;
+  font-size: .875rem; font-weight: 600; line-height: 1.3; background: var(--surface); white-space: nowrap; }
+.hf-primary { background: var(--accent-solid); color: #fff; border-color: var(--accent-solid); }
+.hf-button:hover:not(:disabled), .hf-close:hover { border-color: var(--accent); }
+.hf-primary:hover { background: var(--accent-solid-hover); }
+body.handsfree-visible #drillCard .player-nav,
+body.handsfree-visible .autoplay-status-banner,
+body.handsfree-visible #autoPlayBtn { display: none; }
+@container handsfree (max-width: 440px) {
+  .hf-controls { grid-template-columns: 44px minmax(80px, 1fr) 44px 44px; }
+  .hf-button:not(.hf-primary) .hf-button-label { display: none; }
+}
+
+@media (min-width: 921px) {
+  body.handsfree-visible .drill-progress-sticky { position: static; }
+}
+
+/* A dialog has one scrolling body, visible header and bounded viewport footprint. */
+.modal-backdrop { padding: clamp(12px, 5vh, 48px) var(--page-gutter); }
+.modal-box { box-sizing: border-box; max-height: calc(var(--viewport-height) - 2 * clamp(12px, 5vh, 48px)); min-height: 0; }
+.modal-header { flex: 0 0 auto; gap: 12px; }
+.modal-header h3 { line-height: 1.4; }
+.modal-body { min-height: 0; overflow-y: auto; overscroll-behavior-y: contain; line-height: 1.6; }
+.modal-body .translit, .journey-body .translit { font-size: 1rem; line-height: 1.6; }
+.modal-body .nav-btn { flex-shrink: 0; }
+.table-wrap { max-width: 100%; overscroll-behavior-x: contain; }
+
+/* Desktop (second): no tab bar, sidebar column beside the player. */
+@media (min-width: 921px) {
+  :root { --tabbar-h: 0px; }
+  .shell { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px;
+    padding: var(--page-gutter); }
+}
+
+.tabbar { min-height: var(--tabbar-h); }
+
+@media (max-width: 920px) {
+  body.drill-active #drillCard { padding-bottom: calc(var(--actionbar-h) + 24px) !important; }
+  #drillCard .player-nav { bottom: calc(var(--tabbar-h) + var(--keyboard-inset));
+    padding: 10px max(14px, env(safe-area-inset-right, 0px)) 10px max(14px, env(safe-area-inset-left, 0px)); }
+  .hf-transport { position: fixed; left: 0; right: 0; top: auto;
+    bottom: calc(var(--tabbar-h) + var(--keyboard-inset)); z-index: 850;
+    margin: 0; border-radius: 16px 16px 0 0; border-bottom: 0;
+    padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px));
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, .12); }
+  body.drill-active .toast, body.drill-active .update-banner {
+    bottom: calc(var(--bottom-chrome) + var(--keyboard-inset) + 16px);
+  }
+  .toast, .update-banner { bottom: calc(var(--tabbar-h) + var(--keyboard-inset) + 16px); }
+  .mode-btn { font-size: .875rem; }
+  .journey-playback { padding: 12px; }
+  .bubble { gap: 8px; }
+}
+
+@media (max-width: 640px) {
+  .modal-backdrop { padding: 0; }
+  .modal-box { max-height: calc(var(--viewport-height) - max(16px, env(safe-area-inset-top, 0px))); }
+  #settingsModal .modal-box { height: min(46rem, calc(var(--viewport-height) - max(16px, env(safe-area-inset-top, 0px)))); }
+  .modal-body { padding: 16px 16px calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .bubble .ava { width: 28px; height: 28px; font-size: .8125rem; }
+  .bubble .body { padding: 12px; }
+  .source-guide, .guide-accordion-content { line-height: 1.7; }
+  .hf-controls { grid-template-columns: 44px minmax(80px, 1fr) 44px 44px; }
+  .hf-button:not(.hf-primary) .hf-button-label { display: none; }
+  /* Keep Written's useful larger input; prevent focus zoom in smaller search/form fields. */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: max(1rem, 16px); }
+  .written-input { font-size: 1.125rem !important; }
+}
+
+/* Wide landscape phones and split windows need a height policy as well as a width policy. */
+@media (max-height: 500px) {
+  .modal-backdrop { padding: 8px max(8px, env(safe-area-inset-right, 0px)) 8px max(8px, env(safe-area-inset-left, 0px)); align-items: center; }
+  .modal-box, #settingsModal .modal-box { max-height: calc(var(--viewport-height) - 16px); border-radius: 12px; border: 1px solid var(--border); }
+  #settingsModal .modal-box { height: calc(var(--viewport-height) - 16px); }
+  .modal-header { padding: 8px 12px; }
+  .modal-box::before { display: none; }
+  .settings-tabs { padding-inline: 8px; }
+  .modal-body { padding: 12px 12px max(12px, env(safe-area-inset-bottom, 0px)); }
+  .card { padding: 14px; }
+  .hf-title { display: none; }
+  .hf-head { min-height: 0; }
+  .hf-close { top: -4px; }
+  .hf-meta { padding-right: 40px; margin-top: 0; }
+  .hf-status { font-size: .8125rem; }
+  .hf-controls { margin-top: 6px; }
+  .hf-transport { padding-block: 8px; }
+  .journey-playback { padding: 8px; margin-bottom: 8px; }
+}
+
+/* visualViewport handles browsers whose keyboard reduces only the visual viewport.
+   Native resizing still works with the CSS viewport fallback and no JavaScript API. */
+body.keyboard-open { --tabbar-h: 0px; }
+body.keyboard-open .tabbar { display: none; }
+body.keyboard-open .modal-backdrop { top: var(--viewport-offset-top); bottom: auto; height: var(--viewport-height); }
+body.keyboard-open .toolbar-more-menu { bottom: var(--keyboard-inset); max-height: calc(var(--viewport-height) - 16px); overflow-y: auto; }
+body.keyboard-open #drillCard .player-nav { bottom: var(--keyboard-inset); }
+
+@media (any-pointer: coarse) {
+  button, select, summary { min-height: 44px; }
+  .icon-btn, .modal-close, .hf-close { min-width: 44px; }
+}
+@media (hover: none) {
+  .hf-button:active, .hf-close:active { opacity: .75; }
+}
+
+/* ---- Touch & legibility polish (phone first) ---- */
+
+/* The "mark practised" checkbox in the roadmap is 22px. On touch screens its label wrapper grows the
+   tap area to 44x44 without moving anything: the padding is cancelled by an equal negative margin. */
+.cb-hit { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+@media (pointer: coarse) {
+  .cb-hit { padding: 11px; margin: -11px; }
+  /* Written mode's accent keys (ä ö å …) were 36-38px and are tapped repeatedly while typing. 44px tall,
+     40px wide: a full 44px width wrapped the third key onto a second line at 390px. */
+  .accent-key { min-width: 40px; height: 44px; }
+}
+
+/* Nothing a learner has to read drops below 12px. These labels were 10.9-11.8px. */
+.plan-toggle-all-btn, .stage-badge-progress, .day-row .count, .notes-summary-badge,
+.notes-section-label, .resume-badge { font-size: .75rem; }
+@media (max-width: 640px) { .brand .sub { font-size: .75rem; } }
+
+/* Landscape phones: 390px of height cannot afford a 64px tab bar plus a sticky header. Keep the bar
+   but lay each tab out as icon-beside-label, which gives ~16px of lesson back (--tabbar-h drives the
+   fixed Next/Previous bar, toast and content clearance, so everything follows). */
+@media (max-width: 920px) and (max-height: 500px) {
+  :root { --tabbar-h: calc(48px + env(safe-area-inset-bottom, 0px)); }
+  .tabbar { padding-top: 2px; padding-bottom: calc(2px + env(safe-area-inset-bottom, 0px)); }
+  .tab-item { flex-direction: row; gap: 8px; padding: 2px 6px; }
+}
+
+
+/* v2026.11.1702 — hands-free first lesson toolbar (phone / tablet).
+   Hands-Free is the primary action of a lesson: a labelled, accent-filled, full-width button that is
+   always on screen; Loop and the other tools sit in a row under it; the labelled mode switch is the
+   last row. Colours come only from theme tokens, so every colour theme keeps working. */
+@media (max-width: 920px) {
+  body.drill-toolbar .player-toolbar { flex-wrap: wrap; row-gap: 8px; align-items: flex-start; }
+  body.drill-toolbar .player-toolbar .toolbar-actions { order: 1; flex: 1 1 0; min-width: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; overflow: visible; }
+  body.drill-toolbar .player-toolbar .toolbar-more { order: 2; flex: 0 0 auto; }
+  body.drill-toolbar .player-toolbar .mode-switch { order: 3; flex: 1 1 100%; display: flex; overflow: visible; }
+  body.drill-toolbar .player-toolbar .mode-btn { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 8px 4px; font-size: .8125rem; gap: 6px; }
+  body.drill-toolbar .player-toolbar .mode-btn .mode-label { display: inline; }
+  body.drill-toolbar .toolbar-actions #autoPlayBtn {
+    flex: 0 0 auto; width: 152px; min-width: 152px; height: 48px; padding: 0 14px; gap: 8px; justify-content: center;
+    font-size: 1rem; font-weight: 700; border-radius: 14px; white-space: nowrap;
+    background: var(--accent-solid); color: #fff; border: 1px solid var(--accent-solid);
+  }
+  body.drill-toolbar .toolbar-actions #autoPlayBtn .chip-label { display: inline; }
+  body.drill-toolbar .toolbar-actions #autoPlayBtn:hover { background: var(--accent-solid-hover); }
+  body.drill-toolbar .toolbar-actions #autoPlayBtn.active { background: var(--brick, #B45309); border-color: var(--brick, #B45309); }
+}
+
+/* Phone layout fixes (local phone test, 2026-12-09) ------------------------------------------
+   1. The landing view had 24px bottom padding against the fixed 64px tab bar, so its last
+      control ("Download Offline App") sat under the bar and could not be tapped.
+   2. Once a prompt is revealed the player's Next bar becomes fixed above the tab bar
+      (--actionbar-h), but the shell only cleared the tab bar, so the "Key patterns today"
+      chips stayed under the Next bar at max scroll. --bottom-chrome is tab bar + action bar.
+   3. Roadmap lesson and stage titles were cut to one line (~half the title); they wrap (up to three lines).
+   4. At 320px the mode switch's own width pushed the page 3px sideways. */
+@media (max-width: 920px) {
+  #viewLanding { padding-bottom: calc(var(--tabbar-h) + 24px); }
+  body.drill-active .shell { padding-bottom: calc(var(--bottom-chrome) + 24px); }
+  body.drill-toolbar .player-toolbar .mode-switch { min-width: 0; max-width: 100%; box-sizing: border-box; }
+}
+.day-row .dt, .stage-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+/* The Settings / Reports tab strip scrolls sideways on narrow screens (see `.settings-tabs`).
+   Phones hide the scrollbar, so the strip fades at whichever edge has more tabs beyond it. */
+.settings-tabs.more-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+.settings-tabs.more-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to left, #000 calc(100% - 36px), transparent); }
+.settings-tabs.more-left.more-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); }

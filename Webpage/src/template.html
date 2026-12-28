@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<!--
+  TongueBlock — The Building-Block Method
+  Copyright (c) 2026 Sangam Panta. All rights reserved.
+
+  Licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+  International License (CC BY-NC-ND 4.0). You are free to use, download and share
+  this app with attribution; modification and commercial use are not permitted.
+
+  https://creativecommons.org/licenses/by-nc-nd/4.0/
+-->
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <script>
+    /* Earliest timestamp we control, used only for the local Diagnostics panel (Settings ▸
+       About): "time from page start to the Home screen on this device". Nothing is uploaded. */
+    window.__TB_BOOT_T0 = (window.performance && performance.now) ? performance.now() : 0;
+  </script>
+  <script>
+    if (window.location.protocol.indexOf('http') === 0) {
+      var _mf = document.createElement('link');
+      _mf.rel = 'manifest';
+      _mf.href = 'manifest.json';
+      document.head.appendChild(_mf);
+    }
+  </script>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="TongueBlock">
+  <meta name="copyright" content="© 2026 Sangam Panta — CC BY-NC-ND 4.0">
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+  <meta name="theme-color" content="#FBFBFA">
+  <script>
+    /* Runs before first paint so a dark-mode user never sees a light flash. The same
+       four-value whitelist as applyTheme() in 04_navigation.js: light, dark, oled
+       (pure black), sepia (warm paper). An unknown/removed value falls back to the
+       OS preference rather than applying a theme with no styles. */
+    (function () {
+      try {
+        var THEME_COLORS = { light: '#FBFBFA', dark: '#0B0F19', oled: '#000000', sepia: '#FDFBF7' };
+        var t = localStorage.getItem('tongueblock.theme') || localStorage.getItem('langdaily.theme');
+        if (!THEME_COLORS[t]) {
+          t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+        var mc = document.querySelector('meta[name="theme-color"]');
+        if (mc) mc.setAttribute('content', THEME_COLORS[t] || THEME_COLORS.light);
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="__ICON_32__">
+  <link rel="apple-touch-icon" sizes="180x180" href="__ICON_180__">
+  <title>TongueBlock — Hands-Free Language Learning</title>
+  <!-- Search & social metadata. `__CANONICAL_URL__` is replaced per artefact by build.py, so a
+       standalone download canonicalises to its own file instead of the multi-language index. -->
+  <meta name="description"
+    content="Hands-free courses: Finnish, Estonian, Nepali, Spanish and Azerbaijani from English; English from all five; Estonian from Azerbaijani. Free, offline, no account.">
+  <link rel="canonical" href="__CANONICAL_URL__">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Sangam Panta">
+  <meta name="application-name" content="TongueBlock">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TongueBlock">
+  <meta property="og:title" content="TongueBlock — Hands-Free Language Learning">
+  <meta property="og:description"
+    content="Hands-free courses: Finnish, Estonian, Nepali, Spanish and Azerbaijani from English; English from all five; Estonian from Azerbaijani. Free, offline, no account.">
+  <meta property="og:url" content="__CANONICAL_URL__">
+  <meta property="og:image" content="__SITE_URL__/og-image.png?v=20261204">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TongueBlock — Hands-Free Language Learning. The Building-Block Method. Free, no account, works offline.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TongueBlock — Hands-Free Language Learning">
+  <meta name="twitter:description"
+    content="Hands-free courses: Finnish, Estonian, Nepali, Spanish and Azerbaijani from English; English from all five; Estonian from Azerbaijani. Free, offline, no account.">
+  <meta name="twitter:image" content="__SITE_URL__/og-image.png?v=20261204">
+  <meta name="twitter:image:alt" content="TongueBlock — Hands-Free Language Learning. The Building-Block Method.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "TongueBlock",
+      "alternateName": "TongueBlock — Hands-Free Language Learning",
+      "url": "__SITE_URL__/",
+      "description": "Hands-free courses: Finnish, Estonian, Nepali, Spanish and Azerbaijani from English; English from all five; Estonian from Azerbaijani. Free, offline, no account.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any web browser (desktop, phone, installable offline PWA)",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "fi", "et", "ne", "es", "az"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "creator": { "@type": "Person", "name": "Sangam Panta" },
+      "image": "__SITE_URL__/og-image.png?v=20261204",
+      "featureList": [
+        "Hands-free audio walkthroughs and bilingual Spoken Coach",
+        "Spoken, word-block, written and match drill modalities",
+        "Dual-layer grammar and plain-language Teacher Insights",
+        "Spaced Polish review of missed sentences",
+        "100% offline single-file app"
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet">
+  </noscript>
+  <style>
+/* __INLINE_CSS__ */
+  </style>
+</head>
+
+<body>
+
+  <!-- Readable fallback for crawlers and for anyone with scripting disabled; the interactive
+       course replaces it as soon as the bundle boots. -->
+  <noscript>
+    <div style="max-width:720px;margin:0 auto;padding:24px;font:16px/1.6 system-ui,-apple-system,sans-serif">
+      <h1>TongueBlock — Hands-Free Language Learning</h1>
+      <p>TongueBlock teaches <strong>Finnish</strong>, <strong>Estonian</strong>,
+        <strong>Nepali</strong>, <strong>Spanish</strong>, <strong>Azerbaijani</strong>, and
+        <strong>English</strong> (for Finnish, Estonian, Spanish, Nepali, and Azerbaijani speakers),
+        and <strong>Estonian for Azerbaijani speakers</strong>, one block at a time: listen to a prompt, build the sentence aloud hands-free, then check it
+        against a syllable-stressed pronunciation guide.</p>
+      <p>It is free, needs no account, and runs entirely in the browser — on a desktop, on a phone,
+        and offline once installed.</p>
+      <p>Enable JavaScript to open the interactive lessons: hands-free spoken walkthroughs,
+        word-block, written and match drills across up to ten levels, from Foundation Blocks to Exam &amp;
+        Citizenship preparation.</p>
+    </div>
+  </noscript>
+
+  <header class="site" id="siteHeader">
+    <div class="brand">
+      <h1 id="headTitle">TongueBlock</h1>
+      <div class="sub" id="headSub">The Building-Block Method</div>
+      <div class="micro" id="headMicro">Relax. Do not memorize. Just build aloud.</div>
+    </div>
+    <nav class="header-actions" aria-label="Application controls" data-i18n-attr="aria-label:t_ApplicationControls">
+      <div class="hdr-group">
+        <button class="icon-btn hdr-desktop" id="homeBtn" title="Back to start (course picker)" data-i18n-attr="title:t_BackToStartCoursePicker">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><path d="M3 11.5L12 3l9 8.5V21a1 1 0 01-1 1H15v-6H9v6H4a1 1 0 01-1-1V11.5z"/></svg>
+          <span data-i18n="hdrStart">Start</span>
+        </button>
+      </div>
+      <span class="hdr-divider hdr-desktop" aria-hidden="true"></span>
+      <div class="hdr-group">
+        <button class="icon-btn" id="searchBtn" title="Search course (Cmd+K)" data-i18n-attr="title:t_SearchCourseCmdK">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+          <span class="hdr-label" data-i18n="hdrSearch">Search</span>
+          <kbd>⌘K</kbd></button>
+        <button class="icon-btn hdr-desktop" id="reportsBtn" title="Test Reports &amp; Analytics" data-i18n-attr="title:t_TestReportsAnalytics">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          <span data-i18n="navReports">Reports</span>
+        </button>
+        <button class="icon-btn hdr-desktop" id="settingsBtn" title="Settings — voices, practice, appearance, backup" data-i18n-attr="title:t_SettingsVoicesPracticeAppearanceBackup">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          <span data-i18n="navSettings">Settings</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Landing: language → level -->
+  <main class="landing hidden" id="viewLanding"></main>
+
+  <!-- App View -->
+  <div class="shell hidden" id="viewApp">
+    <div class="sidebar-backdrop hidden" id="sidebarBackdrop"></div>
+    <aside id="appSidebar">
+      <div class="side-drawer-header">
+        <div class="side-drawer-title">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          <span data-i18n="courseRoadmap">Course Roadmap</span>
+        </div>
+        <button class="side-drawer-close" id="sideDrawerCloseBtn" title="Close Roadmap" data-i18n-attr="title:t_CloseRoadmap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="side-card">
+        <h3 id="tLevel" data-i18n="levelLabel">Level</h3>
+        <div class="level-select-wrap">
+          <select id="levelSelect" class="level-dropdown" aria-label="Choose Course Level" data-i18n-attr="aria-label:t_ChooseCourseLevel"></select>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-card-head">
+          <h3 id="tPlan" data-i18n="planLabel">Plan</h3>
+          <div class="plan-head-actions">
+            <button id="toggleAllStagesBtn" class="plan-toggle-all-btn" type="button" title="Expand or collapse all stages" data-i18n="unfoldAll">Unfold All</button>
+            <button id="hesitateCountSide" class="hesitated-badge hidden" title="Open the Polish Hub">0 to polish</button>
+          </div>
+        </div>
+        <div class="plan-list" id="planList"></div>
+      </div>
+    </aside>
+    <section id="player"></section>
+  </div>
+
+  <!-- Mobile Primary Navigation (≤920px) -->
+  <nav class="tabbar" id="appTabbar" aria-label="Primary navigation" data-i18n-attr="aria-label:t_PrimaryNavigation">
+    <button class="tab-item" type="button" id="tabHome" title="Course picker" data-i18n-attr="title:t_CoursePicker">
+      <span class="tab-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5L12 3l9 8.5V21a1 1 0 01-1 1H15v-6H9v6H4a1 1 0 01-1-1V11.5z"/></svg></span><span data-i18n="navHome">Home</span></button>
+    <button class="tab-item" type="button" id="tabRoadmap" title="Course roadmap — stages &amp; lessons" data-i18n-attr="title:t_CourseRoadmapStagesLessons">
+      <span class="tab-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span><span data-i18n="navRoadmap">Roadmap</span></button>
+    <button class="tab-item" type="button" id="tabReports" title="Test reports &amp; analytics" data-i18n-attr="title:t_TestReportsAnalytics2">
+      <span class="tab-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></span><span data-i18n="navReports">Reports</span></button>
+    <button class="tab-item" type="button" id="tabSettings" title="Settings" data-i18n-attr="title:navSettings">
+      <span class="tab-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></span><span data-i18n="navSettings">Settings</span></button>
+  </nav>
+
+  <!-- Search Modal -->
+  <div class="modal-backdrop hidden" id="searchModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Search All Patterns &amp; Prompts" data-i18n-attr="aria-label:searchTitle">
+      <div class="modal-header">
+        <h3 data-i18n="searchTitle">Search All Patterns &amp; Prompts</h3>
+        <button class="modal-close" id="searchCloseBtn" aria-label="Close search" data-i18n-attr="aria-label:t_CloseSearch">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="search-input-wrap">
+        <span class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg></span>
+        <input type="text" id="courseSearchInput" placeholder="Search in any language"
+          aria-label="Search all patterns and prompts" autocomplete="off" data-i18n-attr="aria-label:t_SearchAllPatternsAndPrompts;placeholder:t_SearchInAnyLanguage">
+      </div>
+      <div class="modal-body">
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Unified Settings Hub: voices, practice, appearance, backup, shortcuts -->
+  <div class="modal-backdrop hidden" id="settingsModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Settings" data-i18n-attr="aria-label:navSettings">
+      <div class="modal-header">
+        <h3>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span data-i18n="navSettings">Settings</span>
+        </h3>
+        <button class="modal-close" id="settingsCloseBtn" aria-label="Close settings" data-i18n-attr="aria-label:t_CloseSettings">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="settings-tabs" role="tablist" aria-label="Settings sections" data-i18n-attr="aria-label:t_SettingsSections">
+        <button class="settings-tab-btn active" type="button" role="tab" data-settings-tab="audio">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg><span data-i18n="t_AudioVoice">Audio &amp; Voice</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="practice">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 3.9 2.4-7.4L2 9.4h7.6L12 2z"/></svg><span data-i18n="t_Practice">Practice</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="appearance">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span data-i18n="t_Appearance">Appearance</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="backup">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_ProgressBackup">Progress &amp; Backup</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="shortcuts">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 10h3M14 10h3M7 14h5M15 14h2"/></svg><span data-i18n="t_Shortcuts">Shortcuts</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="stats">
+          <span class="ic" data-icon="stats"></span><span data-i18n="t_CommunityStats">Community Stats</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-settings-tab="about">
+          <span class="ic" data-icon="info"></span><span data-i18n="t_About">About</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="settings-panel" data-settings-panel="audio">
+          <div class="voice-setting-row">
+            <label id="targetVoiceLabel"
+              style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;">Target Language Voice</label>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <select id="fiVoiceSelect"
+                style="flex:1 1 200px; min-width:0; padding:8px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:.88rem;"></select>
+              <button id="testFiVoiceBtn" class="pill pill-sm" style="flex-shrink:0;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/></svg><span data-i18n="t_TestVoice">Test Voice</span>
+              </button>
+            </div>
+            <div id="fiVoiceStatus" style="font-size:.78rem; color:var(--muted); margin-top:4px;"></div>
+          </div>
+          <div class="voice-setting-row">
+            <label for="enVoiceSelect" id="cueVoiceLabel" style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;">English Voice (Prompt
+              Teacher)</label>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <select id="enVoiceSelect"
+                style="flex:1 1 200px; min-width:0; padding:8px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:.88rem;"></select>
+              <button id="testEnVoiceBtn" class="pill pill-sm" style="flex-shrink:0;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/></svg><span data-i18n="t_TestVoice">Test Voice</span>
+              </button>
+            </div>
+          </div>
+          <div class="voice-setting-row">
+            <label style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;" data-i18n="t_SpeechTempoRate">Speech Tempo
+              (Rate)</label>
+            <div style="display:flex; align-items:center; gap:12px;">
+              <input type="range" id="speechRateRange" min="0.6" max="1.2" step="0.05" value="0.95" aria-label="Speech tempo" style="flex:1;" data-i18n-attr="aria-label:t_SpeechTempo">
+              <span id="speechRateDisplay" style="font-weight:700; font-size:.88rem; min-width:45px;">0.95x</span>
+            </div>
+          </div>
+          <!-- Two independent levels: the spoken voice (neural or native) and the interface sounds.
+               They are separate because the neural clips arrive much louder than synthesised
+               chimes — one device volume cannot balance both. -->
+          <div class="voice-setting-row">
+            <label for="voiceVolumeRange"
+              style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;" data-i18n="t_SpokenVoiceVolume">Spoken Voice
+              Volume</label>
+            <div style="display:flex; align-items:center; gap:12px;">
+              <input type="range" id="voiceVolumeRange" min="0" max="100" step="5" value="100" style="flex:1;"
+                aria-label="Spoken voice volume" data-i18n-attr="aria-label:t_SpokenVoiceVolume2">
+              <span id="voiceVolumeDisplay"
+                style="font-weight:700; font-size:.88rem; min-width:45px; text-align:right;">100%</span>
+            </div>
+            <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:4px;" data-i18n="t_AppliesToTheNeuralVoice">Applies to the
+              neural voice and the device-native fallback. Releasing the slider speaks a short sample.</span>
+          </div>
+          <div class="voice-setting-row">
+            <label for="sfxVolumeRange"
+              style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;" data-i18n="t_InterfaceSoundVolume">Interface Sound
+              Volume</label>
+            <div style="display:flex; align-items:center; gap:12px;">
+              <input type="range" id="sfxVolumeRange" min="0" max="100" step="5" value="100" style="flex:1;"
+                aria-label="Interface sound volume" data-i18n-attr="aria-label:t_InterfaceSoundVolume2">
+              <span id="sfxVolumeDisplay"
+                style="font-weight:700; font-size:.88rem; min-width:45px; text-align:right;">100%</span>
+            </div>
+            <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:4px;" data-i18n="t_EachMovePlaysAClick">Each move plays a
+              click at the new level.</span>
+          </div>
+          <div class="voice-setting-row"
+            style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+            <div>
+              <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="soundBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/></svg><span data-i18n="t_SoundEffects">Sound Effects</span>
+              </label>
+              <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_ChimesAndSuccessTonesWhile">Chimes and success tones
+                while drilling.</span>
+            </div>
+            <button id="soundBtn" class="pill pill-sm" type="button" title="Toggle audio effects" style="flex-shrink:0;" data-i18n-attr="title:t_ToggleAudioEffects">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/></svg><span data-i18n="t_Sound">Sound</span>
+            </button>
+          </div>
+          <div id="voiceTipsBox"
+            style="background:var(--accent-soft); border:1px solid var(--border); border-radius:10px; padding:12px 14px; font-size:.82rem; line-height:1.5;">
+            <strong id="voiceTipsTitle" style="color:var(--accent-ink); display:block; margin-bottom:4px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg><span data-i18n="t_AuthenticPronunciationVoices">Authentic Pronunciation Voices:</span>
+            </strong>
+            <span id="voiceTipsText">Select your preferred native speech synthesis voice for the target language.</span>
+          </div>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="practice">
+          <div class="voice-setting-row">
+            <label style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg><span data-i18n="t_HandsFreeFlowSpeedResponse">Hands-Free Flow Speed
+              (Response Pause)</span></label>
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+              <input type="range" id="autoPlaySpeedRange" min="1.5" max="6.0" step="0.5" value="3.5" aria-label="Hands-free response pause" style="flex:1;" data-i18n-attr="aria-label:t_HandsFreeResponsePause">
+              <span id="autoPlaySpeedDisplay" style="font-weight:700; font-size:.88rem; min-width:45px;">3.5s</span>
+            </div>
+            <div style="display:flex; gap:6px;">
+              <button class="pill pill-sm" id="presetSpeedFast" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px;margin-right:3px"><circle cx="12" cy="12" r="10"/><polyline points="10 8 15 12 10 16"/></svg><span data-i18n="flowFast">Fast (2s)</span>
+              </button>
+              <button class="pill pill-sm" id="presetSpeedNormal" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px;margin-right:3px"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span data-i18n="t_Normal35s">Normal (3.5s)</span>
+              </button>
+              <button class="pill pill-sm" id="presetSpeedRelaxed" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px;margin-right:3px"><path d="M3.18 11.6a9 9 0 1017.06.5"/><path d="M12 6v6l3.7 2.2"/></svg><span data-i18n="flowRelaxed">Relaxed (5s)</span>
+              </button>
+            </div>
+          </div>
+          <div class="voice-setting-row">
+            <label style="font-weight:600; font-size:.88rem; display:block; margin-bottom:6px;">
+              <span class="ic" data-icon="speed"></span> <span data-i18n="t_ThinkingTimeLongSentenceScaling">Thinking Time (Long-Sentence Scaling)</span>
+            </label>
+            <div style="display:flex; gap:6px;" role="group" aria-label="Hands-free thinking time" data-i18n-attr="aria-label:t_HandsFreeThinkingTime">
+              <button class="pill pill-sm" id="thinkTimeSnappy" type="button" aria-pressed="false" data-i18n="t_Snappy">Snappy</button>
+              <button class="pill pill-sm" id="thinkTimeStandard" type="button" aria-pressed="true" data-i18n="t_Standard">Standard</button>
+              <button class="pill pill-sm" id="thinkTimeGenerous" type="button" aria-pressed="false" data-i18n="t_Generous">Generous</button>
+            </div>
+            <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:6px;" data-i18n="t_AddsExtraTimeForLonger">Adds extra time for longer sentences: the target answer counts, not only the English cue (×0.85 / ×1.0 / ×1.3 of the computed pause).</span>
+          </div>
+          <div class="voice-setting-row"
+            style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+            <div>
+              <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="spokenCoachCheck">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg><span data-i18n="t_SpokenTeacherTipsAudioCoach">Spoken Teacher Tips (Audio Coach)</span>
+              </label>
+              <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_SpeakGrammarMilestoneInsightsAloud">Speak grammar milestone
+                insights aloud after mastering key sentences in hands-free mode.</span>
+            </div>
+            <input type="checkbox" id="spokenCoachCheck" checked
+              style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+          </div>
+          <div class="voice-setting-row"
+            style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+            <div>
+              <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="hapticsCheck">
+                <span class="ic" data-icon="bolt"></span> <span data-i18n="t_VibrationFeedbackHaptics">Vibration Feedback (Haptics)</span>
+              </label>
+              <span id="hapticsHint" style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;">A short buzz on taps and correct answers.</span>
+            </div>
+            <input type="checkbox" id="hapticsCheck" checked
+              style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+          </div>
+          <!-- Optional daily target. It is a preference, never a gate: no lesson locks, no
+               guilt copy, and the metric is explicitly "prompts completed", not sentences
+               spoken — the activity log records any completed prompt. Rendered/wired by
+               renderPracticeSettings() in 04_navigation.js. -->
+          <div class="voice-setting-row">
+            <label style="font-weight:600; font-size:.88rem; display:block; margin-bottom:2px;">
+              <span class="ic" data-icon="target"></span> <span data-i18n="t_DailyPracticeGoal">Daily Practice Goal</span>
+            </label>
+            <span style="font-size:.76rem; color:var(--muted); display:block; margin-bottom:8px;" data-i18n="t_AnOptionalTargetInCompleted">
+              An optional target in completed prompts. Missing a day costs nothing — nothing is locked.
+              Roughly 3, 6 and 12 minutes for 15, 30 and 60 prompts.
+            </span>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="pill pill-sm active" id="goalOffBtn" type="button" aria-pressed="true" data-i18n="t_Off">Off</button>
+              <button class="pill pill-sm" id="goal15Btn" type="button" aria-pressed="false" data-i18n="t_Casual15">Casual · 15</button>
+              <button class="pill pill-sm" id="goal30Btn" type="button" aria-pressed="false" data-i18n="t_Steady30">Steady · 30</button>
+              <button class="pill pill-sm" id="goal60Btn" type="button" aria-pressed="false" data-i18n="t_Intense60">Intense · 60</button>
+            </div>
+            <span id="practiceTodaySummary" style="font-size:.76rem; color:var(--muted); display:block; margin-top:8px;"></span>
+          </div>
+          <!-- Streak shield: a display policy over the activity log, never a rewrite of it. -->
+          <div class="voice-setting-row"
+            style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+            <div>
+              <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="graceDaysCheck">
+                <span class="ic" data-icon="sprout"></span> <span data-i18n="t_StreakShieldGraceDay">Streak Shield (Grace Day)</span>
+              </label>
+              <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_WhenOnOneMissedDay">
+                When on, one missed day inside a streak is bridged instead of breaking it. Two missed days in a row
+                still end the streak, and your recorded practice history never changes.
+              </span>
+            </div>
+            <input type="checkbox" id="graceDaysCheck"
+              style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+          </div>
+          <!-- Mid-lesson Echo Check toggle (§5.2) -->
+          <div class="voice-setting-row"
+            style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+            <div>
+              <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="echoCheckToggle">
+                <span class="ic" data-icon="loop"></span> <span data-i18n="t_MidLessonEchoCheckEvery">Mid-Lesson Echo Check (Every 7 Prompts)</span>
+              </label>
+              <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_QuicklyRecallAnEarlierBrick">
+                Quickly recall an earlier brick from the same lesson every 7 prompts during manual practice (never interrupts Hands-Free Loop).
+              </span>
+            </div>
+            <input type="checkbox" id="echoCheckToggle" checked
+              style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+          </div>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="appearance">
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_Theme">Theme</div>
+            <div class="theme-choice-row">
+              <button class="theme-choice" type="button" id="themeChoiceLight">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <span data-i18n="t_Light">Light</span>
+              </button>
+              <button class="theme-choice" type="button" id="themeChoiceDark">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                <span data-i18n="t_Dark">Dark</span>
+              </button>
+              <button class="theme-choice" type="button" id="themeChoiceOled">
+                <span class="ic" data-icon="monitor"></span>
+                <span data-i18n="t_OledBlack">OLED Black</span>
+              </button>
+              <button class="theme-choice" type="button" id="themeChoiceSepia">
+                <span class="ic" data-icon="reading"></span>
+                <span data-i18n="t_WarmPaper">Warm Paper</span>
+              </button>
+            </div>
+          </div>
+          <!-- Display preferences: additive and reversible, applied as classes on <body> by
+               applyDisplayPreferences() in 04_navigation.js. They never change content,
+               contrast, focus visibility or screen-reader semantics. -->
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_ReadingFocus">Reading &amp; Focus</div>
+            <div class="voice-setting-row"
+              style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+              <div>
+                <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="readingComfortCheck">
+                  <span class="ic" data-icon="reading"></span> <span data-i18n="t_ComfortableReadingSpacing">Comfortable Reading Spacing</span>
+                </label>
+                <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_SlightlyWiderLetterAndWord">
+                  Slightly wider letter and word spacing with more line height for prompts, answers and lesson prose.
+                </span>
+              </div>
+              <input type="checkbox" id="readingComfortCheck"
+                style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+            </div>
+            <div class="voice-setting-row"
+              style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; background:var(--bg); border:1px solid var(--border); border-radius:10px;">
+              <div>
+                <label style="font-weight:600; font-size:.88rem; display:block; cursor:pointer;" for="focusModeCheck">
+                  <span class="ic" data-icon="eye"></span> <span data-i18n="t_FocusMode">Focus Mode</span>
+                </label>
+                <span style="font-size:.76rem; color:var(--muted); display:block; margin-top:2px;" data-i18n="t_QuietsDecorativeBadgesShadowsAnd">
+                  Quiets decorative badges, shadows and motivational panels. Instructions, controls and status messages stay.
+                </span>
+              </div>
+              <input type="checkbox" id="focusModeCheck"
+                style="width:20px; height:20px; cursor:pointer; flex-shrink:0;">
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="backup">
+          <p style="font-size:.88rem; color:var(--text); line-height:1.5;" data-i18n="t_YourLearningProgressIsSaved">
+            Your learning progress is saved in your browser's local cache. Use this to transfer your progress across
+            your devices.
+          </p>
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_StorageStatus">Storage Status</div>
+            <!-- Rendered by renderStorageHealth() (04_navigation.js) from the last save outcome
+                 recorded in 03_state.js: a silent quota failure used to lose progress with no
+                 sign, so the failure, the profile size and a retry are visible here. -->
+            <div id="storageHealthRow"></div>
+          </div>
+          <hr style="border:0; border-top:1px dashed var(--border); margin:4px 0;">
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_LanguagesInThisProfile">Languages in this profile</div>
+            <!-- Rendered by renderLearningLanguages(): one row per language that holds saved
+                 progress, each with the only control that can drop that whole course. -->
+            <div id="learningLangsList" class="learning-langs"></div>
+          </div>
+          <hr style="border:0; border-top:1px dashed var(--border); margin:4px 0;">
+          <div>
+            <label for="syncDataArea"
+              style="font-weight:600; font-size:.78rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em;" data-i18n="t_YourCurrentProgressJson">Your
+              Current Progress (JSON)</label>
+            <textarea id="syncDataArea" readonly
+              style="width:100%; height:95px; margin-top:6px; padding:10px; font-family:'JetBrains Mono',monospace; font-size:.76rem; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); resize:none;"></textarea>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;">
+            <button id="copySyncBtn" class="pill pill-sm" type="button" title="Copy the JSON above to the clipboard" data-i18n-attr="title:t_CopyTheJsonAboveTo">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg><span data-i18n="t_CopyJson">Copy JSON</span>
+            </button>
+            <button id="downloadProgressBtn" class="pill pill-sm" type="button" title="Save your progress as TongueBlock-Progress.json" data-i18n-attr="title:t_SaveYourProgressAsTongueblock">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_DownloadFile">Download File</span>
+            </button>
+          </div>
+          <hr style="border:0; border-top:1px dashed var(--border); margin:4px 0;">
+          <div>
+            <label for="restoreDataArea"
+              style="font-weight:600; font-size:.78rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em;" data-i18n="t_RestoreOnAnotherDevice">Restore
+              on Another Device</label>
+            <textarea id="restoreDataArea" placeholder="Paste your progress JSON code here to restore..." data-i18n-attr="placeholder:bk_pastePh"
+              style="width:100%; height:75px; margin-top:6px; padding:10px; font-family:'JetBrains Mono',monospace; font-size:.76rem; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); resize:none;"></textarea>
+          </div>
+          <button id="chooseProgressFileBtn" class="pill pill-sm" type="button" style="width:100%; margin-top:8px;" title="Load a TongueBlock-Progress.json file into the box above" data-i18n-attr="title:t_LoadATongueblockProgressJson">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg><span data-i18n="t_ChooseProgressFileJson">Choose Progress File (.json)</span>
+          </button>
+          <input type="file" id="progressFileInput" accept=".json,application/json" class="hidden" aria-hidden="true" tabindex="-1">
+          <button id="applyRestoreBtn" class="pill pill-amber" type="button" style="width:100%; padding:10px; font-weight:700;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_RestoreOverwriteProgress">Restore &amp; Overwrite Progress</span>
+          </button>
+          <hr style="border:0; border-top:1px dashed var(--border); margin:4px 0;">
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_OfflineApp">Offline App</div>
+            <button id="settingsDownloadBtn" class="pill" type="button" style="width:100%;" title="Download the self-contained offline HTML app" data-i18n-attr="title:t_DownloadTheSelfContainedOffline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_DownloadOfflineHtmlApp">Download Offline HTML App</span>
+            </button>
+          </div>
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_DangerZone">Danger Zone</div>
+            <button id="resetBtn" class="pill" type="button" style="width:100%; color:var(--danger-ink); border-color:var(--danger);" title="Erase all saved progress on this browser" data-i18n-attr="title:t_EraseAllSavedProgressOn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px;stroke:currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg><span data-i18n="t_ResetAllLearningData">Reset All Learning Data</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="shortcuts">
+          <!-- Two input models, documented side by side: on a phone the gestures are the fast path,
+               and every keyboard shortcut also has an on-screen control, so nothing here is the only
+               way to do something. -->
+          <div class="shortcut-section-head">
+            <span class="ic" data-icon="handsfree"></span> <span data-i18n="t_TouchGestures">Touch gestures</span>
+            <span class="shortcut-section-note" data-i18n="t_PhonesTabletsNoKeyboardNeeded">Phones &amp; tablets — no keyboard needed</span>
+          </div>
+          <table class="shortcut-table">
+            <tr>
+              <td><kbd>swipe ←</kbd></td>
+              <td data-i18n="t_RevealTheAnswerThenMove">Reveal the answer, then move to the next prompt</td>
+            </tr>
+            <tr>
+              <td><kbd>swipe →</kbd></td>
+              <td data-i18n="plPrevPrompt">Previous prompt</td>
+            </tr>
+            <tr>
+              <td><kbd>pull down</kbd></td>
+              <td data-i18n="t_RestartTheLessonAtThe">Restart the lesson — at the top of the screen, when the lesson is finished</td>
+            </tr>
+            <tr>
+              <td><kbd>drag tiles</kbd></td>
+              <td data-i18n="t_ReorderTheAssembledBlocksIn">Reorder the assembled blocks in Blocks mode</td>
+            </tr>
+          </table>
+
+          <div class="shortcut-section-head">
+            <span class="ic" data-icon="monitor"></span> <span data-i18n="t_KeyboardShortcuts">Keyboard shortcuts</span>
+            <span class="shortcut-section-note" data-i18n="t_DesktopOrAKeyboardConnected">Desktop, or a keyboard connected to your phone — every one of these also
+              has an on-screen button or chip</span>
+          </div>
+          <table class="shortcut-table">
+          <tr>
+            <td><kbd>Space</kbd></td>
+            <td data-i18n="t_HandsFreePlayPauseManual">Hands-free: Play / Pause. Manual practice: Reveal Answer → Next Prompt.</td>
+          </tr>
+          <tr>
+            <td><kbd>→</kbd> <span data-i18n="t_Or">or</span> <kbd>Enter</kbd></td>
+            <td data-i18n="plNextPrompt">Next prompt</td>
+          </tr>
+          <tr>
+            <td><kbd>←</kbd></td>
+            <td data-i18n="plPrevPrompt">Previous prompt</td>
+          </tr>
+          <tr>
+            <td><kbd>R</kbd></td>
+            <td data-i18n="t_PronounceAnswerAloudTts">Pronounce answer aloud (TTS)</td>
+          </tr>
+          <tr>
+            <td><kbd>S</kbd></td>
+            <td data-i18n="t_ToggleSlowAudioPronunciation">Toggle slow audio pronunciation</td>
+          </tr>
+          <tr>
+            <td><kbd>V</kbd></td>
+            <td data-i18n="t_OpenSettingsAudioVoice">Open Settings ▸ Audio &amp; Voice</td>
+          </tr>
+          <tr>
+            <td><kbd>L</kbd></td>
+            <td data-i18n="t_CycleModeSpokenBlocksMatch">Cycle mode (Spoken ↔ Blocks ↔ Match)</td>
+          </tr>
+          <tr>
+            <td><kbd>M</kbd></td>
+            <td data-i18n="t_SwitchDirectlyToMatchDrill">Switch directly to Match Drill</td>
+          </tr>
+          <tr>
+            <td><kbd>H</kbd></td>
+            <td data-i18n="t_ToggleHandsFreeAutoPlay">Toggle Hands-Free Auto-Play</td>
+          </tr>
+          <tr>
+            <td><kbd>O</kbd></td>
+            <td data-i18n="t_CycleHandsFreeLoopOff">Cycle Hands-Free loop: Off → Loop Lesson → Stage Radio</td>
+          </tr>
+          <tr>
+            <td><kbd>P</kbd></td>
+            <td data-i18n="t_TogglePolishModeDrillHesitated">Toggle Polish Mode (Drill hesitated prompts)</td>
+          </tr>
+          <tr>
+            <td><kbd>T</kbd></td>
+            <td data-i18n="t_ToggleSpokenTeacherTipsAudio">Toggle Spoken Teacher Tips (Audio Coach)</td>
+          </tr>
+          <tr>
+            <td><kbd>1</kbd></td>
+            <td data-i18n="t_MarkPromptAsFeltNatural">Mark prompt as "Felt Natural"</td>
+          </tr>
+          <tr>
+            <td><kbd>2</kbd></td>
+            <td data-i18n="t_MarkPromptAsHesitatedRevisit">Mark prompt as "Hesitated / Revisit"</td>
+          </tr>
+          <tr>
+            <td><kbd>⌘K</kbd> / <kbd>/</kbd></td>
+            <td data-i18n="t_OpenUniversalCourseSearch">Open universal course search</td>
+          </tr>
+          <tr>
+            <td><kbd>Esc</kbd></td>
+            <td data-i18n="t_CloseModalsCancelHandsFree">Close modals / cancel hands-free playback</td>
+          </tr>
+        </table>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="stats">
+          <div class="stats-header-row">
+            <div>
+              <h4 class="stats-title" data-i18n="t_GlobalLearnerImpact">Global Learner Impact</h4>
+              <p class="stats-subtitle" data-i18n="t_LiveAnonymousAggregateNumbersAcross">Live, anonymous aggregate numbers across all TongueBlock learners.</p>
+            </div>
+            <div id="statsSyncPill" class="stats-pill-sync">
+              <span class="sync-dot"></span>
+              <span id="statsSyncText">Connecting…</span>
+            </div>
+          </div>
+
+          <!-- Privacy Guarantee Banner -->
+          <div class="stats-privacy-card">
+            <div class="stats-privacy-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              <strong data-i18n="t_PrivacyFirstArchitecture">Privacy-First Architecture</strong>
+            </div>
+            <p class="stats-privacy-desc" data-i18n="t_100CookielessZeroPersonalData">
+              100% Cookieless · Zero Personal Data (PII) · No IP Logging · Fully Anonymous Aggregate Counts.
+            </p>
+          </div>
+
+          <!-- High-level Metric Cards -->
+          <div class="stats-grid">
+            <div class="stats-card">
+              <div class="stats-card-val" id="statsVisitsVal">—</div>
+              <div class="stats-card-label" data-i18n="t_AppVisits">App Visits</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-card-val" id="statsDownloadsVal">—</div>
+              <div class="stats-card-label" data-i18n="t_OfflineDownloads">Offline Downloads</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-card-val" id="statsLessonsVal">—</div>
+              <div class="stats-card-label" data-i18n="t_LessonsPracticed">Lessons Practiced</div>
+            </div>
+          </div>
+
+          <!-- Detailed Breakdowns -->
+          <div class="stats-section">
+            <div class="settings-group-title" data-i18n="t_OfflineDownloadsByLanguage">Offline Downloads by Language</div>
+            <div class="stats-bar-group" id="statsDownloadBars">
+              <!-- Dynamically rendered bars -->
+            </div>
+          </div>
+
+          <div class="stats-section">
+            <div class="settings-group-title" data-i18n="t_PreferredPracticeModalities">Preferred Practice Modalities</div>
+            <div class="stats-bar-group" id="statsModalityBars">
+              <!-- Dynamically rendered bars -->
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-panel hidden" data-settings-panel="about">
+          <p class="about-lede" data-i18n="t_TongueblockIsAFreeLanguage">
+            TongueBlock is a free language-learning app built on the Building-Block Method. Its defining
+            feature is portability: download it once and it runs entirely offline — no account, no
+            tracking and no network connection required.
+          </p>
+          <p class="about-body" data-i18n="t_TheSameLessonMaterialCan">
+            The same lesson material can be drilled five ways — Spoken, Blocks, Written Typing, Match
+            Drill and a Mix of all of them — alongside configurable test sessions, so you can practise
+            by listening, by building sentences from word blocks, by typing, or by matching prompts to
+            answers. A hands-free mode plays a lesson on loop for practice while walking or commuting.
+            The progression is designed to prepare you both for everyday conversation with native
+            speakers and for the official Finnish and Estonian language and citizenship examinations and the Spanish DELE
+            and CCSE, with Nepali written in its own script alongside a Romanised learning tier.
+          </p>
+          <p class="about-body about-scope" data-i18n-html="t_StrongWhatThisAppIs">
+            <strong>What this app is for.</strong> TongueBlock is built to get you <em>speaking</em>
+            — to break the silence and give you the sentences you need to begin. It is a rehearsal room,
+            not the conversation itself. Fluency is made in the world outside it: every exchange with a
+            real speaker teaches you more than any drill can. Use these lessons to build the blocks, then
+            take them out and use them with people as soon as you can — that is where the language
+            becomes yours.
+          </p>
+          <p class="about-body about-license">
+            <strong>Licence — CC BY-NC-ND 4.0.</strong> You may use TongueBlock online, download it for
+            offline use and share it with your friends. You may not modify the app or use it for
+            commercial purposes.
+            <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer license" title="Read the full Creative Commons licence (opens in a new tab)">Full licence text</a>
+          </p>
+          <div>
+            <div class="settings-group-title" style="margin-bottom:8px;" data-i18n="t_Diagnostics">Diagnostics</div>
+            <!-- Filled by renderDiagnostics() (04_navigation.js): this device's own boot and
+                 storage numbers, never uploaded. -->
+            <div id="aboutDiagnostics" style="font-size:.78rem; color:var(--muted); line-height:1.65;"></div>
+          </div>
+          <div class="modal-dev-footer">
+            <div class="dev-lines">
+              <div class="dev-app-line">TongueBlock <span class="app-version-badge">v2026.12.2801</span></div>
+              <div class="dev-by-line">Developed by <strong class="dev-name">Sangam Panta</strong><span class="dev-sep"> · </span><span class="dev-affil">BFM, Tallinn University</span></div>
+            </div>
+            <div class="dev-actions">
+              <button id="aboutDownloadBtn" class="dev-link-pill" type="button" title="Download the offline HTML app for your phone or computer" data-i18n-attr="title:t_DownloadTheOfflineHtmlApp">
+                <span class="ic" data-icon="download"></span>
+                <span data-i18n="downloadApp">Download App</span>
+              </button>
+              <a href="https://www.sangampanta.com" target="_blank" rel="noopener noreferrer" class="dev-link-pill" title="Visit Sangam Panta's website (opens in a new tab)">
+                <span>sangampanta.com</span>
+                <span class="ic ext-icon" data-icon="external"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirmModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" style="max-width: 440px;">
+      <div class="modal-header">
+        <h3 id="confirmModalTitle">Confirm Action</h3>
+        <button class="modal-close" id="confirmModalCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+        <p id="confirmModalMessage" style="font-size:.92rem; color:var(--text); line-height:1.55; white-space:pre-line; margin:0;"></p>
+        <div style="display:flex; gap:10px; justify-content:flex-end; margin-top:8px;">
+          <button class="pill" id="confirmModalCancelBtn" data-i18n="t_Cancel">Cancel</button>
+          <button class="pill pill-amber" id="confirmModalOkBtn" style="font-weight:700;">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pre-Test Launcher Modal -->
+  <div class="modal-backdrop hidden" id="testLauncherModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="testLauncherTitle" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="testLauncherTitle">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18" style="vertical-align:-3px;margin-right:6px"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><span data-i18n="t_LaunchTest">Launch Test</span>
+        </h3>
+        <button class="modal-close" id="testLauncherCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+        <div class="launcher-card-section">
+          <div class="launcher-section-title" data-i18n="t_TestScope">Test Scope</div>
+          <div class="launcher-options-grid">
+            <button class="launcher-opt-btn active" id="optScopeShort">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="t_ShortTest">Short Test</span>
+              <span class="launcher-opt-sub" data-i18n="t_1020SampledPrompts">10–20 sampled prompts</span>
+            </button>
+            <button class="launcher-opt-btn" id="optScopeFull">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="t_FullDrill">Full Drill</span>
+              <span class="launcher-opt-sub" data-i18n="t_100OfAllPrompts">100% of all prompts</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="launcher-card-section">
+          <div class="launcher-section-title" data-i18n="t_InteractionMode">Interaction Mode</div>
+          <div class="launcher-options-grid">
+            <button class="launcher-opt-btn active" id="optModeBlock">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="10" width="20" height="12" rx="2"/><rect x="6" y="6" width="4" height="4" rx="1"/><rect x="14" y="6" width="4" height="4" rx="1"/><line x1="2" y1="16" x2="22" y2="16"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="plModBlocks">Blocks</span>
+              <span class="launcher-opt-sub" data-i18n="t_WordTilesDistractors">Word tiles + distractors</span>
+            </button>
+            <button class="launcher-opt-btn" id="optModeSpoken">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 013 3v8a3 3 0 01-6 0V4a3 3 0 013-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="modeSpoken">Spoken</span>
+              <span class="launcher-opt-sub" data-i18n="t_7sSpeedCountdown">7s speed countdown</span>
+            </button>
+            <button class="launcher-opt-btn" id="optModeWritten">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="modeWritten">Written</span>
+              <span class="launcher-opt-sub" data-i18n="t_TypeSpellInTarget">Type &amp; spell in target</span>
+            </button>
+            <button class="launcher-opt-btn" id="optModeMatch">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 10h7l-7 7h7M4 14l5-5-5-5"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="plModMatch">Match Drill</span>
+              <span class="launcher-opt-sub" data-i18n="t_ConnectPairTiles">Connect pair tiles</span>
+            </button>
+            <button class="launcher-opt-btn" id="optModeMix">
+              <span class="launcher-opt-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg></span>
+              <span class="launcher-opt-label" data-i18n="t_MixOfAll">Mix of All</span>
+              <span class="launcher-opt-sub" data-i18n="t_RotatesModePerQuestion">Rotates mode per question</span>
+            </button>
+          </div>
+        </div>
+
+        <button class="pill pill-amber" id="testLauncherStartBtn" style="padding:12px; font-weight:800; font-size:1rem; margin-top:6px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16" style="vertical-align:-2px;margin-right:6px"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg><span data-i18n="t_BeginTest">Begin Test</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sprint Launcher Modal: language / scope / mode for the Quick 3-Minute Sprint.
+       Every option here draws only on prompts the learner has already reached; the Start
+       button reports the exact session size before committing. -->
+  <div class="modal-backdrop hidden" id="sprintLauncherModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="sprintLauncherTitle" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="sprintLauncherTitle"><span class="ic" data-icon="bolt"></span> <span data-i18n="t_QuickSprint">Quick Sprint</span></h3>
+        <button class="modal-close" id="sprintLauncherCloseBtn" aria-label="Close sprint launcher" data-i18n-attr="aria-label:t_CloseSprintLauncher">
+          <span class="ic" data-icon="close"></span>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+        <p class="sprint-launcher-lede" data-i18n="t_A3MinuteWarmUp">A ~3-minute warm-up built only from prompts you have already reached — never material from lessons you have not started.</p>
+
+        <div class="launcher-card-section">
+          <div class="launcher-section-title" data-i18n="t_Language">Language</div>
+          <div class="launcher-options-grid sprint-lang-grid" id="sprintLangGrid" role="group" aria-label="Sprint language" data-i18n-attr="aria-label:t_SprintLanguage"></div>
+        </div>
+
+        <div class="launcher-card-section">
+          <div class="launcher-section-title" data-i18n="t_UsePromptsFrom">Use prompts from</div>
+          <div class="launcher-options-grid">
+            <button class="launcher-opt-btn active" id="sprintScopeAll" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="target"></span></span>
+              <span class="launcher-opt-label" data-i18n="t_AllMyProgress">All my progress</span>
+              <span class="launcher-opt-sub" id="sprintScopeAllSub">—</span>
+            </button>
+            <button class="launcher-opt-btn" id="sprintScopeStage" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="book"></span></span>
+              <span class="launcher-opt-label" data-i18n="t_ThisStage">This stage</span>
+              <span class="launcher-opt-sub" id="sprintScopeStageSub">—</span>
+            </button>
+            <button class="launcher-opt-btn" id="sprintScopeLesson" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="reading"></span></span>
+              <span class="launcher-opt-label" data-i18n="thisLesson">This lesson</span>
+              <span class="launcher-opt-sub" id="sprintScopeLessonSub">—</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="launcher-card-section">
+          <div class="launcher-section-title" data-i18n="t_InteractionMode2">Interaction mode</div>
+          <div class="launcher-options-grid">
+            <button class="launcher-opt-btn active" id="sprintModeMix" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="shuffle"></span></span>
+              <span class="launcher-opt-label" data-i18n="t_Mix">Mix</span>
+              <span class="launcher-opt-sub" data-i18n="t_SpokenBlocksWritten">Spoken · Blocks · Written</span>
+            </button>
+            <button class="launcher-opt-btn" id="sprintModeSpoken" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="spoken"></span></span>
+              <span class="launcher-opt-label" data-i18n="modeSpoken">Spoken</span>
+              <span class="launcher-opt-sub" data-i18n="t_SayItAloud">Say it aloud</span>
+            </button>
+            <button class="launcher-opt-btn" id="sprintModeBlock" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="block"></span></span>
+              <span class="launcher-opt-label" data-i18n="plModBlocks">Blocks</span>
+              <span class="launcher-opt-sub" data-i18n="t_BuildTheSentence">Build the sentence</span>
+            </button>
+            <button class="launcher-opt-btn" id="sprintModeWritten" type="button">
+              <span class="launcher-opt-icon"><span class="ic" data-icon="written"></span></span>
+              <span class="launcher-opt-label" data-i18n="modeWritten">Written</span>
+              <span class="launcher-opt-sub" data-i18n="t_TypeSpell">Type &amp; spell</span>
+            </button>
+          </div>
+          <div class="sprint-mode-note" data-i18n="t_MatchIsnTPartOf">Match isn’t part of a sprint — one board covers several prompts at once.</div>
+        </div>
+
+      </div>
+      <!-- Availability and the primary action sit in the sheet footer, not inside the scrolling
+           body, so Start is always visible even when the options overflow a short phone sheet. -->
+      <div class="sprint-launcher-footer">
+        <div class="sprint-availability" id="sprintAvailability" aria-live="polite"></div>
+        <button class="pill pill-amber" id="sprintStartBtn" type="button" style="padding:12px; font-weight:800; font-size:1rem;">
+          Start Sprint
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Test Scorecard Modal -->
+  <div class="modal-backdrop hidden" id="scorecardModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="scorecardHeader" style="max-width: 540px;">
+      <div class="modal-header">
+        <h3 id="scorecardHeader">Test Results</h3>
+        <div class="modal-head-actions">
+          <!-- Only rendered visible when this card was opened from the reports history list: it
+               steps back up to Reports & Diagnostics instead of dismissing the whole stack. -->
+          <button class="modal-close hidden" id="scorecardBackBtn" aria-label="Back to Reports &amp; Diagnostics" title="Back to Reports &amp; Diagnostics" data-i18n-attr="title:t_BackToReportsDiagnostics;aria-label:t_BackToReportsDiagnostics">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> <span data-i18n="t_Back">Back</span>
+          </button>
+          <button class="modal-close" id="scorecardCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body scorecard-box">
+        <div class="scorecard-badge-circle" id="scorecardBadge">85%</div>
+        <div class="scorecard-title" id="scorecardTitle">Stage Test: Foundations</div>
+        <div class="scorecard-sub" id="scorecardSub">17 of 20 correct · Solid Building Blocks!</div>
+
+        <div style="text-align:left; margin-top:16px;">
+          <div style="font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:6px;" data-i18n="t_GrammarConceptRadar">Grammar Concept Radar</div>
+          <div class="radar-list" id="scorecardRadar"></div>
+        </div>
+
+        <div id="scorecardMissedSection" class="hidden" style="text-align:left; margin-top:16px;">
+          <div style="font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--danger-ink); margin-bottom:6px;" data-i18n="t_PromptsToPolish">Prompts to Polish</div>
+          <div class="missed-list" id="scorecardMissedList"></div>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:20px; flex-wrap:wrap;">
+          <button class="pill" id="scorecardPolishBtn" style="flex:1;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span data-i18n="t_PolishMissed">Polish Missed</span>
+          </button>
+          <button class="pill pill-amber" id="scorecardRetakeBtn" style="flex:1; font-weight:700;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg><span data-i18n="t_RetakeTest">Retake Test</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Test Reports & Mastery Dashboard Modal -->
+  <div class="modal-backdrop hidden" id="reportsModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Reports &amp; Diagnostics" style="max-width: 660px;" data-i18n-attr="aria-label:t_ReportsDiagnostics">
+      <div class="modal-header">
+        <h3>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18" style="vertical-align:-3px;margin-right:6px"><path d="M18 20V10M12 20V4M6 20v-6"/></svg><span data-i18n="t_ReportsDiagnostics">Reports &amp; Diagnostics</span>
+        </h3>
+        <button class="modal-close" id="reportsCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+
+      <div class="settings-tabs" role="tablist" aria-label="Report sections" data-i18n-attr="aria-label:t_ReportSections">
+        <button class="settings-tab-btn active" type="button" role="tab" data-reports-tab="test">
+          <span class="ic" data-icon="reports"></span><span data-i18n="t_TestReport">Test Report</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-reports-tab="lesson">
+          <span class="ic" data-icon="polish"></span><span data-i18n="t_LessonReport">Lesson Report</span>
+        </button>
+        <button class="settings-tab-btn" type="button" role="tab" data-reports-tab="models">
+          <span class="ic" data-icon="bulb"></span><span data-i18n="t_MentalModels">Mental Models</span>
+        </button>
+      </div>
+
+        <div class="settings-panel" data-reports-panel="test">
+        <div class="reports-overview-grid">
+          <div class="stat-metric-card">
+            <div class="stat-metric-val" id="reportsTotalTests">0</div>
+            <div class="stat-metric-label" title="Lesson, stage and level tests only — sprints and Polish drills are practice, not graded tests." data-i18n="t_TestsCompleted" data-i18n-attr="title:t_LessonStageAndLevelTests">Tests Completed</div>
+          </div>
+          <div class="stat-metric-card">
+            <div class="stat-metric-val" id="reportsAvgScore">0%</div>
+            <div class="stat-metric-label" title="Average accuracy across graded tests only; practice sessions are excluded." data-i18n="t_AvgAccuracy" data-i18n-attr="title:t_AverageAccuracyAcrossGradedTests">Avg. Accuracy</div>
+          </div>
+          <div class="stat-metric-card">
+            <div class="stat-metric-val" id="reportsCertCount">0</div>
+            <div class="stat-metric-label"><span data-i18n="t_LevelCheckpointsPassed">Level Checkpoints Passed</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px"><path d="M6 9H3l.5-5h17L21 9h-3"/><path d="M6 9a6 6 0 0012 0"/><path d="M12 15v4"/><path d="M8 19h8"/></svg></div>
+          </div>
+        </div>
+
+        <div id="reportsActivitySection" style="background:var(--card); border:1px solid var(--border); border-radius:var(--radius-sm); padding:12px 14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:6px;">
+            <span style="font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted);" data-i18n="t_DailyPracticeConsistencyLast30">Daily Practice Consistency (Last 30 Days)</span>
+            <span id="reportsStreakDays" style="font-size:.76rem; font-weight:700; color:var(--amber-ink); display:inline-flex; align-items:center; gap:4px;"></span>
+          </div>
+          <div class="activity-heatmap-grid" id="reportsActivityHeatmap"></div>
+          <div class="activity-legend">
+            <span class="activity-legend-lbl" data-i18n="t_Less">Less</span>
+            <span class="activity-cell lvl-0"></span>
+            <span class="activity-cell lvl-1"></span>
+            <span class="activity-cell lvl-2"></span>
+            <span class="activity-cell lvl-3"></span>
+            <span class="activity-cell lvl-4"></span>
+            <span class="activity-legend-lbl" data-i18n="t_More">More</span>
+          </div>
+        </div>
+
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span style="font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted);" data-i18n="t_CumulativeGrammarRadar">Cumulative Grammar Radar</span>
+            <button id="reportsDrillAllBtn" class="pill pill-sm hidden" style="color:var(--ok-ink); font-weight:700;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span data-i18n="t_DrillProblemBricks">Drill Problem Bricks</span>
+            </button>
+          </div>
+          <div class="radar-list" id="reportsCumulativeRadar"></div>
+        </div>
+
+        <div>
+          <span style="font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted);" data-i18n="t_ChronologicalTestHistory">Chronological Test History</span>
+          <div class="history-card-list" id="reportsHistoryList"></div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; padding-top:8px; border-top:1px dashed var(--border); flex-wrap:wrap; gap:8px;">
+          <div style="display:flex; gap:8px;">
+            <button class="pill pill-sm" id="reportsResetBtn" style="color:var(--danger-ink);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px;margin-right:3px;stroke:currentColor"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg><span data-i18n="t_ResetHistory">Reset History</span>
+            </button>
+            <button class="pill pill-sm" id="reportsClearPolishBtn" style="color:var(--amber-ink); font-weight:600;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="13" height="13" style="vertical-align:-2px;margin-right:3px;stroke:currentColor"><path d="M20 3a1 1 0 00-1 1v13a3 3 0 11-6 0V4a1 1 0 00-2 0v8H5a3 3 0 000 6h1"/><path d="M8 12H5"/></svg><span data-i18n="t_ClearPolishList">Clear Polish List</span>
+            </button>
+          </div>
+          <span style="font-size:.75rem; color:var(--muted);" data-i18n="t_SavedInLocalDeviceStorage">Saved in local device storage</span>
+        </div>
+        </div>
+
+        <div class="settings-panel hidden" data-reports-panel="lesson">
+          <div id="lessonReportHub" class="polish-hub"></div>
+        </div>
+
+        <div class="settings-panel hidden" data-reports-panel="models">
+          <div id="mentalModelsHub" class="mental-models-hub"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Polish Hub Modal (body is built by buildPolishHub in 10_assessment.js) -->
+  <div class="modal-backdrop hidden" id="polishModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="polishModalTitle" style="max-width: 660px;">
+      <div class="modal-header">
+        <h3 id="polishModalTitle">
+          <span class="ic" data-icon="polish"></span><span data-i18n="t_PolishHub">Polish Hub</span>
+        </h3>
+        <button class="modal-close" id="polishModalCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="polishHubMount" class="polish-hub"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offline HTML Download Modal -->
+  <div class="modal-backdrop hidden" id="downloadModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Download TongueBlock for Offline Use" style="max-width: 520px;" data-i18n-attr="aria-label:t_DownloadTongueblockForOfflineUse">
+      <div class="modal-header">
+        <h3>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18" style="vertical-align:-3px;margin-right:6px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_DownloadTongueblockForOfflineUse">Download TongueBlock for Offline Use</span>
+        </h3>
+        <button class="modal-close" id="downloadCloseBtn" aria-label="Close" data-i18n-attr="aria-label:t_Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="download-info-banner">
+          <div style="font-weight:700; font-size:0.90rem; color:var(--text); margin-bottom:4px;" data-i18n="t_100SelfContainedOfflineWeb">
+            100% Self-Contained Offline Web Applications
+          </div>
+          <div style="font-size:0.80rem; color:var(--muted); line-height:1.5;" data-i18n="t_TheseAreCompleteZeroDependency">
+            These are complete, zero-dependency HTML files containing the full curriculum, speech engines, building blocks, and test systems. Save directly to your phone, tablet, or laptop and open in any browser anytime—completely offline.
+          </div>
+        </div>
+
+        <div class="download-cards-grid">
+          <div class="download-card">
+            <div class="download-card-header">
+              <span class="download-card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="28" height="28"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+              <div class="download-card-title-group">
+                <div class="download-card-title" data-i18n="t_TongueblockCompleteEdition">TongueBlock (Complete Edition)</div>
+                <div class="download-card-meta" data-i18n="t_EveryCourseOneFile">Every course and every level in one file · ≈ 13 MB</div>
+              </div>
+            </div>
+            <p class="download-card-desc" data-i18n="t_TheFullAllInOne">The full all-in-one edition with all languages, audio coach, and course checkpoints.</p>
+            <button class="nav-btn primary download-action-btn" id="dlFullBtn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span data-i18n="t_DownloadTongueblockHtml">Download TongueBlock.html</span>
+            </button>
+          </div>
+
+          <!-- __DOWNLOAD_CARDS__ (one card per course, generated by build.py from course.json) -->
+        </div>
+
+        <div class="download-tip-footer">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14" style="vertical-align:-2px;margin-right:4px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 00-4.2 12.6c.7.5 1.2 1.4 1.2 2.4h6c0-1 .5-1.9 1.2-2.4A7 7 0 0012 2z"/></svg><span data-i18n-html="t_PhoneTip"><strong>How to use on phone:</strong> Save the downloaded <code>.html</code> file to your device's <em>Files</em> or <em>Downloads</em> folder. Tap to open it directly in Safari, Chrome, or any browser anytime without internet.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Dedicated polite live region for dynamic drill state (Blocks tray, Match board).
+       Kept separate from the toast because a toast also carries the update banner's role,
+       and re-announcing a visual toast on every tile tap would be noise. Text is set by
+       announceDrill() in 03_state.js; an empty region draws nothing (see .sr-only). -->
+  <div id="drillLive" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- PWA Update Notification Banner -->
+  <div id="updateBanner" class="update-banner hidden" role="alert" aria-live="polite">
+    <div class="update-banner-body">
+      <div class="update-banner-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="M12 2l1.5 5.5L19 9l-5.5 1.5L12 16l-1.5-5.5L5 9l5.5-1.5L12 2z"/><path d="M5 2l.6 2.4L8 5l-2.4.6L5 8l-.6-2.4L2 5l2.4-.6L5 2z"/></svg>
+      </div>
+      <div class="update-banner-text">
+        <div class="update-banner-title" data-i18n="t_NewVersionAvailable">New version available!</div>
+        <div class="update-banner-sub" data-i18n="t_UpdateTongueblockToGetThe">Update TongueBlock to get the latest lessons & fixes.</div>
+      </div>
+    </div>
+    <div class="update-banner-actions">
+      <button id="updateNowBtn" type="button" class="update-btn-action">Update Now</button>
+      <button id="updateDismissBtn" type="button" class="update-btn-dismiss" title="Dismiss" aria-label="Dismiss" data-i18n-attr="title:t_Dismiss;aria-label:t_Dismiss">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="14" height="14"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <span class="footer-brand">TongueBlock</span>
+      <span class="footer-version-pill" id="footerVersion" title="TongueBlock Version" data-i18n-attr="title:t_TongueblockVersion">v2026.12.2801</span>
+      <span class="footer-dot">•</span>
+      <span class="footer-tagline" data-i18n="brandSub">The Building-Block Method</span>
+      <span class="footer-dot">•</span>
+      <button id="footerDownloadBtn" class="dev-link-pill" type="button" title="Download offline HTML app for your phone or computer" data-i18n-attr="title:t_DownloadOfflineHtmlAppFor">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="12" height="12" style="vertical-align:-1px;margin-right:3px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n="downloadApp">Download App</span>
+      </button>
+      <span class="footer-dot">•</span>
+      <span class="footer-dev-text">Developed by <strong class="dev-name">Sangam Panta</strong></span>
+      <span class="footer-dot">•</span>
+      <a href="https://www.sangampanta.com" target="_blank" rel="noopener noreferrer" class="dev-link-pill" title="Visit Sangam Panta's website (opens in a new tab)">
+        <span>sangampanta.com</span>
+        <svg class="ext-icon" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" />
+        </svg>
+      </a>
+      <span class="footer-dot">•</span>
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer license" class="dev-link-pill" title="Licensed CC BY-NC-ND 4.0 — use and share freely with credit, no modification or commercial use (opens in a new tab)">
+        <span>CC BY-NC-ND 4.0</span>
+        <svg class="ext-icon" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      window.COURSE_DATA = __COURSE_DATA__;
+      window.UI_STRINGS = __UI_STRINGS__;
+      var COURSE = window.COURSE_DATA || { languages: [] };
+/* __INLINE_JS__ */
+    })();
+  </script>
+</body>
+
+</html>

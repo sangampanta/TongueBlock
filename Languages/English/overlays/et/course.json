@@ -1,0 +1,49 @@
+{
+  "id": "et-en",
+  "order": 70,
+  "from": "et",
+  "to": "en",
+  "nativeName": "Inglise keel",
+  "title": "TongueBlock English — Inglise keel",
+  "pause": "PAUS / PAUSE — Ehita valjusti inglise keeles",
+  "pause_roman": "",
+  "micro": "Lõdvestu. Ära tuubi pähe. Lihtsalt ehita valjusti.",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "Lauseehituse alused · artiklid (a/an/the), he/she, do-abitegusõna ja põhiverbid"
+    },
+    "sound_and_numbers": {
+      "desc": "Häälikulabor ja numbrid · th, w/v, sh/ch, inglise tähestik, arvud, hinnad, kellaajad ja järgarvud"
+    },
+    "grammar_inventory": {
+      "desc": "Kiirriiul · asesõnad (he/him/his, she/her), olevik ja do/does, artiklid ning in/on/at-kompass"
+    },
+    "structural_expansion": {
+      "desc": "Lihtminevik ja did-magnet, täisminevik, tulevik (going to / will), tingiv kõneviis (would) ja kõrvallaused"
+    },
+    "conversational_flow": {
+      "desc": "Loomulik kõnevool · sidesõnad, võrdlemine, ühendverbid (get up, look for) ja viisakad palved"
+    },
+    "register": {
+      "desc": "Elav inglise keel · lühendvormid (I'm, don't), kõnekeele sulamid (gonna, wanna) ning argi- ja ametliku keele vahe"
+    },
+    "word_architecture": {
+      "desc": "Sõnapered · eesliited (un-, dis-, re-), järelliited (-tion, -ment, -ed/-ing), liitsõnad ja make/do-paarid"
+    },
+    "real_world_scenarios": {
+      "desc": "Praktilised olukorrad · tutvumine, lennujaam ja reisimine, kohvik ja ostlemine, töö ja tervis"
+    },
+    "master_dialogues": {
+      "desc": "Inglise rahvajutud (Robin Hood, Kuningas Arthur), briti ja rahvusvaheline argielu ning loomulikud dialoogid"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · Cambridge'i ja IELTS-i stiilis ülesanded, passiiv, kaudne kõne, inversioon ja akadeemiline stiil"
+    }
+  },
+  "download": {
+    "title": "TongueBlock English — Eesti → Inglise",
+    "meta": "Estonian → English · 10 Levels · Standalone Offline",
+    "desc": "Eesti keele kõnelejatele loodud täielik inglise keele kursus võrguühenduseta õppimiseks telefonis ja arvutis.",
+    "button": "Download Estonian → English (.html)"
+  }
+}

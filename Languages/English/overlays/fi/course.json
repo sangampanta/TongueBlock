@@ -1,0 +1,49 @@
+{
+  "id": "fi-en",
+  "order": 60,
+  "from": "fi",
+  "to": "en",
+  "nativeName": "Englanti",
+  "title": "TongueBlock English — Englanti",
+  "pause": "TAUKO / PAUSE — Rakenna ääneen englanniksi",
+  "pause_roman": "",
+  "micro": "Rentoudu. Älä opettele ulkoa. Rakenna vain ääneen.",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "Lauseen rakentamisen perusteet · artikkelit (a/an/the), he/she, do-apumoottori ja perusverbit"
+    },
+    "sound_and_numbers": {
+      "desc": "Äännelaboratorio ja numerot · th, w/v, sh/ch, englannin aakkoset, luvut, hinnat, kellonajat ja järjestysluvut"
+    },
+    "grammar_inventory": {
+      "desc": "Pikahylly · pronominit (he/him/his, she/her), preesens ja do/does, artikkelit sekä in/on/at-kompassi"
+    },
+    "structural_expansion": {
+      "desc": "Imperfekti ja did-magneetti, perfekti, futuuri (going to / will), konditionaali (would) ja sivulauseet"
+    },
+    "conversational_flow": {
+      "desc": "Luonteva puhevirta · sidossanat, vertailu, fraasiverbit (get up, look for) ja kohteliaat pyynnöt"
+    },
+    "register": {
+      "desc": "Elävä englanti · supistumat (I'm, don't), puhekielen liitokset (gonna, wanna) sekä arki- ja virallisen kielen ero"
+    },
+    "word_architecture": {
+      "desc": "Sanaperheet · etuliitteet (un-, dis-, re-), päätteet (-tion, -ment, -ed/-ing), yhdyssanat ja make/do-parit"
+    },
+    "real_world_scenarios": {
+      "desc": "Käytännön harjoitukset · tutustuminen, lentokenttä ja matkailu, kahvila ja ostokset, työ ja terveys"
+    },
+    "master_dialogues": {
+      "desc": "Englantilaiset kansantarinat (Robin Hood, Kuningas Arthur), brittiläinen ja kansainvälinen arki sekä luontevat dialogit"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · Cambridge- ja IELTS-tyyliset tehtävät, passiivi, epäsuora esitys, inversio ja akateeminen tyyli"
+    }
+  },
+  "download": {
+    "title": "TongueBlock English — Suomi → Englanti",
+    "meta": "Finnish → English · 10 Levels · Standalone Offline",
+    "desc": "Suomenkielisille suunnattu täysi englannin kurssi offline-käyttöön puhelimella ja tietokoneella.",
+    "button": "Download Finnish → English (.html)"
+  }
+}

@@ -1,0 +1,10 @@
+name = "tongueblock"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "Webpage"
+
+# Community Stats storage. The id must be the real 32-hex KV namespace id — a namespace
+# *name* here makes the Pages build fail while resolving the binding (that is what kept the
+# site on v2026.10.1710 between v1711 and v1716).
+[[kv_namespaces]]
+binding = "STATS_KV"
+id = "12d60915d9f64ec8b8d008cc5a6f48fe"

@@ -1,0 +1,19 @@
+{
+  "code": "ne",
+  "name": "Nepali",
+  "autonym": "नेपाली",
+  "flag": "🇳🇵",
+  "file": "Nepali",
+  "levelNames": {
+    "foundation_blocks": "तह १: आधार-इँटा",
+    "sound_and_numbers": "तह १.१: ध्वनि र अङ्क",
+    "grammar_inventory": "तह १.२: व्याकरणको दराज",
+    "structural_expansion": "तह २: संरचना विस्तार",
+    "conversational_flow": "तह ३: कुराकानीको प्रवाह",
+    "register": "तह ३.१: बोलचाल र लेखनको शैली",
+    "word_architecture": "तह ४: शब्द-संरचना",
+    "real_world_scenarios": "तह ५: वास्तविक परिस्थिति",
+    "master_dialogues": "तह ६: मुख्य संवाद",
+    "exam_certification": "तह ७: परीक्षा र C2 स्तर"
+  }
+}

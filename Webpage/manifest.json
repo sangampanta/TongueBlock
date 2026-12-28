@@ -1,0 +1,52 @@
+{
+  "name": "TongueBlock — Hands-Free Language Learning",
+  "short_name": "TongueBlock",
+  "description": "Hands-free courses: Finnish, Estonian, Nepali, Spanish and Azerbaijani from English; English from all five; Estonian from Azerbaijani. Free, offline, no account.",
+  "lang": "en",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "orientation": "any",
+  "categories": [
+    "education",
+    "language"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "og-image.png?v=20261204",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "TongueBlock — Hands-Free Language Learning"
+    }
+  ]
+}

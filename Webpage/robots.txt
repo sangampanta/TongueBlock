@@ -1,0 +1,13 @@
+# TongueBlock — The Building-Block Method
+# https://tongueblock.pages.dev/
+User-agent: *
+Allow: /
+
+# API endpoints and the downloadable single-file copies are not search results.
+Disallow: /api/
+Disallow: /standalone/
+# Pages serves the download artefacts at their clean URLs (the .html form 308-redirects).
+Disallow: /TongueBlock
+Disallow: /TongueBlock.html
+
+Sitemap: https://tongueblock.pages.dev/sitemap.xml

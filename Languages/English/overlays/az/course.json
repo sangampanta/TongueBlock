@@ -1,0 +1,49 @@
+{
+  "id": "az-en",
+  "order": 100,
+  "from": "az",
+  "to": "en",
+  "nativeName": "İngilis dili",
+  "title": "TongueBlock English — İngilis dili",
+  "pause": "FASILƏ / PAUSE — İngiliscə ucadan qurun",
+  "pause_roman": "",
+  "micro": "Rahat olun. Əzbərləməyin. Sadəcə ucadan qurun.",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "Cümlə qurmağın əsasları · artikllar (a/an/the), he/she, do köməkçi feli və əsas fellər"
+    },
+    "sound_and_numbers": {
+      "desc": "Səs laboratoriyası və rəqəmlər · th, w/v, sh/ch, ingilis əlifbası, saylar, qiymətlər, saatlar və sıra sayları"
+    },
+    "grammar_inventory": {
+      "desc": "Sürətli rəf · əvəzliklər (he/him/his, she/her), indiki zaman və do/does, artikllar və in/on/at kompası"
+    },
+    "structural_expansion": {
+      "desc": "Sadə keçmiş zaman və did-maqnit, indiki bitmiş zaman, gələcək (going to / will), şərt (would) və budaq cümlələr"
+    },
+    "conversational_flow": {
+      "desc": "Təbii danışıq · bağlayıcılar, müqayisə, frazal fellər (get up, look for) və nəzakətli xahişlər"
+    },
+    "register": {
+      "desc": "Canlı ingilis dili · qısa formalar (I'm, don't), danışıq birləşmələri (gonna, wanna) və rəsmi–qeyri-rəsmi üslub fərqi"
+    },
+    "word_architecture": {
+      "desc": "Söz ailələri · ön şəkilçilər (un-, dis-, re-), son şəkilçilər (-tion, -ment, -ed/-ing), mürəkkəb sözlər və make/do cütləri"
+    },
+    "real_world_scenarios": {
+      "desc": "Praktiki tapşırıqlar · tanışlıq, hava limanı və səyahət, kafe və alış-veriş, iş və sağlamlıq"
+    },
+    "master_dialogues": {
+      "desc": "İngilis xalq nağılları (Robin Hood, Kral Artur), Britaniya və beynəlxalq gündəlik həyat və təbii dialoqlar"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · Cambridge və IELTS tipli tapşırıqlar, məchul növ, vasitəli nitq, inversiya və akademik üslub"
+    }
+  },
+  "download": {
+    "title": "TongueBlock English — Azərbaycan → İngilis",
+    "meta": "Azerbaijani → English · 10 Levels · Standalone Offline",
+    "desc": "Azərbaycan dilində danışanlar üçün telefon və kompüterdə oflayn işləyən tam ingilis dili kursu.",
+    "button": "Download Azerbaijani → English (.html)"
+  }
+}

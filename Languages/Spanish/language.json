@@ -1,0 +1,19 @@
+{
+  "code": "es",
+  "name": "Spanish",
+  "autonym": "Español",
+  "flag": "🇪🇸",
+  "file": "Spanish",
+  "levelNames": {
+    "foundation_blocks": "Nivel 1: Bloques básicos",
+    "sound_and_numbers": "Nivel 1.1: Sonidos y números",
+    "grammar_inventory": "Nivel 1.2: Estantería gramatical",
+    "structural_expansion": "Nivel 2: Ampliación de estructuras",
+    "conversational_flow": "Nivel 3: Fluidez conversacional",
+    "register": "Nivel 3.1: Registro hablado y escrito",
+    "word_architecture": "Nivel 4: Arquitectura de palabras",
+    "real_world_scenarios": "Nivel 5: Situaciones reales",
+    "master_dialogues": "Nivel 6: Diálogos maestros",
+    "exam_certification": "Nivel 7: Exámenes y nivel C2"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "en-az",
+  "order": 50,
+  "from": "en",
+  "to": "az",
+  "title": "TongueBlock Azərbaycan — Azerbaijani",
+  "pause": "FASILƏ / PAUSE — Ucadan qurun",
+  "pause_roman": "",
+  "micro": "Relax. Do not memorize. Just build aloud.",
+  "levels": {
+    "sound_and_numbers": {
+      "desc": "The Toolkit & Momentum Bridge · 32-letter Latin alphabet (ə, ı, ğ, q, x, ş, ç), two-way & four-way vowel harmony & counting architecture"
+    },
+    "grammar_inventory": {
+      "desc": "The Lookup Shelf · pronoun × case rack, present-tense matrix, negative engine (-ma / deyil / yoxdur) & location trio"
+    },
+    "structural_expansion": {
+      "desc": "Conditionals (-sa/-sə), modals (-a bilmək / lazımdır), witnessed vs evidential past (-dı vs -mış), possessives & postpositions"
+    },
+    "word_architecture": {
+      "desc": "Word families, agent (-çı) & place (-xana) suffixes, abstract -lıq, -lı / -sız opposites, light verbs & relative -an"
+    },
+    "real_world_scenarios": {
+      "desc": "Practical drills · first contact in Baku, airport & trains to Ganja/Sheki, tea & dining, health & spatial postpositions"
+    },
+    "master_dialogues": {
+      "desc": "Azerbaijani folk tales (Cırtdan, Tülkü və qurd), shared Molla Nəsrəddin anecdotes, Baku & Novruz daily life"
+    },
+    "exam_certification": {
+      "desc": "CEFR-referenced A1–C2 performance practice & Republic of Azerbaijan citizenship interview scenarios"
+    }
+  },
+  "download": {
+    "title": "TongueBlock Azərbaycan (Azerbaijani Standalone)",
+    "meta": "Azerbaijani Only · 9 Levels",
+    "desc": "Dedicated single-language file for focused Azerbaijani learning on mobile.",
+    "button": "Download Azerbaijani Standalone (.html)"
+  }
+}

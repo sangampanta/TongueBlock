@@ -1,0 +1,49 @@
+{
+  "id": "es-en",
+  "order": 80,
+  "from": "es",
+  "to": "en",
+  "nativeName": "Inglés",
+  "title": "TongueBlock English — Inglés",
+  "pause": "PAUSA / PAUSE — Constrúyelo en voz alta en inglés",
+  "pause_roman": "",
+  "micro": "Relájate. No memorices. Simplemente constrúyelo en voz alta.",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "Fundamentos para construir frases · artículos (a/an/the), he/she, el auxiliar do y verbos básicos"
+    },
+    "sound_and_numbers": {
+      "desc": "Laboratorio de sonidos y números · th, w/v, sh/ch, alfabeto inglés, números, precios, horas y ordinales"
+    },
+    "grammar_inventory": {
+      "desc": "Estantería rápida · pronombres (he/him/his, she/her), presente y do/does, artículos y la brújula in/on/at"
+    },
+    "structural_expansion": {
+      "desc": "Pasado simple y el imán did, present perfect, futuro (going to / will), condicional (would) y oraciones subordinadas"
+    },
+    "conversational_flow": {
+      "desc": "Conversación natural · conectores, comparaciones, phrasal verbs (get up, look for) y peticiones educadas"
+    },
+    "register": {
+      "desc": "Inglés vivo · contracciones (I'm, don't), fusiones coloquiales (gonna, wanna) y la diferencia entre registro informal y formal"
+    },
+    "word_architecture": {
+      "desc": "Familias de palabras · prefijos (un-, dis-, re-), sufijos (-tion, -ment, -ed/-ing), palabras compuestas y pares make/do"
+    },
+    "real_world_scenarios": {
+      "desc": "Situaciones prácticas · presentaciones, aeropuerto y viajes, cafetería y compras, trabajo y salud"
+    },
+    "master_dialogues": {
+      "desc": "Cuentos populares ingleses (Robin Hood, el rey Arturo), vida cotidiana británica e internacional y diálogos naturales"
+    },
+    "exam_certification": {
+      "desc": "MCER A1–C2 · tareas tipo Cambridge e IELTS, pasiva, estilo indirecto, inversión y estilo académico"
+    }
+  },
+  "download": {
+    "title": "TongueBlock English — Español → Inglés",
+    "meta": "Spanish → English · 10 Levels · Standalone Offline",
+    "desc": "Curso completo de inglés para hispanohablantes, sin conexión, en el móvil y el ordenador.",
+    "button": "Download Spanish → English (.html)"
+  }
+}

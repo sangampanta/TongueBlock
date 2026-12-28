@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Internal working notes, plans, audits and templates — local only, never published
+00-Development/
+
+# Private maintenance records and local credentials
+log.md
+SECURITY-REVIEW.md
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*

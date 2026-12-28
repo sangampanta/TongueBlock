@@ -1,0 +1,339 @@
+    :root {
+      /* Native controls (checkboxes, sliders, scrollbars, text selection) follow this. */
+      color-scheme: light;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      /* Slate-500 (#64748B) reaches only 4.31:1 against --surface (#F1F5F9) and 4.37:1
+         against --accent-soft / --teacher, i.e. it fails WCAG AA for small text on the
+         tinted panels it is most used on. #5E6E85 measures 4.7:1 on those and 5.2:1 on
+         --bg, while staying visually indistinguishable from the old grey. The dark-theme
+         --muted below already clears AA (6.6:1 on --bg). */
+      --muted: #5E6E85;
+      --border: #E2E8F0;
+      --border-focus: #3B82F6;
+      --accent: #2563EB;
+      --accent-ink: #1D4ED8;
+      --accent-soft: #EFF6FF;
+      /* Solid accent surfaces that carry white text. Kept independent of
+         --accent so both themes clear 4.5:1 against #fff. */
+      --accent-solid: #2563EB;
+      --accent-solid-hover: #1D4ED8;
+      --teacher: #F0F7FF;
+      --student: #F8FAFC;
+      --ok: #059669;
+      --ok-soft: #ECFDF5;
+      --ok-ink: #065F46;
+      --amber: #D97706;
+      --amber-soft: #FFFBEB;
+      --amber-ink: #92400E;
+      --diff-bg: #FEF3C7;
+      --diff-text: #92400E;
+      --diff-border: #FCD34D;
+      /* Danger / destructive surfaces. `--danger` is the border-and-fill red (3.76:1 on
+         #fff — fine for a border or fill, too light for small text); `--danger-ink` is the
+         text-safe variant (6.4:1 on #fff, ~5.9:1 on the red-tinted panels). Same split as
+         --ok/--ok-ink, and the reason raw #ef4444 text had to go: 3.76:1 failed AA. */
+      --danger: #DC2626;
+      --danger-ink: #B91C1C;
+      --danger-soft: #FEF2F2;
+      --radius-full: 9999px;
+      --duration-fast: .15s;
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.05);
+      --shadow: 0 2px 4px -1px rgba(15, 23, 42, 0.05), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.06), 0 10px 20px -3px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 10px 25px -3px rgba(15, 23, 42, 0.08), 0 20px 32px -4px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --surface: #F1F5F9;
+      --primary: #2563EB;
+      --accent-light: #BFDBFE;
+      --surface-overlay: #FFFFFF;
+      /* Hard bottom edge of a word block — the "physical block" bevel. Themed so a
+         future OLED/sepia theme only has to redefine it, not the tile rules. */
+      --tile-bevel: rgba(15, 23, 42, .10);
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0B0F19;
+      --card: #151D2F;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --border: #26354D;
+      --border-focus: #60A5FA;
+      --accent: #3B82F6;
+      --accent-ink: #93C5FD;
+      --accent-soft: #17253D;
+      /* #3B82F6 only reaches 3.68:1 with white text, so solid buttons stay
+         on blue-600 / blue-700 here too. */
+      --accent-solid: #2563EB;
+      --accent-solid-hover: #1D4ED8;
+      --teacher: #16243A;
+      --student: #1B263B;
+      --ok: #10B981;
+      --ok-soft: #062D24;
+      --ok-ink: #6EE7B7;
+      --amber: #F59E0B;
+      --amber-soft: #342407;
+      --amber-ink: #FCD34D;
+      --diff-bg: #3F2C0B;
+      --diff-text: #FDE68A;
+      --diff-border: #784D09;
+      /* Red-400 for both the border/fill and the text: red-600 measured 3.33:1 on the
+         dark card, red-400 measures 5.3:1 there and on the dark red-tinted panels. */
+      --danger: #F87171;
+      --danger-ink: #FCA5A5;
+      --danger-soft: #3B1518;
+      --radius-full: 9999px;
+      --duration-fast: .15s;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.03);
+      --shadow: 0 2px 8px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.04);
+      --shadow-md: 0 8px 18px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+      --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.06);
+      --surface: #1B263B;
+      --tile-bevel: rgba(0, 0, 0, .45);
+      --primary: #60A5FA;
+      --accent-light: #26354D;
+      --surface-overlay: #1E293B;
+    }
+
+    /* OLED Pure Black. Same structure as Dark, with true-black surfaces and borders that
+       delineate cards where the background no longer does. OLED power savings depend on the
+       device, brightness and content — the theme offers a preference, not a claim. */
+    [data-theme="oled"] {
+      color-scheme: dark;
+      --bg: #000000;
+      --card: #0B0B0D;
+      --text: #F5F5F5;
+      --muted: #A3A3A3;
+      --border: #232323;
+      --border-focus: #60A5FA;
+      --accent: #3B82F6;
+      --accent-ink: #93C5FD;
+      --accent-soft: #101B2E;
+      --accent-solid: #2563EB;
+      --accent-solid-hover: #1D4ED8;
+      --teacher: #0D0D10;
+      --student: #0A0A0C;
+      --ok: #10B981;
+      --ok-soft: #04231B;
+      --ok-ink: #6EE7B7;
+      --amber: #F59E0B;
+      --amber-soft: #2A1B03;
+      --amber-ink: #FCD34D;
+      --diff-bg: #3A2708;
+      --diff-text: #FDE68A;
+      --diff-border: #6B4A08;
+      --danger: #F87171;
+      --danger-ink: #FCA5A5;
+      --danger-soft: #2A0F11;
+      --surface: #0A0A0C;
+      --surface-overlay: #111113;
+      --primary: #3B82F6;
+      --accent-light: #1E3A8A;
+      --tile-bevel: rgba(0, 0, 0, .70);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, .8);
+      --shadow: 0 2px 8px rgba(0, 0, 0, .85), 0 0 0 1px rgba(255, 255, 255, .03);
+      --shadow-md: 0 8px 18px rgba(0, 0, 0, .9), 0 0 0 1px rgba(255, 255, 255, .04);
+      --shadow-lg: 0 16px 40px rgba(0, 0, 0, .95), 0 0 0 1px rgba(255, 255, 255, .05);
+    }
+
+    /* Warm Paper / Evening Sepia. A warm light palette, not a medical or sleep claim; the
+       semantic tokens carry the colour role, so every component that already uses tokens
+       inherits it. Contrast is checked for text, status colours and focus rings. */
+    [data-theme="sepia"] {
+      color-scheme: light;
+      --bg: #FDFBF7;
+      --card: #FFFDF9;
+      --text: #2D241E;
+      --muted: #6B5B4C;
+      --border: #E7E1D8;
+      --border-focus: #B45309;
+      --accent: #B45309;
+      --accent-ink: #92400E;
+      --accent-soft: #FDF2E3;
+      --accent-solid: #B45309;
+      --accent-solid-hover: #92400E;
+      --teacher: #FBF6EE;
+      --student: #FDFBF7;
+      --ok: #047857;
+      --ok-soft: #ECFDF5;
+      --ok-ink: #065F46;
+      --amber: #B45309;
+      --amber-soft: #FEF3C7;
+      --amber-ink: #92400E;
+      --diff-bg: #FEF3C7;
+      --diff-text: #92400E;
+      --diff-border: #FCD34D;
+      --danger: #B91C1C;
+      --danger-ink: #991B1B;
+      --danger-soft: #FEF2F2;
+      --surface: #F4EDE2;
+      --surface-overlay: #FFFDF9;
+      --primary: #B45309;
+      --accent-light: #F5D0A9;
+      --tile-bevel: rgba(45, 36, 30, .12);
+      --shadow-sm: 0 1px 2px 0 rgba(45, 36, 30, 0.05), 0 1px 3px 0 rgba(45, 36, 30, 0.06);
+      --shadow: 0 2px 4px -1px rgba(45, 36, 30, 0.06), 0 4px 12px -2px rgba(45, 36, 30, 0.07);
+      --shadow-md: 0 4px 6px -1px rgba(45, 36, 30, 0.07), 0 10px 20px -3px rgba(45, 36, 30, 0.08);
+      --shadow-lg: 0 10px 25px -3px rgba(45, 36, 30, 0.09), 0 20px 32px -4px rgba(45, 36, 30, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      /* Full height for standalone PWA — avoids address-bar gap on iOS */
+      height: 100%;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      min-height: 100vh;
+      min-height: 100dvh; /* iOS Safari: excludes dynamic toolbar so content never hides behind it */
+      padding-left: env(safe-area-inset-left, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
+      user-select: none;
+      -webkit-touch-callout: none; /* Suppress iOS long-press "Copy / Look Up / Share" callout */
+      overscroll-behavior-y: none; /* Kill rubber-band bounce — native apps don't bounce the page */
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* Smooth theme transitions for dark/light mode toggle (#10) */
+    body,
+    .card,
+    .side-card,
+    .modal-box,
+    .tabbar,
+    .action-chip,
+    .bubble .body,
+    aside#appSidebar,
+    header.site {
+      transition: background-color .25s ease, border-color .25s ease, color .25s ease, box-shadow .25s ease;
+    }
+
+    h1,
+    h2,
+    h3,
+    .display {
+      font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
+      font-weight: 600;
+      line-height: 1.25
+    }
+
+    button,
+    a,
+    input,
+    select,
+    .pill,
+    .block-tile,
+    .chip,
+    .day-row,
+    .action-chip {
+      touch-action: manipulation;
+      -webkit-touch-callout: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    input,
+    select {
+      font: inherit;
+      color: inherit
+    }
+
+    .hidden {
+      display: none !important
+    }
+
+    /* ── Non-Roman script contract (AGENTS.md §2.15) ─────────────
+       The Romanised reading that always sits beside a target phrase written in a
+       non-Roman script. It is Latin text, so it takes the interface font and never
+       the target-language stack, and it is never rendered on its own: the native
+       line above it stays the answer. Surfaces that need a different size or
+       colour override it locally. */
+    .translit {
+      display: block;
+      font-size: .78rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--muted);
+    }
+
+    /* ── Brand Icons: baseline size ─────────────────────────────
+       Safety net for any brand <svg> that lands in the DOM without an
+       explicit size (e.g. the launcher cards in template.html): without it a
+       bare viewBox-only SVG defaults to width/height 100% and fills its
+       container. 1em matches the emoji it replaced, and flex-shrink stops an
+       icon being squashed when it sits directly in a flex row next to text.
+       Every size rule below has equal-or-higher specificity and wins by
+       source order.                                                        */
+    svg {
+      width: 1em;
+      height: 1em;
+      vertical-align: -0.125em;
+      flex-shrink: 0;
+    }
+
+    /* ── Brand Icon System ──────────────────────────────────────
+       .ic  is the wrapper <span> returned by ICONS.el().
+       The contained <svg> scales with the current font-size so
+       icons stay proportional inside any button or chip.       */
+    .ic,
+    .chip-ico,
+    .mode-ico {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ic svg {
+      display: block;
+      width: 1em;
+      height: 1em;
+    }
+
+    /* Size overrides — apply on the .ic span or directly on svg */
+    .ic-xs svg { width: .8em;  height: .8em  }
+    .ic-sm svg { width: .9em;  height: .9em  }
+    .ic-md svg { width: 1.1em; height: 1.1em }
+    .ic-lg svg { width: 1.3em; height: 1.3em }
+    .ic-xl svg { width: 1.6em; height: 1.6em }
+
+    /* Tab-bar icons need a fixed pixel size since tabs use flex-direction:column */
+    .tab-ico .ic svg,
+    .tab-ico svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* Mode buttons in the modality switch: slightly larger */
+    .mode-ico .ic svg,
+    .mode-ico svg {
+      width: 16px;
+      height: 16px;
+    }
+
+

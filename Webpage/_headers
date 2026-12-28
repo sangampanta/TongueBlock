@@ -1,0 +1,22 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://tongueblock.pages.dev https://*.tongueblock.pages.dev https://cloudflareinsights.com; frame-ancestors 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests
+
+# Downloadable single-file copies duplicate the app and are linked in robots.txt; keep them
+# out of the index if a crawler reaches them through a shared link.
+/TongueBlock.html
+  X-Robots-Tag: noindex
+
+# Pages strips the .html suffix, so the served copy is the clean URL.
+/TongueBlock
+  X-Robots-Tag: noindex
+
+/standalone/*
+  X-Robots-Tag: noindex
+
+/404.html
+  X-Robots-Tag: noindex

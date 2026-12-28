@@ -1,0 +1,336 @@
+    /* ---------- Blocks Mode ---------- */
+    .block-zone {
+      margin: 18px 0;
+      border: 1px dashed var(--border-focus);
+      border-radius: 14px;
+      padding: 16px;
+      background: var(--accent-soft)
+    }
+
+    .block-label {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--accent-ink);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .block-tray {
+      min-height: 54px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 12px;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, .04);
+    }
+
+    .block-tray-empty {
+      color: var(--muted);
+      font-size: .82rem;
+      font-style: italic
+    }
+
+    /* Tier 2 on a word tile: the Romanised word is the tile's readable text and the
+       native word sits under it, so a learner sees what `baschhu` looks like written
+       (Nepali — see Languages/Nepali/README.md). Every tile carries one, targets and
+       distractors alike, so the label never marks the answer. */
+    .tile-roman {
+      display: block;
+      font-size: .68rem;
+      line-height: 1.15;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: .01em;
+    }
+
+    .block-tile {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 15px;
+      font-size: .95rem;
+      font-weight: 600;
+      color: var(--text);
+      /* A hard bottom edge reads as the raised face of a physical block; the soft
+         shadow beneath it grounds the tile. Both are themed through --tile-bevel. */
+      box-shadow: 0 2px 0 var(--tile-bevel), 0 4px 7px -2px rgba(0, 0, 0, .10), 0 1px 2px rgba(0, 0, 0, .04);
+      transition: all .15s cubic-bezier(.16, 1, .3, 1);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .block-tile:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      box-shadow: 0 3px 0 var(--tile-bevel), 0 6px 12px -2px rgba(37, 99, 235, .20);
+    }
+
+    .block-tile:active {
+      transform: translateY(1px);
+      box-shadow: 0 1px 0 var(--tile-bevel), inset 0 1px 3px rgba(0, 0, 0, .07);
+    }
+
+    /* Empty tray "mortar slots": faint dashed docking guides show where the next
+       block will sit. Drawn by 08_block.js as aria-hidden spans, so the tray keeps
+       its real instruction line for screen readers. */
+    .tray-ghosts {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      margin-bottom: 2px;
+    }
+
+    .tray-ghost {
+      height: 34px;
+      border: 1.5px dashed var(--border);
+      border-radius: 9px;
+      background: var(--bg);
+      opacity: .8;
+      flex: 0 0 auto;
+    }
+
+    .tray-ghost:nth-child(1) { width: 62px; }
+    .tray-ghost:nth-child(2) { width: 88px; }
+    .tray-ghost:nth-child(3) { width: 72px; }
+
+    .block-tray.tray-empty {
+      border-style: dashed;
+      background: var(--card);
+    }
+
+    @keyframes tileSnapIn {
+      0% {
+        transform: scale(0.82) translateY(6px);
+        opacity: 0.6;
+      }
+      65% {
+        transform: scale(1.06) translateY(-2px);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .block-tile.tray-tile {
+      /* Themed accent pair: a sapphire block in Light/Dark/OLED, a warm sienna block in
+         Warm Paper. White text clears AA on both --accent-solid values. */
+      background: linear-gradient(135deg, var(--accent-solid) 0%, var(--accent-solid-hover) 100%);
+      color: #fff;
+      border-color: var(--accent-solid-hover);
+      box-shadow: 0 2px 0 var(--tile-bevel), 0 4px 8px rgba(0, 0, 0, .16), inset 0 1px 0 rgba(255, 255, 255, .2);
+      animation: tileSnapIn .18s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      cursor: grab;
+      cursor: -webkit-grab;
+    }
+
+    .block-tile.tray-tile:active {
+      cursor: grabbing;
+      cursor: -webkit-grabbing;
+    }
+
+    .block-tile.tray-tile.dragging {
+      opacity: 0.45;
+      transform: scale(0.95);
+    }
+
+    .block-tile.tray-tile.drag-over {
+      border-left: 3px solid #fff !important;
+      transform: translateX(4px);
+      box-shadow: -4px 0 8px rgba(255, 255, 255, 0.35);
+    }
+
+    .block-tile.tray-tile:hover {
+      background: var(--accent-solid-hover);
+      border-color: var(--accent-ink);
+    }
+
+    .block-tray.tray-mismatch {
+      border-color: #EF4444 !important;
+      background: #FEF2F2 !important;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, .25) !important;
+      animation: matchShake .4s cubic-bezier(.36, .07, .19, .97) both;
+    }
+
+    [data-theme="dark"] .block-tray.tray-mismatch, [data-theme="oled"] .block-tray.tray-mismatch{
+      background: #381318 !important;
+      border-color: #EF4444 !important;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, .35) !important;
+    }
+
+    .block-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px
+    }
+
+    .block-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px
+    }
+
+    .block-btn {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: .78rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+    }
+
+    .block-btn:hover {
+      color: var(--text);
+      border-color: var(--accent)
+    }
+
+    .block-btn-primary {
+      background: var(--accent-solid);
+      color: #fff;
+      border-color: var(--accent)
+    }
+
+    .block-btn-primary:hover {
+      background: var(--accent-solid-hover)
+    }
+
+    .block-think-box {
+      background: var(--card);
+      border: 1.5px dashed var(--border-focus);
+      border-radius: 12px;
+      padding: 18px 16px;
+      text-align: center;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .block-think-icon {
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+
+    .block-think-title {
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .block-think-sub {
+      font-size: .82rem;
+      color: var(--muted);
+      max-width: 380px;
+      line-height: 1.4;
+    }
+
+    .block-reveal-btn {
+      margin-top: 4px;
+      font-size: .88rem;
+      padding: 9px 20px;
+      border-radius: 9px;
+      background: var(--accent-solid);
+      color: #fff;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+      transition: all .15s ease;
+    }
+
+    .block-reveal-btn:hover {
+      background: var(--accent-solid-hover);
+      transform: translateY(-1px);
+    }
+
+    .block-reveal-btn .kbd-hint {
+      font-size: .72rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: rgba(15, 23, 42, .35);
+      font-weight: 500;
+      margin-left: 4px;
+    }
+
+    .block-toggle-chip {
+      font-size: .72rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 600;
+      transition: all .15s ease;
+    }
+
+    .block-toggle-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* ---------- Answer Card & Diff ---------- */
+    .correction .ans-wrap {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px
+    }
+
+    .correction .ans {
+      display: inline-block;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent-ink);
+      line-height: 1.35;
+    }
+
+    .diff-chip {
+      background: var(--diff-bg);
+      color: var(--diff-text);
+      border: 1px solid var(--diff-border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .correction .pron {
+      margin-top: 8px;
+      font-size: .92rem;
+      color: var(--muted)
+    }
+
+    .correction .pron b {
+      color: var(--text);
+      font-weight: 600
+    }
+
+    .natural-cue {
+      color: var(--muted);
+      font-size: .82rem;
+      margin: 10px 0 4px;
+      font-style: italic
+    }
+

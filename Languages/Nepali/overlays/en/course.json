@@ -1,0 +1,34 @@
+{
+  "id": "en-ne",
+  "order": 30,
+  "from": "en",
+  "to": "ne",
+  "title": "TongueBlock नेपाली — Nepali",
+  "pause": "विश्राम / PAUSE — ठूलो स्वरमा बोल्नुहोस्",
+  "pause_roman": "Wishraam / PAUSE — THOO-lo SWA-ra-maa BOL-nu-hos",
+  "micro": "Relax. Do not memorize. Just build aloud.",
+  "levels": {
+    "sound_and_numbers": {
+      "desc": "The Toolkit & Momentum Bridge · letter lab, vowels and matras, aspiration and retroflex stops & counting architecture"
+    },
+    "grammar_inventory": {
+      "desc": "The Lookup Shelf · the pronoun rack and respect ladder, present-tense matrix, negative engine & question ladder"
+    },
+    "register": {
+      "desc": "Who is listening · the तिमी / तपाईं / हजुर ladder, kinship address, भो / गाको short forms, रे / नि / त / ल particles, notices, the निवेदन & chat Nepali"
+    },
+    "master_dialogues": {
+      "desc": "Nepali folk tales and animal fables, culture and daily life, conversation building blocks & the frames of storytelling"
+    },
+    "exam_certification": {
+      "name": "Level 7: Proficiency & Living in Nepal",
+      "desc": "CEFR-aligned A1–C1 practice checks (self-assessed; no official Nepali CEFR exam exists) · ward office, immigration, bank, clinic, police & renting in Nepal"
+    }
+  },
+  "download": {
+    "title": "TongueBlock नेपाली (Nepali Standalone)",
+    "meta": "Nepali Only · Devanagari + Roman · 10 Levels",
+    "desc": "Dedicated single-language file for focused Nepali learning on mobile.",
+    "button": "Download Nepali Standalone (.html)"
+  }
+}

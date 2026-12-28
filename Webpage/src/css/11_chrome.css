@@ -1,0 +1,877 @@
+    /* ==========================================================
+       11_chrome.css — Application chrome: header control groups,
+       the mobile bottom tab bar, and the unified Settings hub.
+
+       Loaded last (build.py sorts css/*.css by filename) so these
+       rules win the cascade over the earlier responsive blocks in
+       02_layout.css and 07_modals.css at equal specificity.
+       Collected in one file at the end of the bundle so the whole
+       chrome pass can be reviewed or rolled back in one delete.
+       ========================================================== */
+
+    /* ---- 1. Header control groups ----
+       Desktops already show the course roadmap as a permanent
+       2-column sidebar (03_sidebar.css .shell grid), so the header
+       only carries cross-cutting tools. The divider separates
+       "where am I going" from "what am I adjusting". */
+    .hdr-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hdr-divider {
+      width: 1px;
+      height: 22px;
+      background: var(--border);
+      flex-shrink: 0;
+    }
+
+    /* ---- 2. Mobile bottom tab bar (≤920px) ----
+       Replaces the old horizontally-scrolling header pill strip,
+       which buried controls off-screen with no affordance. */
+    .tabbar {
+      display: flex;
+      align-items: stretch;
+      gap: 2px;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 800;
+      min-height: var(--tabbar-h);
+      padding: 6px max(8px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px));
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 20px rgba(15, 23, 42, .06);
+    }
+
+    [data-theme="dark"] .tabbar, [data-theme="oled"] .tabbar {
+      background: rgba(21, 29, 47, 0.92);
+      border-top-color: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, .4);
+    }
+
+    /* Mobile-first: the bar is the default navigation; desktop (>=921px) drops it for the header pills. */
+    @media (min-width: 921px) {
+      .tabbar {
+        display: none;
+      }
+    }
+
+    .tab-item {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 2px;
+      border-radius: var(--radius-sm);
+      color: var(--muted);
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .01em;
+      transition: color .15s ease, background .15s ease, transform .12s ease;
+    }
+
+    .tab-item .tab-ico {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .tab-item:active {
+      transform: scale(0.94);
+      background: var(--accent-soft);
+    }
+
+    .tab-item.active {
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      font-weight: 700;
+    }
+
+    /* ---- 3. Unified Settings hub ---- */
+    /* The rule under the tabs is a background strip inside the padding box rather than a
+       border, and the buttons carry no negative margin. A border sits *outside* the box, so
+       reaching it with the active tab's 2px underline needed `margin-bottom: -1px` — which
+       made each tab 1px taller than its flex line. That single pixel of overflow turned the
+       strip into a live vertical scroll container (`overflow-x: auto` forces `overflow-y` to
+       compute to `auto`), so on a phone a vertical swipe starting on the tabs scrubbed that
+       1px instead of scrolling the panel, and the row visibly jittered.
+       The row is one line that scrolls sideways: seven tabs never fit the sheet, and on a
+       phone a wrapped second row pushed the panel down. Nothing is hidden — the strip shows a
+       thin scrollbar, `overscroll-behavior-x` keeps a sideways swipe from triggering browser
+       back-navigation, and `showSettingsTab()` scrolls the active tab into view (which is how
+       "Community Stats" and "About", with its licence notice, stay reachable when opened
+       directly). `overflow-y: hidden` is explicit: `overflow-x: auto` would otherwise compute
+       it to `auto` and let a 1px stray capture the vertical swipe meant for the panel. */
+    .settings-tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 0 4px;
+      padding: 0 12px;
+      background-image: linear-gradient(var(--border), var(--border));
+      background-repeat: no-repeat;
+      background-size: 100% 1px;
+      background-position: 0 100%;
+      flex-shrink: 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      overscroll-behavior-x: contain;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+
+    .settings-tabs::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .settings-tabs::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .settings-tabs::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 999px;
+    }
+
+    .settings-tab-btn {
+      flex-shrink: 0;
+      padding: 10px 12px;
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      transition: color .15s ease, border-color .15s ease;
+    }
+
+    .settings-tab-btn:hover {
+      color: var(--text);
+    }
+
+    .settings-tab-btn.active {
+      color: var(--accent-ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .settings-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .settings-panel.hidden {
+      display: none !important;
+    }
+
+    .settings-group-title {
+      font-size: .74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+    }
+
+    /* ---- Languages in this profile (Settings ▸ Progress & Backup) ----
+       One row per course holding saved progress. The Remove button is the only
+       control that drops a whole language, so it keeps the danger colour of the
+       Reset button below it and never reads as a neutral chip. */
+    .learning-langs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .learning-langs-empty {
+      margin: 0;
+      font-size: .84rem;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .learning-lang-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+    }
+
+    .learning-lang-info {
+      min-width: 0;
+    }
+
+    .learning-lang-name {
+      font-size: .9rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .learning-lang-meta {
+      margin-top: 2px;
+      font-size: .76rem;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+
+    .learning-lang-remove {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+      padding: 6px 10px;
+      font: inherit;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--danger-ink);
+      background: transparent;
+      border: 1px solid var(--danger);
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .learning-lang-remove:hover,
+    .learning-lang-remove:focus-visible {
+      background: rgba(239, 68, 68, .12);
+    }
+
+    /* ---------- Settings tab strip & About panel ---------- */
+
+    /* The About tab's glyph comes from the icon library through ICONS.hydrate(),
+       so it needs the alignment the neighbouring inline SVGs set by hand. */
+    .settings-tab-btn .ic {
+      margin-right: 4px;
+      vertical-align: -2px;
+    }
+
+    .settings-tab-btn .ic svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .about-lede {
+      margin: 0;
+      font-size: .92rem;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .about-body {
+      margin: 0;
+      font-size: .88rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* The credit block lives in the About panel and reads as centred stacked lines:
+       a single flowing line split "Sangam / Panta" across two lines on a phone. */
+    .dev-lines {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .dev-app-line {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .dev-by-line {
+      color: var(--muted);
+    }
+
+    /* The licence note closes the About copy, so it reads as the last paragraph of the
+       description rather than as part of the developer credit block below it. */
+    .about-license {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+    }
+
+    .about-license strong {
+      color: var(--text);
+    }
+
+    .about-license a {
+      color: var(--accent-ink);
+      font-weight: 600;
+    }
+
+    /* On a phone panel the name and affiliation line no longer fit on one row and used
+       to wrap mid-phrase. Below the sheet's own phone breakpoint they become two
+       deliberate lines, and the "·" that separated them on one row is dropped. */
+    @media (max-width: 640px) {
+      .dev-sep {
+        display: none;
+      }
+
+      .dev-affil {
+        display: block;
+      }
+    }
+
+    /* The link sits inside a settings panel, not the page footer. */
+    .dev-link-pill .ic.ext-icon svg {
+      width: 11px;
+      height: 11px;
+    }
+
+    /* Sleek segmented control for the Appearance tab */
+    .theme-choice-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .theme-choice {
+      flex: 1 1 120px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      font-size: .84rem;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+      transition: all .15s ease;
+    }
+
+    .theme-choice:hover {
+      border-color: var(--accent);
+    }
+
+    .theme-choice.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* ---- 3b. Player toolbar overflow menu ----
+       Keeps the primary practice chips readable by moving the five
+       secondary lesson controls into a labelled popover. */
+    .toolbar-more {
+      position: relative;
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+
+    .toolbar-more-menu {
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      z-index: 60;
+      min-width: 200px;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+      animation: fadeIn .12s ease;
+    }
+
+    .toolbar-more-menu .action-chip {
+      justify-content: flex-start;
+      width: 100%;
+      padding: 8px 10px;
+      font-size: .78rem;
+    }
+
+    /* ---- 3b. Player toolbar row ----
+       One row at every width. The chip row takes the slack and centres
+       whatever fits; fitToolbarChips() then moves any chip that does not
+       fit into the overflow menu. Only this element flexes, so the fit
+       measures a stable width rather than chasing a moving target. */
+    .player-toolbar {
+      flex-wrap: nowrap;
+      align-items: center;
+    }
+
+    .mode-switch {
+      /* width:auto also overrides the width:100% that 07_modals.css applies
+         below 641px, which would otherwise starve the chip row. */
+      width: auto;
+      flex: 0 0 auto;
+    }
+
+    .toolbar-actions {
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow: hidden;
+      flex-wrap: nowrap;
+      /* flex-start, deliberately NOT center: a centred flex container that
+         also clips causes hit-testing to disagree with the layout, so a tap
+         on one chip fires its neighbour. */
+      justify-content: flex-start;
+    }
+
+    .toolbar-more {
+      flex: 0 0 auto;
+    }
+
+    /* ---- 3c. Player nav labels ----
+       The drill's Previous/Next buttons carry a word plus the keyboard
+       shortcut badge. On small screens the word is dropped and the bare
+       direction is shown at a larger size instead, which is unambiguous
+       for a two-button forward/back pair. The buttons keep an aria-label,
+       so the accessible name survives the label being hidden. */
+    .nav-btn-arrow {
+      display: none;
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    /* ---- 3d. Chip count badge ----
+       An icon-only chip cannot show a count in its label, so the Polish
+       chip carries the number in a corner badge instead. */
+    .chip-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 16px;
+      height: 16px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--amber);
+      color: #fff;
+      font-size: .62rem;
+      font-weight: 700;
+      line-height: 16px;
+      text-align: center;
+    }
+
+    /* In the overflow menu the chip shows its full word, so the badge
+       sits inline after the label rather than floating over a corner. */
+    .toolbar-more-menu .chip-badge {
+      position: static;
+      margin-left: 6px;
+    }
+
+    /* ---- 4. Responsive swap: header tools → bottom tab bar ----
+       Mobile-first: on a phone the header keeps only the search button; Start / Reports / Settings
+       live in the tab bar, the breadcrumb rail duplicates the tab bar above the fold (74px of the
+       most valuable screen on a phone), and the footer's lines (version, tagline, dev credit,
+       download, website) have a home on the home screen and in Settings → About. At >=921px the
+       header pills, the rail and the footer come back. */
+    .hdr-desktop {
+      display: none;
+    }
+
+    #searchBtn .hdr-label {
+      display: none;
+    }
+
+    .player-breadcrumbs {
+      display: none;
+    }
+
+    .site-footer {
+      display: none;
+    }
+
+    @media (min-width:921px) {
+      .icon-btn.hdr-desktop {
+        display: inline-flex;
+      }
+
+      .hdr-divider.hdr-desktop {
+        display: block;
+      }
+
+      #searchBtn .hdr-label {
+        display: inline;
+      }
+
+      .player-breadcrumbs {
+        display: flex;
+      }
+    }
+
+    /* An installed (standalone) window keeps the footer hidden at every width — see 09_native.css. */
+    @media (min-width:921px) and (not (display-mode: standalone)) {
+      .site-footer {
+        display: block;
+      }
+    }
+
+    @media (max-width:920px) {
+      /* Single source of truth for the bottom bar's footprint: the bar
+         itself, the clearance under page content, and the drill's
+         Next/Previous bar all measure from this value. */
+      /* The breadcrumb rail is the tab bar's duplicate above the fold, so it goes away
+         exactly where the tab bar takes over. Every crumb is already somewhere else down
+         here: the stage crumb opens the same Course Roadmap drawer as the Roadmap tab, the
+         lesson title is repeated in the sticky progress row (`#drillProgressSticky`, or the
+         lesson card for a reading lesson), the level is the header subtitle, and the
+         language is the Home tab. It also wrapped to 2–3.6 lines at this size — 74px of the
+         most valuable screen space on a phone, per the responsive sweep. */
+      /* (The breadcrumb rail, the footer and the desktop-only header pills are hidden by default
+         and revealed at >=921px — see the mobile-first block above this media query.) */
+
+      .toast {
+        bottom: calc(var(--tabbar-h) + 19px);
+      }
+
+      /* Compact toolbar: one row holding the modality switch, the two
+         session toggles as icon buttons, and the overflow. Everything
+         else moved into the overflow menu, which reclaims ~50px of
+         vertical space on every drill screen. */
+      .player-toolbar {
+        flex-wrap: nowrap;
+        gap: 6px;
+        align-items: center;
+      }
+
+      /* Modality switch hugs its content. It used to stretch to fill the
+         row, which left a large dead gap inside the pill; the slack now
+         goes to the chip row so it can carry more controls. */
+      .mode-btn {
+        /* content-sized, not an equal three-way split: at 641-920px an equal split
+           squeezed "Spoken" by 4px and drew an ellipsis at tablet width. */
+        flex: 0 1 auto;
+        min-width: 44px;
+        justify-content: center;
+        padding: 8px 6px;
+        font-size: .78rem;
+      }
+
+      .mode-btn .mode-label {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      /* Session toggles become square icon buttons; the accent fill on
+         .active already conveys on/off, so the word is redundant here. */
+      .toolbar-actions .action-chip {
+        width: 44px;
+        min-width: 44px;
+        height: 44px;
+        padding: 0;
+        flex: 0 0 auto;
+        position: relative;
+        justify-content: center;
+        font-size: 1.05rem;
+      }
+
+      .toolbar-actions .action-chip .chip-label {
+        display: none;
+      }
+
+      .toolbar-more > .action-chip {
+        width: 44px;
+        min-width: 44px;
+        height: 44px;
+        padding: 0;
+        justify-content: center;
+        font-size: 1.15rem;
+      }
+
+      /* The drill's Next/Previous bar must outrank the tab bar, which is
+         pinned to the same edge. Below 641px 07_modals.css already pins
+         it; this widens that to the whole mobile range and offsets it so
+         it stacks directly on top of the tab bar instead of underneath.
+         Without it the two bars collide — at ≤640px the nav buttons were
+         completely buried, and at 641-920px they fell below the fold and
+         had to be scrolled to after every answer reveal. */
+      #drillCard .player-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: var(--tabbar-h);
+        z-index: 850;
+        margin: 0;
+        display: flex;
+        gap: 10px;
+        padding: 10px 14px;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -2px 14px rgba(15, 23, 42, .08);
+      }
+
+      [data-theme="dark"] #drillCard .player-nav, [data-theme="oled"] #drillCard .player-nav{
+        background: rgba(21, 29, 47, 0.94);
+        border-top-color: rgba(255, 255, 255, 0.08);
+      }
+
+      #drillCard .nav-btn {
+        min-height: 46px;
+        border-radius: 12px;
+        box-shadow: none;
+      }
+
+      /* Clearance for the stacked nav bar + tab bar */
+      #drillCard {
+        padding-bottom: calc(78px + var(--tabbar-h)) !important;
+      }
+
+      /* Since .player-breadcrumbs and header.site step down at <=920px, use the
+         compact sticky progress header across the entire <=920px range instead
+         of waiting until <=640px. */
+      .player-head-card-active,
+      .lesson-focus {
+        display: none !important;
+      }
+
+      .drill-progress-sticky .sticky-head-row {
+        display: flex;
+      }
+
+      .drill-progress-sticky {
+        padding: 6px 6px 4px;
+        margin: 0 0 8px;
+        background: var(--bg);
+      }
+
+      /* The update banner is the only control that can install a waiting service worker,
+         so it must never sit on top of the bottom chrome. At 390x844 its default
+         `bottom: 20px` placed it over the tab bar and over the drill's Next bar (measured:
+         banner y 747-824 vs Next button y 719-771), swallowing the primary tap. Lift it
+         clear of the tab bar, and clear of the fixed drill nav when a drill is on screen. */
+      .update-banner {
+        bottom: calc(var(--tabbar-h) + 20px);
+      }
+
+      body.drill-active .update-banner {
+        bottom: calc(var(--tabbar-h) + 93px);
+      }
+    }
+
+    @media (max-width:640px) {
+      /* Keep the modality segmented control on one line instead of
+         letting its labels wrap into a two-line block. `overflow-y: hidden`
+         is required, not cosmetic: pairing `overflow-x: auto` with an
+         unspecified `overflow-y` makes the other axis compute to `auto`,
+         so any stray vertical overflow turns the pill into a scroll
+         container that swallows vertical swipes. */
+      .mode-switch {
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+        scrollbar-width: none;
+      }
+
+      .mode-switch::-webkit-scrollbar {
+        display: none;
+      }
+
+      .mode-btn {
+        flex: 0 0 auto;
+        min-width: 44px;
+        white-space: nowrap;
+        padding: 8px 10px;
+        font-size: .74rem;
+      }
+    }
+
+    @media (min-width:921px) {
+      /* Desktop has no tab bar, so the drill's Next/Previous bar keeps its
+         inline position — but it can sit far below the fold inside a long
+         correction card. Sticking it to the bottom of the viewport keeps
+         the primary action reachable without scrolling. Degrades to the
+         original inline behaviour wherever sticky cannot apply. */
+      #drillCard .player-nav {
+        position: sticky;
+        bottom: 16px;
+        z-index: 40;
+        padding: 8px;
+        border-radius: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow-lg);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+    }
+
+    @media (max-width:640px) {
+      /* Brand + single search entry point on one compact row */
+      header.site {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .brand {
+        flex: 1 1 auto;
+        min-width: 0;
+        display: block;
+      }
+
+      .brand h1,
+      .brand .sub {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .header-actions {
+        width: auto;
+        overflow: visible;
+        padding-bottom: 0;
+        flex-wrap: nowrap;
+      }
+
+      .settings-tab-btn {
+        padding: 10px 9px;
+        font-size: .76rem;
+      }
+
+      /* Swap the Previous/Next words for bare directions */
+      .nav-btn-label {
+        display: none;
+      }
+
+      .nav-btn-arrow {
+        display: inline;
+      }
+
+      /* A single glyph in a full-width pill needs a bigger target */
+      #drillCard .nav-btn {
+        min-height: 52px;
+      }
+
+      /* Bottom Sheet for Toolbar Overflow (#16) */
+      .toolbar-more-menu {
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        min-width: 100%;
+        padding: 12px 16px calc(24px + env(safe-area-inset-bottom, 0px));
+        border-radius: 20px 20px 0 0;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        box-shadow: 0 -10px 30px rgba(0, 0, 0, .4);
+        z-index: 1100;
+        animation: slideUpSheet .22s cubic-bezier(.16, 1, .3, 1);
+        gap: 8px;
+      }
+
+      .toolbar-more-menu::before {
+        content: '';
+        display: block;
+        width: 38px;
+        height: 4px;
+        border-radius: 999px;
+        background: var(--border);
+        margin: 0 auto 10px;
+      }
+
+      .toolbar-more-menu .action-chip {
+        padding: 12px 14px;
+        font-size: .92rem;
+        min-height: 46px;
+        border-radius: 12px;
+      }
+
+      .toolbar-more-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, .5);
+        backdrop-filter: blur(2px);
+        z-index: 1099;
+        animation: fadeIn .18s ease;
+      }
+    }
+
+    @media (max-width:440px) {
+      /* Below this the three modality segments can no longer fit their
+         words in the compact row, so only the icons remain. The
+         aria-labels keep the names available to assistive tech. */
+      .mode-btn .mode-label {
+        display: none;
+      }
+
+      .mode-btn {
+        font-size: 1rem;
+      }
+    }
+
+    /* ---------- Settings ▸ About: local diagnostics ---------- */
+    .diag-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    .diag-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: .76rem;
+      line-height: 1.55;
+    }
+
+    .diag-key { color: var(--muted); flex-shrink: 0; }
+    .diag-val { color: var(--text); text-align: right; font-weight: 600; }
+
+    .diag-actions { display: flex; gap: 8px; }
+
+    .diag-note {
+      font-size: .70rem;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    /* Learner entry and whole-lesson hands-free playlists. */
+    .journey-entry { width: 100%; max-width: 960px; margin: 20px auto; text-align: left; }
+    .journey-entry h2 { margin-bottom: 8px; }
+    .journey-entry-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px 0; }
+    .journey-entry-actions .nav-btn { min-height: 64px; white-space: normal; text-align: left; }
+    .journey-route-card { border: 1px solid var(--border); background: var(--card); border-radius: var(--radius); padding: 22px; }
+    .journey-route-card p { margin: 10px 0 14px; line-height: 1.6; }
+    .journey-note { font-size: .9rem; color: var(--muted); line-height: 1.6; }
+    .journey-body { display: flex; flex-direction: column; gap: 16px; text-align: left; }
+    .journey-body .nav-btn { min-height: 46px; white-space: normal; }
+    .journey-sample { font-size: 1.35rem; line-height: 1.6; overflow-wrap: anywhere; }
+    .journey-lesson-list { padding-left: 24px; line-height: 1.7; }
+    .journey-lesson-list li { padding-bottom: 8px; }
+    .journey-home { text-align: left; width: 100%; max-width: 960px; }
+    .journey-home .nav-btn { margin: 10px 8px 0 0; }
+    .journey-playback { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px; margin-bottom: 16px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--accent-soft); }
+    .journey-playback > span { flex: 1 1 200px; font-weight: 600; }
+    .journey-playback .nav-btn { min-height: 44px; font-size: .85rem; }
+    .journey-search-scope { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+    .journey-search-scope [aria-pressed="true"] { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
+    button.search-hit { display: block; width: 100%; text-align: left; color: var(--text); }
+    button.building-block { font: inherit; text-align: left; color: var(--text); }
+    .day-row button.dt { font: inherit; color: inherit; text-align: left; min-height: 44px; background: transparent; border: 0; }
+    .lesson-play-btn { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); flex-shrink: 0; }
+    @media (max-width: 600px) {
+      .journey-entry-actions { grid-template-columns: 1fr; }
+      .journey-entry-actions .nav-btn { min-height: 52px; }
+      .journey-route-card { padding: 16px; }
+      .journey-home .nav-btn { width: 100%; margin-right: 0; }
+      .journey-playback .nav-btn { flex: 1 1 130px; }
+    }

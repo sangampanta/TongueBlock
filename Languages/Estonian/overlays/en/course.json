@@ -1,0 +1,16 @@
+{
+  "id": "en-et",
+  "order": 20,
+  "from": "en",
+  "to": "et",
+  "title": "TongueBlock Eesti — Estonian",
+  "pause": "PAUS / PAUSE — Ehita valjusti",
+  "pause_roman": "",
+  "micro": "Relax. Do not memorize. Just build aloud.",
+  "download": {
+    "title": "TongueBlock Eesti (Estonian Standalone)",
+    "meta": "Estonian Only · 10 Levels · ≈ 3 MB",
+    "desc": "Dedicated single-language file for focused Estonian learning on mobile.",
+    "button": "Download Estonian Standalone (.html)"
+  }
+}

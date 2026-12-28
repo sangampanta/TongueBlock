@@ -1,0 +1,16 @@
+{
+  "id": "en-fi",
+  "order": 10,
+  "from": "en",
+  "to": "fi",
+  "title": "TongueBlock Suomi — Finnish",
+  "pause": "TAUKO / PAUSE — Rakenna ääneen",
+  "pause_roman": "",
+  "micro": "Relax. Do not memorize. Just build aloud.",
+  "download": {
+    "title": "TongueBlock Suomi (Finnish Standalone)",
+    "meta": "Finnish Only · 10 Levels · ≈ 3 MB",
+    "desc": "Dedicated single-language file for focused Finnish learning on mobile.",
+    "button": "Download Finnish Standalone (.html)"
+  }
+}

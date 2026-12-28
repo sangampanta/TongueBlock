@@ -1,0 +1,49 @@
+{
+  "id": "ne-en",
+  "order": 90,
+  "from": "ne",
+  "to": "en",
+  "nativeName": "अङ्ग्रेजी",
+  "title": "TongueBlock English — अङ्ग्रेजी",
+  "pause": "रोक्नुहोस् / PAUSE — अङ्ग्रेजीमा ठूलो स्वरले बनाउनुहोस्",
+  "pause_roman": "",
+  "micro": "आराम गर्नुहोस्। नघोक्नुहोस्। बस ठूलो स्वरले बनाउनुहोस्।",
+  "levels": {
+    "foundation_blocks": {
+      "desc": "वाक्य बनाउने आधार · आर्टिकल (a/an/the), he/she, do सहायक र आधारभूत क्रिया"
+    },
+    "sound_and_numbers": {
+      "desc": "ध्वनि र अङ्कको प्रयोगशाला · th, w/v, sh/ch, अङ्ग्रेजी वर्णमाला, अङ्क, मूल्य, समय र क्रमसूचक"
+    },
+    "grammar_inventory": {
+      "desc": "छिटो हेर्ने दराज · सर्वनाम (he/him/his, she/her), वर्तमान र do/does, आर्टिकल र in/on/at को कम्पास"
+    },
+    "structural_expansion": {
+      "desc": "सामान्य भूत र did-चुम्बक, पूर्ण वर्तमान, भविष्य (going to / will), सर्त (would) र आश्रित उपवाक्य"
+    },
+    "conversational_flow": {
+      "desc": "स्वाभाविक कुराकानी · जोड्ने शब्द, तुलना, फ्रेजल क्रिया (get up, look for) र नम्र अनुरोध"
+    },
+    "register": {
+      "desc": "जीवित अङ्ग्रेजी · छोटा रूप (I'm, don't), बोलीका गाभिएका रूप (gonna, wanna) र अनौपचारिक–औपचारिक शैलीको भेद"
+    },
+    "word_architecture": {
+      "desc": "शब्द-परिवार · उपसर्ग (un-, dis-, re-), प्रत्यय (-tion, -ment, -ed/-ing), समस्त शब्द र make/do जोडी"
+    },
+    "real_world_scenarios": {
+      "desc": "व्यावहारिक परिस्थिति · परिचय, विमानस्थल र यात्रा, क्याफे र किनमेल, काम र स्वास्थ्य"
+    },
+    "master_dialogues": {
+      "desc": "अङ्ग्रेजी लोककथा (रोबिन हुड, राजा आर्थर), बेलायती र अन्तर्राष्ट्रिय दैनिक जीवन र स्वाभाविक संवाद"
+    },
+    "exam_certification": {
+      "desc": "CEFR A1–C2 · Cambridge र IELTS शैलीका कार्य, कर्मवाच्य, अप्रत्यक्ष कथन, उल्टिएको क्रम र शैक्षिक शैली"
+    }
+  },
+  "download": {
+    "title": "TongueBlock English — नेपाली → अङ्ग्रेजी",
+    "meta": "Nepali → English · 10 Levels · Standalone Offline",
+    "desc": "नेपालीभाषीका लागि फोन र कम्प्युटरमा अफलाइन सिक्न मिल्ने पूर्ण अङ्ग्रेजी पाठ्यक्रम।",
+    "button": "Download Nepali → English (.html)"
+  }
+}

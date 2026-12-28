@@ -1,0 +1,1682 @@
+/* ---------- 08_test.css: TongueBlock Assessment & Mastery UI ---------- */
+
+/* Mode Switcher pill in player toolbar */
+.test-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.test-mode-toggle .mode-pill {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.test-mode-toggle .mode-pill.active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.test-mode-toggle .mode-pill.active-test {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(217, 119, 6, 0.35);
+}
+
+/* Test Session Active Banner */
+.test-session-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(217, 119, 6, 0.06));
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  gap: 12px;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.test-session-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.test-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #d97706;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.test-meta-text {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.test-quit-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.test-quit-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--danger-ink);
+  border-color: var(--danger);
+}
+
+/* ---------- Written / Typing Mode UI ---------- */
+.written-zone {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.written-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.accents-ribbon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.accent-key {
+  min-width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  transition: all 0.12s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.accent-key:hover {
+  background: var(--border);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  transform: translateY(-1px);
+}
+
+.accent-key:active {
+  transform: translateY(1px);
+  background: var(--accent-solid);
+  color: #ffffff;
+}
+
+.written-input-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.written-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.written-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.written-input.correct {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.06);
+}
+
+.written-input.incorrect {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.06);
+}
+
+.written-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.written-ghost-hint {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  border: 1px dashed var(--border-focus);
+  font-size: 0.85rem;
+}
+
+.written-ghost-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.written-ghost-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.04em;
+  white-space: pre-wrap;
+}
+
+.written-ghost-native {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+/* ---------- Mental Models & Brick Inventory Gallery (§7.1) ---------- */
+.mental-models-hub {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mental-models-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mental-model-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mental-model-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mental-model-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mental-model-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.mental-model-child {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--student);
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.mental-model-grammar {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.mental-model-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.written-feedback {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  animation: fadeIn 0.2s ease;
+}
+
+.written-feedback.correct {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #065f46;
+}
+
+[data-theme="dark"] .written-feedback.correct, [data-theme="oled"] .written-feedback.correct{
+  color: #34d399;
+}
+
+.written-feedback.incorrect {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #991b1b;
+}
+
+[data-theme="dark"] .written-feedback.incorrect, [data-theme="oled"] .written-feedback.incorrect{
+  color: #f87171;
+}
+
+.typo-diff {
+  display: inline-block;
+  margin-top: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88rem;
+}
+
+.typo-diff mark {
+  background: rgba(245, 158, 11, 0.35);
+  color: inherit;
+  border-radius: 3px;
+  padding: 1px 3px;
+  font-weight: 700;
+}
+
+/* ---------- Spoken Test Mode UI ---------- */
+.spoken-timer-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px;
+  gap: 12px;
+  text-align: center;
+}
+
+.timer-ring-wrap {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-svg {
+  transform: rotate(-90deg);
+  width: 90px;
+  height: 90px;
+}
+
+.timer-svg-bg {
+  stroke: var(--border);
+  stroke-width: 6;
+  fill: none;
+}
+
+.timer-svg-progress {
+  stroke: var(--accent);
+  stroke-width: 6;
+  stroke-linecap: round;
+  fill: none;
+  transition: stroke-dashoffset 0.1s linear, stroke 0.3s ease;
+}
+
+.timer-count-display {
+  position: absolute;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--text);
+}
+
+.spoken-prompt-cue {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.spoken-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.spoken-mic-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all 0.15s ease;
+}
+
+.spoken-mic-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  background: rgba(37, 99, 235, 0.05);
+}
+
+.spoken-mic-btn.listening {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: var(--danger);
+  color: var(--danger-ink);
+  animation: pulse 1.2s infinite;
+}
+
+.spoken-voice-feedback {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: var(--text);
+  animation: fadeIn 0.2s ease;
+  max-width: 90%;
+  word-break: break-word;
+}
+
+.spoken-voice-feedback.match {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #065f46;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .spoken-voice-feedback.match, [data-theme="oled"] .spoken-voice-feedback.match{
+  color: #34d399;
+}
+
+.spoken-heard-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.06);
+  border: 1px dashed rgba(37, 99, 235, 0.3);
+  font-size: 0.88rem;
+  color: var(--text);
+}
+
+.spoken-heard-card .label {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* ---------- End of Lesson Choice Banner ---------- */
+.lesson-end-banner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  animation: fadeIn 0.3s ease;
+}
+
+.lesson-end-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.lesson-end-sub {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.lesson-end-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Pre-Test Launcher Modal ---------- */
+.launcher-card-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.launcher-section-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.launcher-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px;
+}
+
+.launcher-opt-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.16s ease;
+  text-align: center;
+  gap: 4px;
+}
+
+.launcher-opt-btn:hover {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.launcher-opt-btn.active {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+.launcher-opt-icon {
+  font-size: 1.3rem;
+}
+
+.launcher-opt-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.launcher-opt-sub {
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+/* ---------- Scorecard & Diagnostic Report Card ---------- */
+.scorecard-box {
+  text-align: center;
+  padding: 16px 8px;
+}
+
+.scorecard-badge-circle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin: 0 auto 14px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(5, 150, 105, 0.08));
+  border: 2px solid var(--ok);
+  color: var(--ok-ink);
+}
+
+.scorecard-badge-circle.amber {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(217, 119, 6, 0.08));
+  border-color: var(--amber);
+  color: var(--amber-ink);
+}
+
+.scorecard-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.scorecard-sub {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.radar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  margin: 16px 0;
+}
+
+.radar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.radar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.radar-score-pct {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+}
+
+.radar-bar {
+  height: 6px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.radar-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+.radar-bar-fill.good {
+  background: #10b981;
+}
+
+.radar-bar-fill.warn {
+  background: #f59e0b;
+}
+
+.radar-bar-fill.bad {
+  background: #ef4444;
+}
+
+/* Missed Prompts Accordion */
+.missed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  margin: 14px 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.missed-item {
+  background: rgba(239, 68, 68, 0.06);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+}
+
+.missed-en {
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.missed-ans {
+  color: var(--ok-ink);
+  font-weight: 700;
+}
+
+.missed-typed {
+  color: var(--danger-ink);
+  text-decoration: line-through;
+  margin-right: 6px;
+}
+
+/* Non-Roman script: the reading for a missed answer, under the correct form. */
+.missed-roman {
+  margin-top: 2px;
+  font-size: 0.82rem;
+}
+
+/* ---------- Test Reports Dashboard Modal (#reportsModal) ---------- */
+.reports-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.stat-metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat-metric-val {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--accent-ink);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.stat-metric-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Daily Practice Consistency Heatmap (#19) */
+.activity-heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 500px) {
+  .activity-heatmap-grid {
+    grid-template-columns: repeat(10, 1fr);
+    gap: 4px;
+  }
+}
+
+.activity-cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  transition: transform .12s ease, filter .12s ease;
+  cursor: default;
+}
+
+.activity-cell:hover {
+  transform: scale(1.15);
+  z-index: 2;
+}
+
+.activity-cell.lvl-0 {
+  background: var(--bg);
+  border-color: var(--border);
+  opacity: .5;
+}
+
+.activity-cell.lvl-1 {
+  background: #bfdbfe;
+  border-color: #93c5fd;
+}
+
+.activity-cell.lvl-2 {
+  background: #60a5fa;
+  border-color: #3b82f6;
+}
+
+.activity-cell.lvl-3 {
+  background: #2563eb;
+  border-color: #1d4ed8;
+}
+
+.activity-cell.lvl-4 {
+  background: #1e40af;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 6px rgba(37, 99, 235, .4);
+}
+
+[data-theme="dark"] .activity-cell.lvl-0, [data-theme="oled"] .activity-cell.lvl-0{
+  background: rgba(255, 255, 255, .04);
+  border-color: rgba(255, 255, 255, .08);
+}
+
+[data-theme="dark"] .activity-cell.lvl-1, [data-theme="oled"] .activity-cell.lvl-1{
+  background: #1e293b;
+  border-color: #334155;
+}
+
+[data-theme="dark"] .activity-cell.lvl-2, [data-theme="oled"] .activity-cell.lvl-2{
+  background: #1e3a8a;
+  border-color: #2563eb;
+}
+
+[data-theme="dark"] .activity-cell.lvl-3, [data-theme="oled"] .activity-cell.lvl-3{
+  background: #2563eb;
+  border-color: #60a5fa;
+}
+
+[data-theme="dark"] .activity-cell.lvl-4, [data-theme="oled"] .activity-cell.lvl-4{
+  background: #3b82f6;
+  border-color: #93c5fd;
+  box-shadow: 0 0 8px rgba(96, 165, 250, .4);
+}
+
+.activity-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.activity-legend .activity-cell {
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+}
+
+.activity-legend-lbl {
+  font-size: .68rem;
+  color: var(--muted);
+  font-weight: 500;
+  margin: 0 3px;
+}
+
+.history-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.history-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  gap: 12px;
+}
+
+/* The title block inside a row is a real button that opens that test's full results, and
+   the retake control sits beside it as a sibling. The row is layout only: it must not be
+   focusable, or the two controls would nest inside a third. */
+.history-entry {
+  cursor: pointer;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.history-entry:hover,
+.history-entry:focus-visible {
+  border-color: var(--accent);
+  background: var(--bg);
+  outline: none;
+}
+
+.history-chevron {
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: color .2s ease, transform .2s ease;
+}
+
+.history-entry:hover .history-chevron,
+.history-entry:focus-visible .history-chevron {
+  color: var(--accent-ink);
+  transform: translateX(2px);
+}
+
+.history-main-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+
+/* The open-results control is a real button carrying the title block, so it needs the
+   look of plain text plus a focus ring of its own (the row is no longer focusable). */
+.history-open-btn {
+  flex: 1 1 auto;
+  margin: 0;
+  padding: 2px 4px 2px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.history-open-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.history-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.history-meta {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.history-score-col {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.history-score-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--ok-ink);
+}
+
+.history-score-pill.warn {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--amber-ink);
+}
+
+/* Stage Navigation Test Row */
+.stage-test-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  margin: 6px 0 10px 0;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(217, 119, 6, 0.03));
+  border: 1px dashed rgba(245, 158, 11, 0.4);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.stage-test-row:hover {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(217, 119, 6, 0.08));
+  border-color: #d97706;
+}
+
+.stage-test-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--amber-ink);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Level Mastery Header Banner */
+.level-mastery-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.09), rgba(5, 150, 105, 0.04));
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.level-mastery-banner.certified {
+  border-color: #10b981;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(5, 150, 105, 0.08));
+}
+
+/* One-line label + one-line action: the banner must never wrap into a
+   two-line title beside a two-line button in the narrow sidebar. */
+.level-mastery-banner .lm-label {
+  font-size: .84rem;
+  font-weight: 600;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.level-mastery-banner .pill {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* ---------- Polish Hub Modal & Badges ---------- */
+button.hesitated-badge {
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #b45309;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 12px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all 0.15s ease;
+}
+
+[data-theme="dark"] button.hesitated-badge, [data-theme="oled"] button.hesitated-badge{
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.22);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+button.hesitated-badge:hover {
+  background: rgba(245, 158, 11, 0.28);
+  transform: translateY(-1px);
+}
+
+/* ---- Polish hub: shared by the Polish Hub modal and the Lesson Report tab ---- */
+.polish-hub {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.polish-overview-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 12px 16px;
+  border-radius: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.polish-overview-text {
+  min-width: 0;
+}
+
+.polish-count {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.polish-count-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.polish-overview-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.polish-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.polish-section-title {
+  font-size: .78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--muted);
+}
+
+.polish-empty {
+  color: var(--muted);
+  font-size: .9rem;
+  text-align: center;
+  padding: 24px 12px;
+  line-height: 1.6;
+}
+
+.polish-chip-empty {
+  opacity: .5;
+}
+
+.polish-remove-btn {
+  color: var(--danger);
+  stroke: var(--danger);
+}
+
+.polish-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: all 0.15s ease;
+}
+
+.polish-item-row:hover {
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.polish-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  text-align: left;
+}
+
+.polish-item-meta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.polish-item-en {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.polish-item-ans {
+  font-size: 0.85rem;
+  color: var(--accent-ink);
+  font-family: inherit;
+}
+
+/* Non-Roman script: the reading line for a polish item. */
+.polish-item-roman {
+  font-size: 0.82rem;
+  font-family: inherit;
+}
+
+.polish-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* ---- Polish Hub: concept filter chips ---- */
+.polish-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.polish-chip {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+
+.polish-chip:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.polish-chip.active {
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
+  color: #fff;
+}
+
+/* ---- Polish Hub: course group headers and reason tags ---- */
+.polish-group-head {
+  font-size: .74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+  padding: 6px 2px 0;
+}
+
+.polish-group-head:first-child {
+  padding-top: 0;
+}
+
+.polish-item-why {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.polish-tag {
+  font-size: .7rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.polish-tag-concept {
+  color: var(--accent-ink);
+  border-color: rgba(37, 99, 235, .35);
+}
+
+/* ---------- Mobile Phone Screen Responsiveness (<= 600px) ---------- */
+@media (max-width: 600px) {
+  .test-session-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .test-session-info {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .written-input {
+    font-size: 1.05rem;
+    padding: 12px 14px;
+  }
+
+  .accent-key {
+    min-width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .reports-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .launcher-options-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .scorecard-badge-circle {
+    width: 80px;
+    height: 80px;
+    font-size: 1.8rem;
+  }
+
+  /* A polish row carries chips and up to three actions; side by side on a phone it squeezes
+     the prompt and pronunciation into a narrow column, so it stacks instead. */
+  .polish-item-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .polish-item-actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* ---- Polish hub: a past test's own missed list ---- */
+.polish-test-list {
+  gap: 8px;
+}
+
+.polish-test-row .polish-item-en {
+  font-size: .92rem;
+}
+
+.polish-tag-missed {
+  color: var(--danger-ink);
+  border-color: rgba(239, 68, 68, .35);
+}
+
+    /* Reports streak: the "shield on" marker shown when the Streak Shield preference
+       is bridging a missed day. Small, non-alarming, and never a claim that the day was
+       practised. */
+    .streak-grace-note {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      vertical-align: 2px;
+    }
+
+    /* ---------- Speech-recognition transcript alignment ----------
+       Feedback for the spoken check: word chips labelled in text, not colour alone, and a
+       caveat that the recognizer's transcript is not a pronunciation score. */
+    .ta-label {
+      font-size: .70rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .ta-heard {
+      font-weight: 700;
+      font-size: .92rem;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .ta-target,
+    .transcript-align, .ta-caveat { margin-top: 6px; }
+
+    .ta-target,
+    .ta-reading {
+      font-size: .78rem;
+      color: var(--muted);
+    }
+
+    .transcript-align {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .ta-chip {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: .82rem;
+      line-height: 1.3;
+    }
+
+    .ta-chip .ta-word { font-weight: 600; }
+    .ta-chip del { text-decoration: line-through; opacity: .8; }
+    .ta-chip ins { text-decoration: none; }
+
+    .ta-match { border-color: rgba(5, 150, 105, .35); background: var(--ok-soft); }
+    .ta-match .ta-word { color: var(--ok-ink); }
+
+    .ta-different { border-color: var(--amber); background: var(--amber-soft); }
+    .ta-different .ta-word { color: var(--amber-ink); }
+
+    .ta-missing { border-color: var(--accent); background: var(--accent-soft); }
+    .ta-missing .ta-word { color: var(--accent-ink); }
+
+    .ta-extra { border-color: var(--danger); background: var(--danger-soft); }
+    .ta-extra .ta-word { color: var(--danger-ink); }
+
+    .ta-note {
+      font-size: .62rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .ta-arrow { color: var(--muted); font-weight: 700; }
+
+    .ta-caveat {
+      font-size: .72rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .spoken-voice-feedback.has-transcript-align {
+      text-align: left;
+    }
+
+/* ---------- Sprint Launcher + Sprint scorecard identity ----------
+   The launcher reuses the test launcher's option grid; these rules only add the sprint's
+   own language chips, availability line and neutral scorecard badge. */
+.sprint-launcher-lede {
+  font-size: .85rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.sprint-lang-grid .launcher-opt-btn {
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 10px 12px;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sprint-lang-flag { font-size: 1.15rem; line-height: 1; }
+
+.sprint-lang-grid .launcher-opt-label { flex: 1 1 auto; }
+
+.sprint-lang-count {
+  flex: 1 1 100%;
+  font-size: .68rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.sprint-mode-note {
+  font-size: .72rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.sprint-availability {
+  font-size: .84rem;
+  color: var(--muted);
+  line-height: 1.5;
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.sprint-availability strong { color: var(--text); }
+
+.sprint-availability-note {
+  font-size: .74rem;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+.launcher-opt-btn.is-unavailable {
+  opacity: .5;
+}
+
+#sprintStartBtn.is-disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* Neutral sprint badge: accuracy stays visible without the green pass/certification cue. */
+.scorecard-badge-circle.sprint {
+  background: linear-gradient(135deg, var(--accent-soft), var(--surface));
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.sprint-source-line {
+  margin-top: 4px;
+  font-size: .78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* The launcher's options scroll; availability + Start live in a fixed footer so the primary
+   action never falls below the fold on a short sheet. */
+#sprintLauncherModal .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  gap: 14px;
+}
+
+.sprint-launcher-footer {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 20px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--card);
+}
+
+.sprint-launcher-footer .sprint-availability { padding: 8px 10px; }
+
+/* Fit the launcher's four option groups on one 900px-tall desktop sheet without changing the
+   shared launcher grid used by the Test Launcher. The body still scrolls on shorter phones. */
+#sprintLauncherModal .modal-box { max-height: 92vh; }
+#sprintLauncherModal .modal-body { gap: 12px; }
+#sprintLauncherModal .sprint-launcher-lede { font-size: .8rem; line-height: 1.45; }
+#sprintLauncherModal .launcher-opt-btn { padding: 10px 10px; }
+#sprintLauncherModal .launcher-opt-icon { font-size: 1.15rem; }
+#sprintLauncherModal .launcher-section-title { font-size: .72rem; }
+
+/* ---------- Combined re-study ("recap") session ----------
+   The Lesson Report's *Re-study a past test* block can union every unresolved miss into one
+   custom session: a hands-free study pass through the normal player cadence (unscored), then
+   a spoken gate-test prompt over the same prompts, then a completed state reporting what left
+   the list. Every tappable control here is a global .pill/.pill-sm, so pill sizing is not
+   restated; every colour is a theme variable from 01_theme.css, so all four palettes (light,
+   dark, oled, sepia) inherit the same treatment without per-theme overrides. */
+
+/* "Study all misses" block at the top of the *Re-study a past test* section. */
+.recap-combined {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  background: var(--surface-overlay);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.recap-combined-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.recap-combined-sub {
+  font-size: .82rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.recap-combined-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.recap-combined-note {
+  font-size: .78rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Study pass: prompts replay through the existing player, nothing is scored. */
+.recap-study-zone {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 0 2px;
+  text-align: center;
+}
+
+.recap-study-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.recap-study-hint {
+  font-size: .84rem;
+  color: var(--muted);
+  line-height: 1.45;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.recap-study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.recap-study-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* Session complete: what was studied, what the gate test cleared, what stayed in the list. */
+.recap-complete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 6px 6px;
+  text-align: center;
+}
+
+.recap-complete-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.recap-complete-text {
+  font-size: .9rem;
+  color: var(--muted);
+  line-height: 1.5;
+  max-width: 560px;
+  margin: 0;
+}
+
+.recap-complete-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Recap scorecard badge: blue -> green "study, then verify" gradient, distinct from the green
+   pass badge and the neutral sprint badge. The text is large (2.2rem/900), so white needs 3:1:
+   the darker --accent-solid start and the --ok stop pushed past the visible circle keep it
+   passing in dark and OLED, where --ok itself is too bright for white text. Sepia's warmer
+   --accent-solid/--ok pair inherits the same rule. */
+.scorecard-badge-circle.recap {
+  background: linear-gradient(135deg, var(--accent-solid) 0%, var(--ok) 160%);
+  border-color: var(--accent);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .28);
+}
+
+/* Phones: gate-test and completed actions become comfortable full-width targets, and the
+   combined block tightens to the sheet's own gutter. */
+@media (max-width: 641px) {
+  .recap-study-actions,
+  .recap-complete-actions {
+    gap: 8px;
+  }
+
+  .recap-study-actions .pill,
+  .recap-complete-actions .pill {
+    flex: 1 1 100%;
+  }
+
+  .recap-combined {
+    padding: 12px;
+  }
+}

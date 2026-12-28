@@ -1,0 +1,133 @@
+    /* ---------- Header ---------- */
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 24px 0;
+    }
+
+    .brand h1 {
+      font-size: 1.5rem;
+      letter-spacing: -.025em;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .brand .sub {
+      color: var(--muted);
+      font-size: .84rem;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .brand .micro {
+      color: var(--accent-ink);
+      font-size: .76rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* While a drill is on screen (a lesson with prompts, or a test) the header hands its text
+       back to the lesson — but only where screen space is actually short: the ≤920px band that
+       swaps the header tools for the tab bar. A wide browser or installed window
+       keeps title, level and tagline, which is also where the level line is the only on-screen
+       copy of the level (the breadcrumb rail drops its level crumb in favour of it). `.brand`
+       itself keeps its place in the row: it is the flex item that holds the space above the
+       controls, and without it the search entry point — the only header control on phones —
+       would slide to the left edge under `header.site`'s `justify-content: space-between`. */
+    @media (max-width: 920px) {
+      body.drill-active .brand h1,
+      body.drill-active .brand .sub,
+      body.drill-active .brand .micro {
+        display: none
+      }
+    }
+
+    /* A lesson drill on a phone owns the top of the screen: the toolbar (modes, Hands-Free, Loop,
+       Polish, Test, …) takes that band over, which is what moves the modes and the tools up. So
+       the header stands down to nothing but the notch / status-bar spacer it was already carrying,
+       and its search entry point rides the toolbar beside the … menu — the same `openSearch()` the
+       header button calls. Tests are excluded (no toolbar, they carry the test banner), and so is
+       a large standalone window, where the header still holds the Start / Reports / Settings
+       pills. */
+    @media (max-width: 920px) {
+      body.drill-toolbar header.site {
+        min-height: env(safe-area-inset-top, 0px);
+        padding: 0;
+        gap: 0
+      }
+
+      body.drill-toolbar header.site .brand,
+      body.drill-toolbar header.site .header-actions {
+        display: none
+      }
+
+      body.drill-toolbar .player-toolbar .toolbar-search {
+        display: inline-flex;
+        /* Seats the chip against the right edge of the tool cluster, so it reads as one unit with
+           the ⋯ trigger that follows it instead of floating after the last tool chip. */
+        margin-left: auto
+      }
+    }
+
+    /* The chip is the phone's copy of the header search button. Wherever the header is on screen
+       the header button owns search, so this one stays out of the way — never two of them. */
+    .player-toolbar .toolbar-search {
+      display: none
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: all .16s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .icon-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      box-shadow: var(--shadow);
+    }
+
+    .icon-btn:active {
+      transform: translateY(0);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .icon-btn.active {
+      background: var(--accent-solid);
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, .28);
+    }
+
+    .icon-btn kbd {
+      background: rgba(125, 125, 125, .12);
+      border: 1px solid rgba(125, 125, 125, .16);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .68rem;
+      font-weight: 600;
+    }
+
