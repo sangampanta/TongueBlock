@@ -4,8 +4,8 @@ A **truly portable, single-file** language practice app built on The Building-Bl
 Method. Works fully offline on iPhone, iPad, macOS, Windows, and
 Android — just open the file.
 
-> **Licence:** © 2026 Sangam Panta — [CC BY-NC-ND 4.0](../LICENSE). Free to use, download
-> and share with attribution; modification and commercial use are not permitted. The notice
+> **Licence:** © 2026 Sangam Panta — [CC BY-NC-SA 4.0](../LICENSE). Free to use, share
+> and adapt with attribution, under the same licence; commercial use is not permitted. The notice
 > is embedded in every generated artifact (see `Webpage/src/template.html`) and shown in
 > Settings → About and the site footer.
 

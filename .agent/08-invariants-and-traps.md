@@ -167,7 +167,7 @@ grep -rn "SpeechRec.stop()" Webpage/src/js                # must cover resetDril
 
 # 7. Licence notice (AGENTS.md Cardinal Rule 6): the notice has to survive into all 32 artifacts,
 #    and the header comment is the only copy that travels inside a file a learner downloads.
-grep -c 'CC BY-NC-ND 4.0' Webpage/TongueBlock.html Webpage/index.html \
+grep -c 'CC BY-NC-SA 4.0' Webpage/TongueBlock.html Webpage/index.html \
   Webpage/standalone/TongueBlock_*.html                                        # 30 files, each >= 4
 head -12 Webpage/TongueBlock.html                        # the copyright / licence header comment
 head -1 LICENSE && grep -c 'creativecommons.org' LICENSE # the verbatim code, unmodified

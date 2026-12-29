@@ -1,4 +1,4 @@
-      var APP_VERSION = 'v2026.12.2905';
+      var APP_VERSION = 'v2026.12.2906';
       var LS = 'tongueblock.v2';
       var THEME_LS = 'tongueblock.theme';
       try {

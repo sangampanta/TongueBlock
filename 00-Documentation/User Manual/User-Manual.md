@@ -1,7 +1,7 @@
 # TongueBlock — User Manual
 
 > **Version:** v2026.12.0403 · **Updated:** 4 December 2026
-> **© 2026 Sangam Panta — CC BY-NC-ND 4.0.** Free to use, download and share; no modification, no
+> **© 2026 Sangam Panta — CC BY-NC-SA 4.0.** Free to use, share and improve; no
 > commercial use. See [Licence and credits](#13-licence-and-credits).
 
 TongueBlock teaches a language the way you actually speak it: you read a thought in English, say it
@@ -215,14 +215,15 @@ needs one):
 ## 13. Licence and credits
 
 **© 2026 Sangam Panta.** TongueBlock is licensed under
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 | | |
 |---|---|
 | ✅ **Share** | Copy and redistribute the app and its lessons in any medium or format. |
+| ✅ **Adapt** | Change, improve and build upon the app and its lessons. |
 | ✅ **Attribution** | Give appropriate credit, link to the licence, and indicate if changes were made. |
 | ❌ **NonCommercial** | You may not use the material for commercial purposes. |
-| ❌ **NoDerivatives** | If you remix, transform or build upon the material, you may not distribute the modified material. |
+| 🔁 **ShareAlike** | If you remix, transform or build upon the material, distribute your version under this same licence. |
 
 The licence notice travels with the app: it is embedded in every distributed page, shown in
 **Settings → About**, and printed in the site footer.

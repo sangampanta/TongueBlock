@@ -1,4 +1,4 @@
-"""© 2026 Sangam Panta · CC BY-NC-ND 4.0. Pass a pristine release Webpage directory."""
+"""© 2026 Sangam Panta · CC BY-NC-SA 4.0. Pass a pristine release Webpage directory."""
 import threading,sys,shutil
 from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler

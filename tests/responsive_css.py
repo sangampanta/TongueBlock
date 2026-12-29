@@ -1,6 +1,6 @@
 """Source-level cascade checks; does not render or claim browser/device coverage.
 Optional local QA uses tinycss2/cssselect2, never application/build dependencies.
-© 2026 Sangam Panta — TongueBlock is licensed CC BY-NC-ND 4.0.
+© 2026 Sangam Panta — TongueBlock is licensed CC BY-NC-SA 4.0.
 """
 from pathlib import Path
 import re

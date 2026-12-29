@@ -1,4 +1,4 @@
-"""© 2026 Sangam Panta · CC BY-NC-ND 4.0. Disposable Chromium, loopback only."""
+"""© 2026 Sangam Panta · CC BY-NC-SA 4.0. Disposable Chromium, loopback only."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler

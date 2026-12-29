@@ -1,5 +1,5 @@
 // TongueBlock Cache-First Service Worker for 100% Offline PWA Execution
-const APP_VERSION = 'v2026.12.2905';
+const APP_VERSION = 'v2026.12.2906';
 const CACHE_NAME = 'tongueblock-' + APP_VERSION;
 const STATIC_ASSETS = [
   './',

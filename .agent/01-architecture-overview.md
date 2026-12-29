@@ -64,7 +64,7 @@ single-file HTML  (CSS + JS + data all inlined)
 TongueBlock/
 ├── AGENTS.md                  Corrected rulebook: cardinal rules, pedagogy, quality checklist
 ├── README.md                  High-level project readme
-├── LICENSE                    CC BY-NC-ND 4.0 — use/share freely, no modification or commercial use
+├── LICENSE                    CC BY-NC-SA 4.0 — use, share and adapt freely; no commercial use
 ├── log.md                     Append-only change log (newest first)
 ├── wrangler.toml              Cloudflare Pages config → pages_build_output_dir = "Webpage"
 ├── .agent/                    ← this architecture map (documentation only, never built)

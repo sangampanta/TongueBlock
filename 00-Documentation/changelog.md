@@ -5,9 +5,19 @@
 > **Does not repeat:** the private local per-build history, the manual
 > ([`User Manual/User-Manual.md`](User%20Manual/User-Manual.md)), or version mechanics
 > ([`.agent/03-build-pipeline.md`](../.agent/03-build-pipeline.md)).
-> **Current version:** v2026.12.2905
+> **Current version:** v2026.12.2906
 
 This file begins with the 3 December 2026 builds. The internal work log stays private.
+
+---
+
+## TongueBlock v2026.12.2906 — December 29, 2026
+
+### Open to contributions
+
+- TongueBlock is now licensed CC BY-NC-SA 4.0: anyone may use, share, change and improve it with credit. Commercial use stays prohibited, and changed versions must keep the same licence.
+- New contributor guide for fixing lessons, adding languages and improving the app.
+- Voices are unchanged.
 
 ---
 
