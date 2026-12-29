@@ -1,4 +1,4 @@
-// © 2026 Sangam Panta · CC BY-NC-ND 4.0
+// © 2026 Sangam Panta · CC BY-NC-SA 4.0
 const fs=require('node:fs'), path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'Webpage/index.html'),'utf8');

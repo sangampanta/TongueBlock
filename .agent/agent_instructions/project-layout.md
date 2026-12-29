@@ -19,7 +19,7 @@ TongueBlock/
 ├── AGENTS.md                     # RULEBOOK + command router (always loaded)
 ├── log.md                        # engineering log — internal, newest first, append-only
 ├── README.md                     # project overview / quick start
-├── LICENSE                       # CC BY-NC-ND 4.0 — immutable notice
+├── LICENSE                       # CC BY-NC-SA 4.0 — immutable notice
 ├── SECURITY-REVIEW.md            # standing security rules for the public Webpage/ root
 ├── wrangler.toml                 # Cloudflare Pages config
 │

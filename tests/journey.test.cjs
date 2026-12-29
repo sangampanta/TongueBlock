@@ -1,5 +1,5 @@
 /* Optional Node regression harness. No browser, network, or runtime dependencies.
-   © 2026 Sangam Panta — TongueBlock is licensed CC BY-NC-ND 4.0. */
+   © 2026 Sangam Panta — TongueBlock is licensed CC BY-NC-SA 4.0. */
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');

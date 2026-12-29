@@ -1,5 +1,5 @@
 /* TongueBlock learner entry and hands-free playlists.
-   © 2026 Sangam Panta — CC BY-NC-ND 4.0.
+   © 2026 Sangam Panta — CC BY-NC-SA 4.0.
    References point into the original course; no prompts are copied or shortened. */
 var activeJourney = null;
 var journeyCheck = null;

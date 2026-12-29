@@ -1,9 +1,9 @@
 /* ==========================================================
    15_milestone.js — Shareable Canvas Achievement Cards
    TongueBlock — The Building-Block Method
-   © 2026 Sangam Panta — CC BY-NC-ND 4.0
+   © 2026 Sangam Panta — CC BY-NC-SA 4.0
    https://www.sangampanta.com
-   https://creativecommons.org/licenses/by-nc-nd/4.0/
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
 
    A local-only achievement card generator. It draws a 1200 × 630
    card at 2× raster resolution on a canvas, opens a preview modal,
@@ -42,9 +42,9 @@ var MilestoneCards = (function () {
 
   var WORDMARK = 'TongueBlock';
   var MOTTO = 'Relax. Do not memorize. Just build aloud.';
-  var COPYRIGHT_NOTICE = '© 2026 Sangam Panta — CC BY-NC-ND 4.0';
+  var COPYRIGHT_NOTICE = '© 2026 Sangam Panta — CC BY-NC-SA 4.0';
   var SITE_URL = 'https://www.sangampanta.com';
-  var LICENCE_URL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/';
+  var LICENCE_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   var FILE_PREFIX = 'TongueBlock-Achievement-';
 
   var KINDS = { lesson: true, level: true, streak: true };

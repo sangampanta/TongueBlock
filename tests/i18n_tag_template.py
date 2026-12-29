@@ -33,7 +33,7 @@ DYNAMIC_IDS = {"headSub", "headMicro", "hesitateCountSide", "targetVoiceLabel", 
                "statsSyncText", "confirmModalTitle", "confirmModalOkBtn", "sprintStartBtn", "scorecardHeader",
                "scorecardTitle", "scorecardSub", "updateNowBtn"}
 ATTRS = ("title", "aria-label", "placeholder")
-NO_TRANSLATE = re.compile(r"^(TongueBlock|sangampanta\.com|Sangam Panta|CC BY-NC-ND 4\.0|v\d{4}\.\d{2}\.\d{4}"
+NO_TRANSLATE = re.compile(r"^(TongueBlock|sangampanta\.com|Sangam Panta|CC BY-NC-SA 4\.0|v\d{4}\.\d{2}\.\d{4}"
                           r"|[\d.,%x×:/ -]+|[A-Z]{1,3}|Cmd\+K|⌘K|Esc)$")
 TOKEN = re.compile(r"<!--.*?-->|<(/?)([a-zA-Z][\w-]*)((?:[^>\"']|\"[^\"]*\"|'[^']*')*)>|[^<]+", re.S)
 ATTR_RE = re.compile(r"""([\w:-]+)(?:\s*=\s*("([^"]*)"|'([^']*)'|[^\s>]+))?""")

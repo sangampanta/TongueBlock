@@ -60,19 +60,34 @@ Brief summary for adding e.g. *German*:
 
 All courses here are original constructive adaptations designed for active self-study. Examples should be checked with a fluent speaker before recording; case choice and aspect can depend on context.
 
+## Contributing
+
+Corrections, better explanations and new languages are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md),
+fork the repository and open a pull request. Sangam Panta reviews and merges every change, and only `main`
+in this repository is deployed to [tongueblock.pages.dev](https://tongueblock.pages.dev).
+
+## Neural voices
+
+The hosted app speaks with Microsoft neural voices through the `/api/tts` Cloudflare function, using an
+Azure AI Speech key that is stored only in the deployment's settings. The voices are a Microsoft service and
+are not covered by this repository's licence. To use them in your own copy, set your own `TTS_KEY` and
+`TTS_REGION`; without them the app uses the voices built into the device. See
+[Edge, deployment and PWA](.agent/07-edge-deployment-and-pwa.md#speech-credentials).
+
 ## Licence
 
-**© 2026 Sangam Panta — CC BY-NC-ND 4.0.** TongueBlock is licensed under the
-[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Licence](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+**© 2026 Sangam Panta — CC BY-NC-SA 4.0.** TongueBlock is licensed under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 The full legal code is in [LICENSE](LICENSE).
 
 | | |
 |---|---|
 | ✅ **Share** | Copy and redistribute the app and its lessons in any medium or format — use it, download it, hand it to a friend |
+| ✅ **Adapt** | Change it, fix it, improve it, add a language |
 | ✅ **Attribution** | Give appropriate credit, link to the licence, and indicate if changes were made |
 | ❌ **NonCommercial** | You may not use the material for commercial purposes |
-| ❌ **NoDerivatives** | If you remix, transform, or build upon the material, you may not distribute the modified material |
+| 🔁 **ShareAlike** | If you remix, transform, or build upon the material, distribute your version under this same licence |
 
-In short: **free to use, download and share; no modification, no commercial use.** The licence notice travels with the
+In short: **free for everyone to use, download, share and improve; nobody may use it commercially.** The licence notice travels with the
 app — it is embedded as a comment at the top of every generated HTML artifact and shown in Settings → About and the
 site footer.
