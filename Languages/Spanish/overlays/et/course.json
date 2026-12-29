@@ -1,0 +1,94 @@
+{
+  "nativeName": "hispaania keel",
+  "id": "et-es",
+  "from": "et",
+  "to": "es",
+  "order": 10000,
+  "title": "Eelvaade eesti keelest hispaania keelde",
+  "pause": "Peatu ja ütle lause valjusti hispaania keeles",
+  "micro": "Loe eestikeelset vihjet ja vasta hispaania keeles.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Põhitõed",
+      "desc": "Räägi soovidest ja võimalustest ning esita küsimusi."
+    },
+    "sound_and_numbers": {
+      "desc": "Harjuta hääldust, arve ja kellaaegu.",
+      "name": "Häälikud ja arvud"
+    },
+    "grammar_inventory": {
+      "name": "Grammatika",
+      "desc": "Harjuta asesõnu, tegusõnu ja küsimusi."
+    },
+    "structural_expansion": {
+      "name": "Keerukamad laused",
+      "desc": "Harjuta tingimuste, soovide ja palvete väljendamist."
+    },
+    "conversational_flow": {
+      "name": "Igapäevane vestlus",
+      "desc": "Tervita, küsi ja avalda oma arvamust."
+    },
+    "exam_certification": {
+      "name": "Eksamiharjutused",
+      "desc": "Harjuta keelekasutust ilma ametliku hindamiseta."
+    },
+    "master_dialogues": {
+      "name": "Vestlused ja lood",
+      "desc": "Vaheta mõtteid ja jutusta lugusid."
+    },
+    "real_world_scenarios": {
+      "name": "Igapäevaolukorrad",
+      "desc": "Harjuta suhtlemist kohtumistel ja teeninduses."
+    },
+    "word_architecture": {
+      "name": "Sõnamoodustus",
+      "desc": "Uuri sõnaperesid, liiteid ja sõnaühendeid."
+    },
+    "register": {
+      "name": "Kõne- ja kirjakeel",
+      "desc": "Võrdle argivestlust ja kirjakeelt."
+    }
+  },
+  "download": {
+    "title": "Eelvaade eesti keelest hispaania keelde",
+    "meta": "ET → ES",
+    "desc": "Räägi soovidest ja võimalustest ning esita küsimusi.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "hispaania keel",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "on (ainsuse kolmas pööre, hinnang)",
+      "võimalik",
+      "See on võimalik."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "See on võimalik.",
+        "1. õppetund — Kellele see tähtis on?"
+      ],
+      [
+        "Stage_02_",
+        "Loen praegu raamatut.",
+        "1. õppetund — Pooleli või tehtud?"
+      ],
+      [
+        "Stage_04_",
+        "Ma ei leia seda.",
+        "1. õppetund — Keda sa ootad?"
+      ],
+      [
+        "Stage_07_",
+        "Ostan selle homme. (olevikuvorm)",
+        "1. õppetund — Homme näeme"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

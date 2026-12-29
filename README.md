@@ -2,7 +2,7 @@
 
 This workspace is a self-study platform for learning languages using **The Building-Block Method**: understand the pattern, pause, construct the sentence, and say it aloud — no memorizing isolated word lists, no drills on grammar rules in the abstract.
 
-Each language in this workspace is an original English → target-language adaptation of the same constructive teaching sequence. Every language folder is self-contained, so a new language can be added without touching the others.
+The app contains all 30 directed pairs among English, Finnish, Estonian, Nepali, Spanish and Azerbaijani. Each course joins a target-language spine to a learner-language overlay. Newly integrated routes show their preview status and exclude held stages.
 
 ## Languages
 
@@ -13,6 +13,7 @@ Each language in this workspace is an original English → target-language adapt
 | Spanish (Spain) | [`Languages/Spanish/`](Languages/Spanish/) | Complete (all 10 levels: Levels 1–7 plus Sound & Numbers, Grammar Inventory and the Peninsular Spoken & Written Register) — see [`Languages/Spanish/README.md`](Languages/Spanish/README.md) |
 | Nepali | [`Languages/Nepali/`](Languages/Nepali/) | Complete (all 10 levels, Devanagari + Romanised tier + phonetics; Level 3.1 built from Nepali's own register system, Level 7 a self-assessed CEFR-aligned practice check plus a Living-in-Nepal situation bank) — see [`Languages/Nepali/README.md`](Languages/Nepali/README.md) |
 | English (for speakers of Finnish, Estonian, Spanish, Nepali and Azerbaijani) | [`Languages/English/`](Languages/English/) | Complete (all 10 levels: one shared English spine with a source-language overlay per course) — see [`Languages/English/README.md`](Languages/English/README.md) |
+| Azerbaijani | [`Languages/Azerbaijani/`](Languages/Azerbaijani/) | English → Azerbaijani and Azerbaijani → English / Estonian courses — see [`Languages/Azerbaijani/README.md`](Languages/Azerbaijani/README.md) |
 
 More languages may be added in the future — see [Adding a new language](#adding-a-new-language--ai-orchestration).
 

@@ -1,0 +1,74 @@
+{
+  "nativeName": "finés",
+  "id": "es-fi",
+  "from": "es",
+  "to": "fi",
+  "order": 10000,
+  "title": "Vista previa del español al finés",
+  "pause": "Haz una pausa y dilo en voz alta en finés",
+  "micro": "Lee la pista en español y responde en finés.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Fundamentos",
+      "desc": "Describe una situación y expresa deseos, necesidades y posibilidades."
+    },
+    "sound_and_numbers": {
+      "desc": "Distingue sonidos y practica cantidades, fechas y horas.",
+      "name": "Sonidos y números"
+    },
+    "grammar_inventory": {
+      "name": "Gramática",
+      "desc": "Practica pronombres, formas verbales y preguntas."
+    },
+    "structural_expansion": {
+      "name": "Estructuras complejas",
+      "desc": "Combina condiciones, acciones y puntos de vista."
+    },
+    "conversational_flow": {
+      "name": "Conversación",
+      "desc": "Saluda, opina y participa en conversaciones cotidianas."
+    }
+  },
+  "download": {
+    "title": "Vista previa del español al finés",
+    "meta": "ES → FI",
+    "desc": "Describe una situación y expresa deseos, necesidades y posibilidades.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "finés",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "eso es",
+      "posible (partitivo)",
+      "Eso es posible."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Eso es posible.",
+        "Lección 1 — Primeras frases"
+      ],
+      [
+        "Stage_02_",
+        "Estoy leyendo un libro.",
+        "Lección 1 — Una acción en curso o terminada"
+      ],
+      [
+        "Stage_04_",
+        "No lo encuentro.",
+        "Lección 1 — Entender y esperar"
+      ],
+      [
+        "Stage_07_",
+        "Lo compraré mañana.",
+        "Lección 1 — Hablar de mañana"
+      ]
+    ]
+  },
+  "heldStages": 3
+}

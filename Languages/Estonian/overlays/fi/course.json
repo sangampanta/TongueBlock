@@ -1,0 +1,94 @@
+{
+  "nativeName": "viro",
+  "id": "fi-et",
+  "from": "fi",
+  "to": "et",
+  "order": 10000,
+  "title": "Esikatselu: suomesta viroon",
+  "pause": "Pysähdy ja sano lause viroksi",
+  "micro": "Lue suomenkielinen vihje ja vastaa viroksi.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Peruspalikat",
+      "desc": "Luonnos: perusharjoituksia."
+    },
+    "sound_and_numbers": {
+      "desc": "Äänteet, luvut ja aika (luonnos)",
+      "name": "Äänteet ja luvut"
+    },
+    "grammar_inventory": {
+      "name": "Kielioppiharjoitukset",
+      "desc": "Pronominit, verbit ja kysymykset (luonnos)"
+    },
+    "structural_expansion": {
+      "name": "Lauserakenteet",
+      "desc": "Aikamuodot, lauseet, omistus ja määrä (luonnos)"
+    },
+    "conversational_flow": {
+      "name": "Sujuva keskustelu",
+      "desc": "Keskustelua, kysymyksiä ja arkisia aiheita (luonnos)"
+    },
+    "exam_certification": {
+      "name": "Kielitaitoharjoituksia",
+      "desc": "Harjoittelua ilman virallista arviointia (luonnos)"
+    },
+    "master_dialogues": {
+      "name": "Keskusteluharjoitukset",
+      "desc": "Kutsut ja mielipiteet (luonnos)"
+    },
+    "real_world_scenarios": {
+      "name": "Arjen tilanteet",
+      "desc": "Ensitapaaminen (luonnos)"
+    },
+    "word_architecture": {
+      "name": "Sanojen rakenne",
+      "desc": "Sanaperheet (luonnos)"
+    },
+    "register": {
+      "name": "Kielimuodot",
+      "desc": "Puhuttelu eri tilanteissa"
+    }
+  },
+  "download": {
+    "title": "Esikatselu: suomesta viroon",
+    "meta": "FI → ET",
+    "desc": "Luonnos: perusharjoituksia.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "viro",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "se on",
+      "mahdollinen",
+      "Se on mahdollista."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Se on mahdollista.",
+        "Oppitunti 1 — Kenelle se on tärkeää?"
+      ],
+      [
+        "Stage_02_",
+        "Luen kirjaa.",
+        "Oppitunti 1 — Kirja kesken vai luettu loppuun?"
+      ],
+      [
+        "Stage_04_",
+        "En löydä sitä.",
+        "Oppitunti 1 — Ymmärrätkö minua?"
+      ],
+      [
+        "Stage_07_",
+        "Ostan sen huomenna.",
+        "Oppitunti 1 — Pian vai huomenna?"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

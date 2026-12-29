@@ -17,7 +17,8 @@ cardinal rules, and quality checklist that agents must obey. These files describ
 | Manual documentation for humans | [`../00-Documentation/`](../00-Documentation) |
 | Which tales and sources a language may use, and how they must be credited | rule → [`../AGENTS.md`](../AGENTS.md) §2.9; the language's own verified list, community credits and "could not verify" items → `Languages/<Language>/Sources.md` |
 | Plans, rollout specs, design rationale | [`../00-Development/`](../00-Development) |
-| What changed, when, and why | [`../log.md`](../log.md) |
+| What shipped publicly | [`../00-Documentation/changelog.md`](../00-Documentation/changelog.md) |
+| Internal per-build history (local only) | `log.md` (gitignored) |
 | Which folder a document belongs in, and who owns each fact | [`agent_instructions/project-layout.md`](./agent_instructions/project-layout.md) |
 
 > **One home per fact.** A fact stated in two places will drift. In October 2026 an audit of `AGENTS.md`
@@ -54,4 +55,4 @@ cardinal rules, and quality checklist that agents must obey. These files describ
 
 ---
 
-_Verified: 2026-12-28 (`v2026.12.2801`) — The full editions are byte-identical at **13,730,905 bytes** each. Standalones: Finnish **3,144,395 bytes**, Estonian **3,142,263 bytes**, Nepali **3,988,551 bytes**, Spanish **2,752,295 bytes**, Azerbaijani **2,665,440 bytes**, Finnish → English **2,654,958 bytes**, Estonian → English **2,638,486 bytes**, Spanish → English **2,642,124 bytes**, Nepali → English **2,937,277 bytes**, Azerbaijani → English **2,682,418 bytes**, Azerbaijani → Estonian **3,260,844 bytes** (13 artifacts total). The runtime has **17 JS modules**, **12 stylesheets**, **6 UI locale JSONs** (989 keys each), 67 brand icons and 9 static modal definitions. See the [curriculum model](./02-curriculum-model.md) for course inventory and the [release log](../log.md) for test results. Earlier: 2026-12-09 (`v2026.12.0904`) — full editions 13,731,168 bytes._
+_Verified: 2026-12-29 (`v2026.12.2905`) — Both full editions are byte-identical at **12,089,914 bytes**, and the normal build emits 30 standalones (32 artifacts total). The runtime has **17 JS modules**, **12 stylesheets**, **6 UI locale JSONs** (990 keys each), 67 brand icons and 9 static modal definitions. See the [build pipeline](./03-build-pipeline.md) and [public changelog](../00-Documentation/changelog.md) for details._

@@ -170,6 +170,8 @@ def authored(root: pathlib.Path, language: dict):
     """Authored prompts per level, in exactly the order build.py compiles them."""
     is_spine_overlay = bool(language.get("spine") and language.get("overlay"))
     base = root / "Languages" / (language["overlay"] if is_spine_overlay else language["folder"])
+    if "_draft" in language:
+        base = root / language["_draft"]
     spine_base = (root / "Languages" / language["spine"]) if is_spine_overlay else None
     levels = []
     for level in build.LEVELS:
@@ -228,8 +230,12 @@ def authored(root: pathlib.Path, language: dict):
 
 def load_target(path: pathlib.Path):
     """Read COURSE_DATA out of any built target (PWA or standalone)."""
-    match = re.search(r"window\.COURSE_DATA = (\{.*\});", path.read_text(encoding="utf-8"))
-    return json.loads(match.group(1)) if match else None
+    import base64, gzip
+    match = re.search(r'var embedded = (.*);', path.read_text(encoding="utf-8"))
+    if not match:
+        return None
+    data = json.loads(match[1])
+    return json.loads(gzip.decompress(base64.b64decode(data))) if isinstance(data, str) else data
 
 
 def app_version(root: pathlib.Path) -> str:

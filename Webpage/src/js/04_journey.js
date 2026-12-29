@@ -94,6 +94,11 @@ var JOURNEY_PLANS = {
     ] }
 };
 
+// Pair-specific localized demos follow the same target prompt IDs as the English course.
+COURSE.languages.forEach(function (course) {
+  if (course.journey) JOURNEY_PLANS[course.id] = course.journey;
+});
+
 function journeyCourse(langId) {
   return (COURSE.languages || []).filter(function (c) { return c.id === langId; })[0] || null;
 }

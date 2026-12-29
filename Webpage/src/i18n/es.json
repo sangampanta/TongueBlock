@@ -10,6 +10,7 @@
   "findCourse": "Buscar un curso…",
   "noCourseMatch": "Ningún curso coincide con «{q}»",
   "levelsShort": "{n} niveles",
+  "heldStagesExcluded": "En espera · {n} etapas excluidas",
   "chooseLevel": "Explora el curso · elige un nivel",
   "chooseDiffLang": "Elegir otro idioma",
   "downloadOffline": "Descargar la app sin conexión (.html)",

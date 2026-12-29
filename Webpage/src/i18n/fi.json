@@ -10,6 +10,7 @@
   "findCourse": "Etsi kurssi…",
   "noCourseMatch": "Ei tuloksia haulla ”{q}”",
   "levelsShort": "{n} tasoa",
+  "heldStagesExcluded": "Odottaa tarkistusta · {n} vaihetta jätetty pois",
   "chooseLevel": "Selaa kurssia · valitse taso",
   "chooseDiffLang": "Valitse toinen kieli",
   "downloadOffline": "Lataa offline-sovellus (.html)",

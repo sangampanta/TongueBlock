@@ -10,6 +10,7 @@
   "findCourse": "पाठ्यक्रम खोज्नुहोस्…",
   "noCourseMatch": "“{q}” सँग मिल्ने पाठ्यक्रम छैन",
   "levelsShort": "{n} तह",
+  "heldStagesExcluded": "समीक्षा बाँकी · {n} चरण हटाइएका",
   "chooseLevel": "पाठ्यक्रम हेर्नुहोस् · एउटा तह छान्नुहोस्",
   "chooseDiffLang": "अर्को भाषा छान्नुहोस्",
   "downloadOffline": "अफलाइन एप डाउनलोड गर्नुहोस् (.html)",

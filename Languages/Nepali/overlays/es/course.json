@@ -1,0 +1,75 @@
+{
+  "nativeName": "nepalí",
+  "id": "es-ne",
+  "from": "es",
+  "to": "ne",
+  "order": 10000,
+  "title": "Vista previa del español al nepalí",
+  "pause": "Haz una pausa y dilo en voz alta en nepalí",
+  "micro": "Lee la pista en español y responde en nepalí.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Fundamentos",
+      "desc": "Identifica objetos, pregunta dónde está alguien y elige el trato adecuado."
+    },
+    "sound_and_numbers": {
+      "desc": "Distingue sonidos y practica cantidades, fechas y horas.",
+      "name": "Sonidos y números"
+    },
+    "grammar_inventory": {
+      "name": "Gramática",
+      "desc": "Practica pronombres, formas verbales y preguntas."
+    },
+    "structural_expansion": {
+      "name": "Estructuras complejas",
+      "desc": "Combina condiciones, acciones y puntos de vista."
+    },
+    "conversational_flow": {
+      "name": "Conversación",
+      "desc": "Saluda, opina y participa en conversaciones cotidianas."
+    }
+  },
+  "download": {
+    "title": "Vista previa del español al nepalí",
+    "meta": "ES → NE",
+    "desc": "Identifica objetos, pregunta dónde está alguien y elige el trato adecuado.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "nepalí",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "Esto (cerca)",
+      "Es (para identificar algo)",
+      "Casa",
+      "Esto es una casa."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Esto es una casa.",
+        "Lección 1 — ¿Qué es esto?"
+      ],
+      [
+        "Stage_02_",
+        "Estoy en casa.",
+        "Lección 1 — ¿Dónde estás?"
+      ],
+      [
+        "Stage_04_",
+        "Voy a casa.",
+        "Lección 1 — Lo que hago y lo que no hago"
+      ],
+      [
+        "Stage_07_",
+        "Ahora estoy comiendo arroz.",
+        "Lección 1 — ¿Qué estás haciendo?"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

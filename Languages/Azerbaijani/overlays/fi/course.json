@@ -1,0 +1,89 @@
+{
+  "nativeName": "azerbaidžani",
+  "id": "fi-az",
+  "from": "fi",
+  "to": "az",
+  "order": 10000,
+  "title": "Esikatselu: suomesta azerbaidžaniin",
+  "pause": "Pysähdy ja sano lause azerbaidžaniksi",
+  "micro": "Lue suomenkielinen vihje ja rakenna vastaus azerbaidžaniksi.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Peruspalikat",
+      "desc": "Luonnos: perusharjoituksia."
+    },
+    "sound_and_numbers": {
+      "desc": "Äänteet, luvut ja aika (luonnos)"
+    },
+    "grammar_inventory": {
+      "name": "Kielioppiharjoitukset",
+      "desc": "Pronominit, verbit ja kysymykset (luonnos)"
+    },
+    "structural_expansion": {
+      "name": "Lauserakenteet",
+      "desc": "Aikamuodot, lauseet, omistus ja määrä (luonnos)"
+    },
+    "conversational_flow": {
+      "name": "Sujuva keskustelu",
+      "desc": "Keskustelua, kysymyksiä ja arkisia aiheita (luonnos)"
+    },
+    "exam_certification": {
+      "name": "Kielitaitoharjoituksia",
+      "desc": "Harjoittelua ilman virallista arviointia (luonnos)"
+    },
+    "master_dialogues": {
+      "name": "Keskusteluharjoitukset",
+      "desc": "Kutsut ja mielipiteet (luonnos)"
+    },
+    "real_world_scenarios": {
+      "name": "Arjen tilanteet",
+      "desc": "Ensitapaaminen (luonnos)"
+    },
+    "word_architecture": {
+      "name": "Sanojen rakenne",
+      "desc": "Sanaperheet (luonnos)"
+    }
+  },
+  "download": {
+    "title": "Esikatselu: suomesta azerbaidžaniin",
+    "meta": "FI → AZ",
+    "desc": "Luonnos: perusharjoituksia.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "azerbaidžani",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "tämä",
+      "mahdollinen",
+      "Tämä on mahdollista."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Tämä on mahdollista.",
+        "Oppitunti 1 — Ensimmäiset peruspalikat"
+      ],
+      [
+        "Stage_02_",
+        "Luen kyseistä kirjaa.",
+        "Oppitunti 7 — Mikä kirja?"
+      ],
+      [
+        "Stage_04_",
+        "En pysty löytämään sitä.",
+        "Oppitunti 16 — Pystynkö auttamaan?"
+      ],
+      [
+        "Stage_07_",
+        "Sen ostan huomenna.",
+        "Oppitunti 25 — Eilen, tänään, huomenna"
+      ]
+    ]
+  },
+  "heldStages": 2
+}

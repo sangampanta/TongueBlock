@@ -2,12 +2,22 @@
 
 > **Scope:** user-facing release notes, newest first.
 > **Owner:** release docs.
-> **Does not repeat:** the internal per-build history ([`../log.md`](../log.md)), the manual
+> **Does not repeat:** the private local per-build history, the manual
 > ([`User Manual/User-Manual.md`](User%20Manual/User-Manual.md)), or version mechanics
 > ([`.agent/03-build-pipeline.md`](../.agent/03-build-pipeline.md)).
-> **Current version:** v2026.12.2801
+> **Current version:** v2026.12.2905
 
-This file begins with the 3 December 2026 builds. Earlier internal history is in `log.md`.
+This file begins with the 3 December 2026 builds. The internal work log stays private.
+
+---
+
+## TongueBlock v2026.12.2905 — December 29, 2026
+
+### Learn across all six languages
+
+- All 30 directions among English, Finnish, Estonian, Nepali, Spanish and Azerbaijani are available in the main app and as separate offline downloads.
+- The 19 new directions are marked as previews. Their held lessons are excluded while language review continues.
+- Switching courses keeps progress for each course, and hands-free coaching follows the language you speak.
 
 ---
 

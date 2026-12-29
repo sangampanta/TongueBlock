@@ -28,7 +28,7 @@
         var trimAudioCtx = null;     // decode-only; no destination is ever connected
         /* Look-ahead requests in flight, keyed like `audioCache`, so a prompt is fetched once. */
         var prefetchInFlight = {};
-        var isOnlineTTSAvailable = null;
+        var isOnlineTTSAvailable = PRIVATE_INTEGRATION ? false : null;
         /* Set when the deployment answered 503 — a standing condition (no credential, or one the
            provider has rejected). It must survive a Settings probe, or opening the voice picker
            would put the app back on a dead endpoint for the rest of the page session. */
@@ -206,7 +206,7 @@
 
         function updateVoices() {
           if (!synth) return;
-          var v = synth.getVoices() || [];
+          var v = (synth.getVoices() || []).filter(function (v) { return !PRIVATE_INTEGRATION || v.localService === true; });
           if (v && v.length > 0) voices = v;
         }
         if (synth) {
@@ -682,7 +682,7 @@
 
           try {
             if (synth.paused) synth.resume();
-            synth.speak(u);
+            if (!PRIVATE_INTEGRATION || (u.voice && u.voice.localService === true)) synth.speak(u); else finish();
           } catch (e) {
             finish();
           }
@@ -1318,7 +1318,7 @@
       var SpeechRec = (function () {
         var rec = null;
         var isListening = false;
-        var Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
+        var Speech = PRIVATE_INTEGRATION ? null : (window.SpeechRecognition || window.webkitSpeechRecognition);
 
         function stopRec() {
           isListening = false;

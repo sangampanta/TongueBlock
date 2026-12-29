@@ -2188,7 +2188,7 @@ function buildMentalModelsGallery(host) {
     seenEntries.forEach(function (entry) {
       var p = entry.prompt;
       if (!p || typeof getSpecificGrammarInsight !== 'function') return;
-      var ins = getSpecificGrammarInsight(p.ans, p.en, null, null);
+      var ins = getSpecificGrammarInsight(p.ans, p.en, null, null, p.id);
       if (!ins || !ins.key) return;
       if (!modelsByKey[ins.key]) {
         modelsByKey[ins.key] = {

@@ -1,0 +1,5581 @@
+{
+  "fallback": "Kuuntele ensin koko lause. Toista sitten muuttunut kohta ja sano lopuksi lause uudelleen.",
+  "insights": {
+    "az_present_sov": {
+      "grammar": "Suomen olla-verbiä vastaa näissä kuvauksissa pääte. Toimintaa kuvatessasi sijoita taipuva verbi esimerkin loppuun. Samankaltainen loppu voi siis palvella eri tehtäviä.",
+      "child": "Katso lauseen viimeistä palikkaa. Kertooko se ominaisuuden vai tekemisen?",
+      "text": "Suomen olla-verbiä vastaa näissä kuvauksissa pääte. Toimintaa kuvatessasi sijoita taipuva verbi esimerkin loppuun. Samankaltainen loppu voi siis palvella eri tehtäviä. Katso lauseen viimeistä palikkaa. Kertooko se ominaisuuden vai tekemisen?",
+      "examples": [
+        {
+          "target": "Bu mümkündür.",
+          "en": "Tämä on mahdollista."
+        },
+        {
+          "target": "Mən çay istəyirəm.",
+          "en": "Minä haluan teetä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen olla-verbiä vastaa näissä kuvauksissa pääte. Toimintaa kuvatessasi sijoita taipuva verbi esimerkin loppuun. Samankaltainen loppu voi siis palvella eri tehtäviä."
+        },
+        {
+          "lang": "fi",
+          "text": "Katso lauseen viimeistä palikkaa. Kertooko se ominaisuuden vai tekemisen?"
+        },
+        {
+          "lang": "az",
+          "text": "Bu mümkündür."
+        },
+        {
+          "lang": "fi",
+          "text": "Tämä on mahdollista."
+        },
+        {
+          "lang": "az",
+          "text": "Mən çay istəyirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä haluan teetä."
+        }
+      ]
+    },
+    "az_deyil": {
+      "grammar": "Suomen kielto edeltää kuvausta. Näissä azerbaidžanin lauseissa jätä kuvauksen myönteinen pääte pois ja lisää kieltosana kuvauksen jälkeen.",
+      "child": "Irrota pieni tarra ja pane sen tilalle erillinen kieltokyltti.",
+      "text": "Suomen kielto edeltää kuvausta. Näissä azerbaidžanin lauseissa jätä kuvauksen myönteinen pääte pois ja lisää kieltosana kuvauksen jälkeen. Irrota pieni tarra ja pane sen tilalle erillinen kieltokyltti.",
+      "examples": [
+        {
+          "target": "Bu asandır.",
+          "en": "Tämä on helppoa."
+        },
+        {
+          "target": "Bu asan deyil.",
+          "en": "Tämä ei ole helppoa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen kielto edeltää kuvausta. Näissä azerbaidžanin lauseissa jätä kuvauksen myönteinen pääte pois ja lisää kieltosana kuvauksen jälkeen."
+        },
+        {
+          "lang": "fi",
+          "text": "Irrota pieni tarra ja pane sen tilalle erillinen kieltokyltti."
+        },
+        {
+          "lang": "az",
+          "text": "Bu asandır."
+        },
+        {
+          "lang": "fi",
+          "text": "Tämä on helppoa."
+        },
+        {
+          "lang": "az",
+          "text": "Bu asan deyil."
+        },
+        {
+          "lang": "fi",
+          "text": "Tämä ei ole helppoa."
+        }
+      ]
+    },
+    "az_question_particle": {
+      "grammar": "Suomessa kysyt usein lauseen alussa. Näissä esimerkeissä kysymysliite tulee loppuun ja sen vokaali riippuu edeltävästä vokaalista.",
+      "child": "Kuuntele lopussa pientä kaikua. Se muuttaa väitteen kysymykseksi.",
+      "text": "Suomessa kysyt usein lauseen alussa. Näissä esimerkeissä kysymysliite tulee loppuun ja sen vokaali riippuu edeltävästä vokaalista. Kuuntele lopussa pientä kaikua. Se muuttaa väitteen kysymykseksi.",
+      "examples": [
+        {
+          "target": "Bu mümkündür.",
+          "en": "Tämä on mahdollista."
+        },
+        {
+          "target": "Bu mümkündürmü?",
+          "en": "Onko tämä mahdollista?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa kysyt usein lauseen alussa. Näissä esimerkeissä kysymysliite tulee loppuun ja sen vokaali riippuu edeltävästä vokaalista."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuuntele lopussa pientä kaikua. Se muuttaa väitteen kysymykseksi."
+        },
+        {
+          "lang": "az",
+          "text": "Bu mümkündür."
+        },
+        {
+          "lang": "fi",
+          "text": "Tämä on mahdollista."
+        },
+        {
+          "lang": "az",
+          "text": "Bu mümkündürmü?"
+        },
+        {
+          "lang": "fi",
+          "text": "Onko tämä mahdollista?"
+        }
+      ]
+    },
+    "az_locations": {
+      "grammar": "Suomeksi puhut jotakin kieltä. Azerbaidžanissa kielen nimen loppuun tulee tässä paikallissijan pääte. Ennen päätettä kuuluu myös yhdistävä konsonantti.",
+      "child": "Kuvittele kieli huoneeksi, jonka sisällä puhut.",
+      "text": "Suomeksi puhut jotakin kieltä. Azerbaidžanissa kielen nimen loppuun tulee tässä paikallissijan pääte. Ennen päätettä kuuluu myös yhdistävä konsonantti. Kuvittele kieli huoneeksi, jonka sisällä puhut.",
+      "examples": [
+        {
+          "target": "Azərbaycan dili",
+          "en": "azerbaidžanin kieli"
+        },
+        {
+          "target": "Mən Azərbaycan dilində danışmaq istəyirəm.",
+          "en": "Minä haluan puhua azerbaidžania."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomeksi puhut jotakin kieltä. Azerbaidžanissa kielen nimen loppuun tulee tässä paikallissijan pääte. Ennen päätettä kuuluu myös yhdistävä konsonantti."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kieli huoneeksi, jonka sisällä puhut."
+        },
+        {
+          "lang": "az",
+          "text": "Azərbaycan dili"
+        },
+        {
+          "lang": "fi",
+          "text": "azerbaidžanin kieli"
+        },
+        {
+          "lang": "az",
+          "text": "Mən Azərbaycan dilində danışmaq istəyirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä haluan puhua azerbaidžania."
+        }
+      ]
+    },
+    "az_name_tag": {
+      "grammar": "Suomen sana kirjettä voi viitata tiettyyn tai yksilöimättömään kirjeeseen. Näissä azerbaidžanin lauseissa vain tietty kirje saa akkusatiivin päätteen.",
+      "child": "Kuvittele kaksi kirjettä. Kun osoitat niistä juuri toista, lisää sanan loppuun pieni merkki.",
+      "text": "Suomen sana kirjettä voi viitata tiettyyn tai yksilöimättömään kirjeeseen. Näissä azerbaidžanin lauseissa vain tietty kirje saa akkusatiivin päätteen. Kuvittele kaksi kirjettä. Kun osoitat niistä juuri toista, lisää sanan loppuun pieni merkki.",
+      "examples": [
+        {
+          "target": "Məktub oxuyuram.",
+          "en": "Luen kirjettä."
+        },
+        {
+          "target": "Məktubu oxuyuram.",
+          "en": "Luen kyseistä kirjettä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen sana kirjettä voi viitata tiettyyn tai yksilöimättömään kirjeeseen. Näissä azerbaidžanin lauseissa vain tietty kirje saa akkusatiivin päätteen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kaksi kirjettä. Kun osoitat niistä juuri toista, lisää sanan loppuun pieni merkki."
+        },
+        {
+          "lang": "az",
+          "text": "Məktub oxuyuram."
+        },
+        {
+          "lang": "fi",
+          "text": "Luen kirjettä."
+        },
+        {
+          "lang": "az",
+          "text": "Məktubu oxuyuram."
+        },
+        {
+          "lang": "fi",
+          "text": "Luen kyseistä kirjettä."
+        }
+      ]
+    },
+    "az_var_yoxdur": {
+      "grammar": "Suomen minulla on ja minulla ei ole eroavat jo ennen esineen nimeä. Tässä azerbaidžanin mallissa vasta viimeinen sana kertoo, löytyykö esine.",
+      "child": "Kuvittele tarkistavasi reppusi sisältö. Kerro tulos vasta lopuksi.",
+      "text": "Suomen minulla on ja minulla ei ole eroavat jo ennen esineen nimeä. Tässä azerbaidžanin mallissa vasta viimeinen sana kertoo, löytyykö esine. Kuvittele tarkistavasi reppusi sisältö. Kerro tulos vasta lopuksi.",
+      "examples": [
+        {
+          "target": "Məndə kitab var.",
+          "en": "Minulla on kirja."
+        },
+        {
+          "target": "Məndə kitab yoxdur.",
+          "en": "Minulla ei ole kirjaa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen minulla on ja minulla ei ole eroavat jo ennen esineen nimeä. Tässä azerbaidžanin mallissa vasta viimeinen sana kertoo, löytyykö esine."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele tarkistavasi reppusi sisältö. Kerro tulos vasta lopuksi."
+        },
+        {
+          "lang": "az",
+          "text": "Məndə kitab var."
+        },
+        {
+          "lang": "fi",
+          "text": "Minulla on kirja."
+        },
+        {
+          "lang": "az",
+          "text": "Məndə kitab yoxdur."
+        },
+        {
+          "lang": "fi",
+          "text": "Minulla ei ole kirjaa."
+        }
+      ]
+    },
+    "az_plural": {
+      "grammar": "Suomen kirjat ja talot päättyvät t:hen. Azerbaidžanissa viimeinen vokaali ratkaisee, kumpaa monikon päätettä käytät.",
+      "child": "Kuuntele sanan viimeistä vokaalia kuin kahta eri ovikelloa. Kumpikin kutsuu oman päätteensä.",
+      "text": "Suomen kirjat ja talot päättyvät t:hen. Azerbaidžanissa viimeinen vokaali ratkaisee, kumpaa monikon päätettä käytät. Kuuntele sanan viimeistä vokaalia kuin kahta eri ovikelloa. Kumpikin kutsuu oman päätteensä.",
+      "examples": [
+        {
+          "target": "kitablar",
+          "en": "kirjat"
+        },
+        {
+          "target": "evlər",
+          "en": "talot"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen kirjat ja talot päättyvät t:hen. Azerbaidžanissa viimeinen vokaali ratkaisee, kumpaa monikon päätettä käytät."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuuntele sanan viimeistä vokaalia kuin kahta eri ovikelloa. Kumpikin kutsuu oman päätteensä."
+        },
+        {
+          "lang": "az",
+          "text": "kitablar"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjat"
+        },
+        {
+          "lang": "az",
+          "text": "evlər"
+        },
+        {
+          "lang": "fi",
+          "text": "talot"
+        }
+      ]
+    },
+    "az_address": {
+      "grammar": "Kuten suomessa, erotat puhekumppanit kysymyksen lopusta. Jälkimmäinen muoto sopii ryhmälle tai yhden ihmisen teitittelyyn.",
+      "child": "Kuvittele lähettäväsi kortin. Viimeiset äänteet kertovat vastaanottajan.",
+      "text": "Kuten suomessa, erotat puhekumppanit kysymyksen lopusta. Jälkimmäinen muoto sopii ryhmälle tai yhden ihmisen teitittelyyn. Kuvittele lähettäväsi kortin. Viimeiset äänteet kertovat vastaanottajan.",
+      "examples": [
+        {
+          "target": "Necəsən?",
+          "en": "Mitä sinulle kuuluu?"
+        },
+        {
+          "target": "Necəsiniz?",
+          "en": "Mitä teille kuuluu?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kuten suomessa, erotat puhekumppanit kysymyksen lopusta. Jälkimmäinen muoto sopii ryhmälle tai yhden ihmisen teitittelyyn."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele lähettäväsi kortin. Viimeiset äänteet kertovat vastaanottajan."
+        },
+        {
+          "lang": "az",
+          "text": "Necəsən?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä sinulle kuuluu?"
+        },
+        {
+          "lang": "az",
+          "text": "Necəsiniz?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä teille kuuluu?"
+        }
+      ]
+    },
+    "az_person": {
+      "grammar": "Suomen olla-verbi ilmaisee persoonan. Tässä persoonan tunnus siirtyy kuvailusanasta kieltosanaan, kun lause kielletään.",
+      "child": "Siirrä nimilappu viimeisen sanan takkiin.",
+      "text": "Suomen olla-verbi ilmaisee persoonan. Tässä persoonan tunnus siirtyy kuvailusanasta kieltosanaan, kun lause kielletään. Siirrä nimilappu viimeisen sanan takkiin.",
+      "examples": [
+        {
+          "target": "Mən hazıram.",
+          "en": "Minä olen valmis."
+        },
+        {
+          "target": "Mən hazır deyiləm.",
+          "en": "Minä en ole valmis."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen olla-verbi ilmaisee persoonan. Tässä persoonan tunnus siirtyy kuvailusanasta kieltosanaan, kun lause kielletään."
+        },
+        {
+          "lang": "fi",
+          "text": "Siirrä nimilappu viimeisen sanan takkiin."
+        },
+        {
+          "lang": "az",
+          "text": "Mən hazıram."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä olen valmis."
+        },
+        {
+          "lang": "az",
+          "text": "Mən hazır deyiləm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en ole valmis."
+        }
+      ]
+    },
+    "az_place": {
+      "grammar": "Tässä paikasta kertova sana erottaa lähellä ja kauempana sijaitsevan paikan. Suomen täällä ja siellä vastaavat näitä muotoja.",
+      "child": "Osoita ensin omia jalkojasi ja sitten paikkaa huoneen toisella puolella.",
+      "text": "Tässä paikasta kertova sana erottaa lähellä ja kauempana sijaitsevan paikan. Suomen täällä ja siellä vastaavat näitä muotoja. Osoita ensin omia jalkojasi ja sitten paikkaa huoneen toisella puolella.",
+      "examples": [
+        {
+          "target": "burada",
+          "en": "täällä"
+        },
+        {
+          "target": "orada",
+          "en": "siellä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Tässä paikasta kertova sana erottaa lähellä ja kauempana sijaitsevan paikan. Suomen täällä ja siellä vastaavat näitä muotoja."
+        },
+        {
+          "lang": "fi",
+          "text": "Osoita ensin omia jalkojasi ja sitten paikkaa huoneen toisella puolella."
+        },
+        {
+          "lang": "az",
+          "text": "burada"
+        },
+        {
+          "lang": "fi",
+          "text": "täällä"
+        },
+        {
+          "lang": "az",
+          "text": "orada"
+        },
+        {
+          "lang": "fi",
+          "text": "siellä"
+        }
+      ]
+    },
+    "az_ability": {
+      "grammar": "Suomen voin tulee ensin. Azerbaidžanissa toiminta tulee ensin ja kyky ilmaistaan jälkimmäisellä verbillä. Myös kielto kuuluu siihen.",
+      "child": "Kuvittele, että jälkimmäinen sana on liikennevalo. Se kertoo, onnistuuko tekeminen.",
+      "text": "Suomen voin tulee ensin. Azerbaidžanissa toiminta tulee ensin ja kyky ilmaistaan jälkimmäisellä verbillä. Myös kielto kuuluu siihen. Kuvittele, että jälkimmäinen sana on liikennevalo. Se kertoo, onnistuuko tekeminen.",
+      "examples": [
+        {
+          "target": "Mən gələ bilirəm.",
+          "en": "Minä voin tulla."
+        },
+        {
+          "target": "Mən gələ bilmirəm.",
+          "en": "Minä en voi tulla."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen voin tulee ensin. Azerbaidžanissa toiminta tulee ensin ja kyky ilmaistaan jälkimmäisellä verbillä. Myös kielto kuuluu siihen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele, että jälkimmäinen sana on liikennevalo. Se kertoo, onnistuuko tekeminen."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gələ bilirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä voin tulla."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gələ bilmirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en voi tulla."
+        }
+      ]
+    },
+    "az_understand": {
+      "grammar": "Yhtä suomen verbiä vastaa tässä kahden sanan ilmaus. Vain jälkimmäinen osa taipuu, kun vaihdat myönteisen muodon kielteiseksi.",
+      "child": "Pidä lelun toinen pää paikallaan ja käännä toista.",
+      "text": "Yhtä suomen verbiä vastaa tässä kahden sanan ilmaus. Vain jälkimmäinen osa taipuu, kun vaihdat myönteisen muodon kielteiseksi. Pidä lelun toinen pää paikallaan ja käännä toista.",
+      "examples": [
+        {
+          "target": "Mən başa düşürəm.",
+          "en": "Minä ymmärrän."
+        },
+        {
+          "target": "Mən başa düşmürəm.",
+          "en": "Minä en ymmärrä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Yhtä suomen verbiä vastaa tässä kahden sanan ilmaus. Vain jälkimmäinen osa taipuu, kun vaihdat myönteisen muodon kielteiseksi."
+        },
+        {
+          "lang": "fi",
+          "text": "Pidä lelun toinen pää paikallaan ja käännä toista."
+        },
+        {
+          "lang": "az",
+          "text": "Mən başa düşürəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä ymmärrän."
+        },
+        {
+          "lang": "az",
+          "text": "Mən başa düşmürəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en ymmärrä."
+        }
+      ]
+    },
+    "az_city": {
+      "grammar": "Suomeksi kysyt missä ja vastaat Bakussa. Azerbaidžanissa sekä kysymyssanassa että kaupungin nimessä kuuluu tässä sama paikallissijan pääte.",
+      "child": "Kuvittele pieni nuppineula. Siirrä se kysymysmerkistä kaupungin kohdalle kartalla.",
+      "text": "Suomeksi kysyt missä ja vastaat Bakussa. Azerbaidžanissa sekä kysymyssanassa että kaupungin nimessä kuuluu tässä sama paikallissijan pääte. Kuvittele pieni nuppineula. Siirrä se kysymysmerkistä kaupungin kohdalle kartalla.",
+      "examples": [
+        {
+          "target": "Sən harada yaşayırsan?",
+          "en": "Missä sinä asut?"
+        },
+        {
+          "target": "Mən Bakıda yaşayıram.",
+          "en": "Minä asun Bakussa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomeksi kysyt missä ja vastaat Bakussa. Azerbaidžanissa sekä kysymyssanassa että kaupungin nimessä kuuluu tässä sama paikallissijan pääte."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele pieni nuppineula. Siirrä se kysymysmerkistä kaupungin kohdalle kartalla."
+        },
+        {
+          "lang": "az",
+          "text": "Sən harada yaşayırsan?"
+        },
+        {
+          "lang": "fi",
+          "text": "Missä sinä asut?"
+        },
+        {
+          "lang": "az",
+          "text": "Mən Bakıda yaşayıram."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä asun Bakussa."
+        }
+      ]
+    },
+    "az_present_negative": {
+      "grammar": "Suomessa kieltoverbi on oma sanansa. Tässä azerbaidžanin kielteisen preesensin tunnuksen alussa kuulet m:n. Persoona kuuluu edelleen lopusta.",
+      "child": "Sanan keskellä on jarru. Paina sitä ja huomaa, että kuljettaja pysyy samana.",
+      "text": "Suomessa kieltoverbi on oma sanansa. Tässä azerbaidžanin kielteisen preesensin tunnuksen alussa kuulet m:n. Persoona kuuluu edelleen lopusta. Sanan keskellä on jarru. Paina sitä ja huomaa, että kuljettaja pysyy samana.",
+      "examples": [
+        {
+          "target": "Mən gəlirəm.",
+          "en": "Minä tulen."
+        },
+        {
+          "target": "Mən gəlmirəm.",
+          "en": "Minä en tule."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa kieltoverbi on oma sanansa. Tässä azerbaidžanin kielteisen preesensin tunnuksen alussa kuulet m:n. Persoona kuuluu edelleen lopusta."
+        },
+        {
+          "lang": "fi",
+          "text": "Sanan keskellä on jarru. Paina sitä ja huomaa, että kuljettaja pysyy samana."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gəlirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä tulen."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gəlmirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en tule."
+        }
+      ]
+    },
+    "az_action": {
+      "grammar": "Kuten suomessa, myös tässä verbin loppu kertoo puhujan persoonan. Kuuntele, mikä osa pysyy samana, kun yhdestä tulijasta tulee ryhmä.",
+      "child": "Vaihda junan viimeinen vaunu. Nyt kyydissä on useampi tulija.",
+      "text": "Kuten suomessa, myös tässä verbin loppu kertoo puhujan persoonan. Kuuntele, mikä osa pysyy samana, kun yhdestä tulijasta tulee ryhmä. Vaihda junan viimeinen vaunu. Nyt kyydissä on useampi tulija.",
+      "examples": [
+        {
+          "target": "Mən gəlirəm.",
+          "en": "Minä tulen."
+        },
+        {
+          "target": "Biz gəlirik.",
+          "en": "Me tulemme."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kuten suomessa, myös tässä verbin loppu kertoo puhujan persoonan. Kuuntele, mikä osa pysyy samana, kun yhdestä tulijasta tulee ryhmä."
+        },
+        {
+          "lang": "fi",
+          "text": "Vaihda junan viimeinen vaunu. Nyt kyydissä on useampi tulija."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gəlirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä tulen."
+        },
+        {
+          "lang": "az",
+          "text": "Biz gəlirik."
+        },
+        {
+          "lang": "fi",
+          "text": "Me tulemme."
+        }
+      ]
+    },
+    "az_command": {
+      "grammar": "Yhdelle tutulle riittää lyhyt käsky. Ryhmälle tai teititeltäessä käytä pidempää muotoa.",
+      "child": "Anna sanalle pidempi häntä koko ryhmää varten.",
+      "text": "Yhdelle tutulle riittää lyhyt käsky. Ryhmälle tai teititeltäessä käytä pidempää muotoa. Anna sanalle pidempi häntä koko ryhmää varten.",
+      "examples": [
+        {
+          "target": "Gəl!",
+          "en": "Tule!"
+        },
+        {
+          "target": "Gəlin!",
+          "en": "Tulkaa!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Yhdelle tutulle riittää lyhyt käsky. Ryhmälle tai teititeltäessä käytä pidempää muotoa."
+        },
+        {
+          "lang": "fi",
+          "text": "Anna sanalle pidempi häntä koko ryhmää varten."
+        },
+        {
+          "lang": "az",
+          "text": "Gəl!"
+        },
+        {
+          "lang": "fi",
+          "text": "Tule!"
+        },
+        {
+          "lang": "az",
+          "text": "Gəlin!"
+        },
+        {
+          "lang": "fi",
+          "text": "Tulkaa!"
+        }
+      ]
+    },
+    "az_prohibit": {
+      "grammar": "Suomen älä on itsenäinen sana. Tässä kielto on osa verbiä ja kuulijaa ilmaiseva pääte seuraa sitä.",
+      "child": "Pane pysäytysmerkki ennen osoitelappua.",
+      "text": "Suomen älä on itsenäinen sana. Tässä kielto on osa verbiä ja kuulijaa ilmaiseva pääte seuraa sitä. Pane pysäytysmerkki ennen osoitelappua.",
+      "examples": [
+        {
+          "target": "Gəlmə!",
+          "en": "Älä tule!"
+        },
+        {
+          "target": "Gəlməyin!",
+          "en": "Älkää tulko!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen älä on itsenäinen sana. Tässä kielto on osa verbiä ja kuulijaa ilmaiseva pääte seuraa sitä."
+        },
+        {
+          "lang": "fi",
+          "text": "Pane pysäytysmerkki ennen osoitelappua."
+        },
+        {
+          "lang": "az",
+          "text": "Gəlmə!"
+        },
+        {
+          "lang": "fi",
+          "text": "Älä tule!"
+        },
+        {
+          "lang": "az",
+          "text": "Gəlməyin!"
+        },
+        {
+          "lang": "fi",
+          "text": "Älkää tulko!"
+        }
+      ]
+    },
+    "az_need": {
+      "grammar": "Tarvitsija on datiivissa. Kieltosana tulee vasta tarpeen ilmauksen jälkeen.",
+      "child": "Kirjoita listaan ensin kenelle ja viimeiseksi tarvitaanko.",
+      "text": "Tarvitsija on datiivissa. Kieltosana tulee vasta tarpeen ilmauksen jälkeen. Kirjoita listaan ensin kenelle ja viimeiseksi tarvitaanko.",
+      "examples": [
+        {
+          "target": "Mənə su lazımdır.",
+          "en": "Tarvitsen vettä."
+        },
+        {
+          "target": "Mənə su lazım deyil.",
+          "en": "En tarvitse vettä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Tarvitsija on datiivissa. Kieltosana tulee vasta tarpeen ilmauksen jälkeen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kirjoita listaan ensin kenelle ja viimeiseksi tarvitaanko."
+        },
+        {
+          "lang": "az",
+          "text": "Mənə su lazımdır."
+        },
+        {
+          "lang": "fi",
+          "text": "Tarvitsen vettä."
+        },
+        {
+          "lang": "az",
+          "text": "Mənə su lazım deyil."
+        },
+        {
+          "lang": "fi",
+          "text": "En tarvitse vettä."
+        }
+      ]
+    },
+    "az_permission": {
+      "grammar": "Suomeksi kysyt saako. Azerbaidžanissa lupa ilmaistaan tässä tekemisen jälkeen.",
+      "child": "Kuvittele vihreä ja punainen valo.",
+      "text": "Suomeksi kysyt saako. Azerbaidžanissa lupa ilmaistaan tässä tekemisen jälkeen. Kuvittele vihreä ja punainen valo.",
+      "examples": [
+        {
+          "target": "Burada oturmaq olarmı?",
+          "en": "Saako täällä istua?"
+        },
+        {
+          "target": "Xeyr, burada oturmaq olmaz.",
+          "en": "Ei, täällä ei saa istua."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomeksi kysyt saako. Azerbaidžanissa lupa ilmaistaan tässä tekemisen jälkeen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele vihreä ja punainen valo."
+        },
+        {
+          "lang": "az",
+          "text": "Burada oturmaq olarmı?"
+        },
+        {
+          "lang": "fi",
+          "text": "Saako täällä istua?"
+        },
+        {
+          "lang": "az",
+          "text": "Xeyr, burada oturmaq olmaz."
+        },
+        {
+          "lang": "fi",
+          "text": "Ei, täällä ei saa istua."
+        }
+      ]
+    },
+    "az_future": {
+      "grammar": "Suomen preesens voi viitata tulevaan. Tässä tulevan ajan tunnus kuuluu verbissä. Kielto tulee ennen sitä.",
+      "child": "Pane pysäytysmerkki ennen matkapäivää.",
+      "text": "Suomen preesens voi viitata tulevaan. Tässä tulevan ajan tunnus kuuluu verbissä. Kielto tulee ennen sitä. Pane pysäytysmerkki ennen matkapäivää.",
+      "examples": [
+        {
+          "target": "Mən gedəcəyəm.",
+          "en": "Minä aion mennä."
+        },
+        {
+          "target": "Mən getməyəcəyəm.",
+          "en": "Minä en aio mennä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen preesens voi viitata tulevaan. Tässä tulevan ajan tunnus kuuluu verbissä. Kielto tulee ennen sitä."
+        },
+        {
+          "lang": "fi",
+          "text": "Pane pysäytysmerkki ennen matkapäivää."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gedəcəyəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä aion mennä."
+        },
+        {
+          "lang": "az",
+          "text": "Mən getməyəcəyəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en aio mennä."
+        }
+      ]
+    },
+    "az_soften": {
+      "grammar": "Suomessakin vartalo voi muuttua taivutuksessa. Tässä viimeinen konsonantti muuttuu vokaalilla alkavan päätteen edellä.",
+      "child": "Vokaali avaa oven ja muuttaa sen viimeistä kirjainta.",
+      "text": "Suomessakin vartalo voi muuttua taivutuksessa. Tässä viimeinen konsonantti muuttuu vokaalilla alkavan päätteen edellä. Vokaali avaa oven ja muuttaa sen viimeistä kirjainta.",
+      "examples": [
+        {
+          "target": "otağı",
+          "en": "kyseinen huone kohteena"
+        },
+        {
+          "target": "otaqda",
+          "en": "huoneessa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessakin vartalo voi muuttua taivutuksessa. Tässä viimeinen konsonantti muuttuu vokaalilla alkavan päätteen edellä."
+        },
+        {
+          "lang": "fi",
+          "text": "Vokaali avaa oven ja muuttaa sen viimeistä kirjainta."
+        },
+        {
+          "lang": "az",
+          "text": "otağı"
+        },
+        {
+          "lang": "fi",
+          "text": "kyseinen huone kohteena"
+        },
+        {
+          "lang": "az",
+          "text": "otaqda"
+        },
+        {
+          "lang": "fi",
+          "text": "huoneessa"
+        }
+      ]
+    },
+    "az_simple_past": {
+      "grammar": "Suomen en mennyt koostuu kahdesta sanasta. Tässä kielto tulee samaan sanaan ennen menneen ajan tunnusta.",
+      "child": "Aseta stop-merkki ennen eilisen leimaa.",
+      "text": "Suomen en mennyt koostuu kahdesta sanasta. Tässä kielto tulee samaan sanaan ennen menneen ajan tunnusta. Aseta stop-merkki ennen eilisen leimaa.",
+      "examples": [
+        {
+          "target": "Mən getdim.",
+          "en": "Minä menin."
+        },
+        {
+          "target": "Mən getmədim.",
+          "en": "Minä en mennyt."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen en mennyt koostuu kahdesta sanasta. Tässä kielto tulee samaan sanaan ennen menneen ajan tunnusta."
+        },
+        {
+          "lang": "fi",
+          "text": "Aseta stop-merkki ennen eilisen leimaa."
+        },
+        {
+          "lang": "az",
+          "text": "Mən getdim."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä menin."
+        },
+        {
+          "lang": "az",
+          "text": "Mən getmədim."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä en mennyt."
+        }
+      ]
+    },
+    "az_static": {
+      "grammar": "Suomen kotona ja pöydällä päättyvät eri tavoin. Tässä paikallissija vaihtelee viimeisen vokaalin mukaan.",
+      "child": "Merkitse paikka karttaan pisteellä.",
+      "text": "Suomen kotona ja pöydällä päättyvät eri tavoin. Tässä paikallissija vaihtelee viimeisen vokaalin mukaan. Merkitse paikka karttaan pisteellä.",
+      "examples": [
+        {
+          "target": "evdə",
+          "en": "kotona"
+        },
+        {
+          "target": "masada",
+          "en": "pöydällä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen kotona ja pöydällä päättyvät eri tavoin. Tässä paikallissija vaihtelee viimeisen vokaalin mukaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Merkitse paikka karttaan pisteellä."
+        },
+        {
+          "lang": "az",
+          "text": "evdə"
+        },
+        {
+          "lang": "fi",
+          "text": "kotona"
+        },
+        {
+          "lang": "az",
+          "text": "masada"
+        },
+        {
+          "lang": "fi",
+          "text": "pöydällä"
+        }
+      ]
+    },
+    "az_motion": {
+      "grammar": "Kuten suomessa, lähtöpaikka ja määränpää saavat eri päätteet. Kaupungin nimen jälkeen kuulet määränpäässä myös yhdistävän konsonantin.",
+      "child": "Seuraa nuolta kärkeen ja sitten takaisin sen alkuun.",
+      "text": "Kuten suomessa, lähtöpaikka ja määränpää saavat eri päätteet. Kaupungin nimen jälkeen kuulet määränpäässä myös yhdistävän konsonantin. Seuraa nuolta kärkeen ja sitten takaisin sen alkuun.",
+      "examples": [
+        {
+          "target": "Bakıya",
+          "en": "Bakuun"
+        },
+        {
+          "target": "Bakıdan",
+          "en": "Bakusta"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kuten suomessa, lähtöpaikka ja määränpää saavat eri päätteet. Kaupungin nimen jälkeen kuulet määränpäässä myös yhdistävän konsonantin."
+        },
+        {
+          "lang": "fi",
+          "text": "Seuraa nuolta kärkeen ja sitten takaisin sen alkuun."
+        },
+        {
+          "lang": "az",
+          "text": "Bakıya"
+        },
+        {
+          "lang": "fi",
+          "text": "Bakuun"
+        },
+        {
+          "lang": "az",
+          "text": "Bakıdan"
+        },
+        {
+          "lang": "fi",
+          "text": "Bakusta"
+        }
+      ]
+    },
+    "az_greeting": {
+      "grammar": "Voit puhutella useaa tai teititellä yhtä. Kiitos voi myös päättää tapaamisen.",
+      "child": "Kuvittele avaavasi oven tervehdyksellä ja sulkevasi sen kiitoksella.",
+      "text": "Voit puhutella useaa tai teititellä yhtä. Kiitos voi myös päättää tapaamisen. Kuvittele avaavasi oven tervehdyksellä ja sulkevasi sen kiitoksella.",
+      "examples": [
+        {
+          "target": "Salam! Necəsiniz?",
+          "en": "Hei! Mitä teille kuuluu?"
+        },
+        {
+          "target": "Sağ olun!",
+          "en": "Kiitos!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Voit puhutella useaa tai teititellä yhtä. Kiitos voi myös päättää tapaamisen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele avaavasi oven tervehdyksellä ja sulkevasi sen kiitoksella."
+        },
+        {
+          "lang": "az",
+          "text": "Salam! Necəsiniz?"
+        },
+        {
+          "lang": "fi",
+          "text": "Hei! Mitä teille kuuluu?"
+        },
+        {
+          "lang": "az",
+          "text": "Sağ olun!"
+        },
+        {
+          "lang": "fi",
+          "text": "Kiitos!"
+        }
+      ]
+    },
+    "az_vowels": {
+      "grammar": "Azerbaidžanin ə muistuttaa suomen ä:tä. Vertaa sitä e:hen samojen loppuäänteiden edellä.",
+      "child": "Kokeile peilin edessä, miten suu aukeaa ensimmäisessä sanassa enemmän.",
+      "text": "Azerbaidžanin ə muistuttaa suomen ä:tä. Vertaa sitä e:hen samojen loppuäänteiden edellä. Kokeile peilin edessä, miten suu aukeaa ensimmäisessä sanassa enemmän.",
+      "examples": [
+        {
+          "target": "əl",
+          "en": "käsi"
+        },
+        {
+          "target": "el",
+          "en": "kansa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Azerbaidžanin ə muistuttaa suomen ä:tä. Vertaa sitä e:hen samojen loppuäänteiden edellä."
+        },
+        {
+          "lang": "fi",
+          "text": "Kokeile peilin edessä, miten suu aukeaa ensimmäisessä sanassa enemmän."
+        },
+        {
+          "lang": "az",
+          "text": "əl"
+        },
+        {
+          "lang": "fi",
+          "text": "käsi"
+        },
+        {
+          "lang": "az",
+          "text": "el"
+        },
+        {
+          "lang": "fi",
+          "text": "kansa"
+        }
+      ]
+    },
+    "az_consonants": {
+      "grammar": "Suomen j poikkeaa azerbaidžanin j:stä. Kuuntele ero keskellä kuuluvaan c:hen, joka alkaa lyhyellä sululla.",
+      "child": "Avaa portti ensin nykäisten ja anna sitten ilman virrata vapaasti.",
+      "text": "Suomen j poikkeaa azerbaidžanin j:stä. Kuuntele ero keskellä kuuluvaan c:hen, joka alkaa lyhyellä sululla. Avaa portti ensin nykäisten ja anna sitten ilman virrata vapaasti.",
+      "examples": [
+        {
+          "target": "gecə",
+          "en": "yö"
+        },
+        {
+          "target": "jurnal",
+          "en": "aikakauslehti"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen j poikkeaa azerbaidžanin j:stä. Kuuntele ero keskellä kuuluvaan c:hen, joka alkaa lyhyellä sululla."
+        },
+        {
+          "lang": "fi",
+          "text": "Avaa portti ensin nykäisten ja anna sitten ilman virrata vapaasti."
+        },
+        {
+          "lang": "az",
+          "text": "gecə"
+        },
+        {
+          "lang": "fi",
+          "text": "yö"
+        },
+        {
+          "lang": "az",
+          "text": "jurnal"
+        },
+        {
+          "lang": "fi",
+          "text": "aikakauslehti"
+        }
+      ]
+    },
+    "az_rhythm": {
+      "grammar": "Suomessa paino tulee tavallisesti alkuun. Kuuntele näissä tervehdyksissä koko sanan rytmi ja toista sitten ilmaus kokonaan.",
+      "child": "Taputa tavut ja paina yhtä taputusta hiukan vahvemmin.",
+      "text": "Suomessa paino tulee tavallisesti alkuun. Kuuntele näissä tervehdyksissä koko sanan rytmi ja toista sitten ilmaus kokonaan. Taputa tavut ja paina yhtä taputusta hiukan vahvemmin.",
+      "examples": [
+        {
+          "target": "Sabahınız xeyir.",
+          "en": "Hyvää huomenta."
+        },
+        {
+          "target": "Axşamınız xeyir.",
+          "en": "Hyvää iltaa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa paino tulee tavallisesti alkuun. Kuuntele näissä tervehdyksissä koko sanan rytmi ja toista sitten ilmaus kokonaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Taputa tavut ja paina yhtä taputusta hiukan vahvemmin."
+        },
+        {
+          "lang": "az",
+          "text": "Sabahınız xeyir."
+        },
+        {
+          "lang": "fi",
+          "text": "Hyvää huomenta."
+        },
+        {
+          "lang": "az",
+          "text": "Axşamınız xeyir."
+        },
+        {
+          "lang": "fi",
+          "text": "Hyvää iltaa."
+        }
+      ]
+    },
+    "az_tens": {
+      "grammar": "Suomessa kirjoitat luvun yhteen. Azerbaidžanissa kymmenet ja yksiköt ovat erillisiä sanoja.",
+      "child": "Jätä kymmenen nipun ja irtohelmien väliin pieni rako.",
+      "text": "Suomessa kirjoitat luvun yhteen. Azerbaidžanissa kymmenet ja yksiköt ovat erillisiä sanoja. Jätä kymmenen nipun ja irtohelmien väliin pieni rako.",
+      "examples": [
+        {
+          "target": "altmış",
+          "en": "kuusikymmentä"
+        },
+        {
+          "target": "altmış üç",
+          "en": "kuusikymmentäkolme"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa kirjoitat luvun yhteen. Azerbaidžanissa kymmenet ja yksiköt ovat erillisiä sanoja."
+        },
+        {
+          "lang": "fi",
+          "text": "Jätä kymmenen nipun ja irtohelmien väliin pieni rako."
+        },
+        {
+          "lang": "az",
+          "text": "altmış"
+        },
+        {
+          "lang": "fi",
+          "text": "kuusikymmentä"
+        },
+        {
+          "lang": "az",
+          "text": "altmış üç"
+        },
+        {
+          "lang": "fi",
+          "text": "kuusikymmentäkolme"
+        }
+      ]
+    },
+    "az_price": {
+      "grammar": "Suomen rahayksikkö taipuu lukusanan jälkeen. Näissä summissa azerbaidžanin rahayksikkö pysyy yksikössä.",
+      "child": "Laske rahat kahteen lokeroon.",
+      "text": "Suomen rahayksikkö taipuu lukusanan jälkeen. Näissä summissa azerbaidžanin rahayksikkö pysyy yksikössä. Laske rahat kahteen lokeroon.",
+      "examples": [
+        {
+          "target": "bir manat",
+          "en": "yksi manat"
+        },
+        {
+          "target": "iki manat əlli qəpik",
+          "en": "kaksi manatia ja viisikymmentä qəpikiä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen rahayksikkö taipuu lukusanan jälkeen. Näissä summissa azerbaidžanin rahayksikkö pysyy yksikössä."
+        },
+        {
+          "lang": "fi",
+          "text": "Laske rahat kahteen lokeroon."
+        },
+        {
+          "lang": "az",
+          "text": "bir manat"
+        },
+        {
+          "lang": "fi",
+          "text": "yksi manat"
+        },
+        {
+          "lang": "az",
+          "text": "iki manat əlli qəpik"
+        },
+        {
+          "lang": "fi",
+          "text": "kaksi manatia ja viisikymmentä qəpikiä"
+        }
+      ]
+    },
+    "az_order": {
+      "grammar": "Suomen yksi muuttuu ensimmäiseksi. Azerbaidžanissa peruslukuun lisätään pääte.",
+      "child": "Anna kilpailijalle sijoitusnauha numeron lisäksi.",
+      "text": "Suomen yksi muuttuu ensimmäiseksi. Azerbaidžanissa peruslukuun lisätään pääte. Anna kilpailijalle sijoitusnauha numeron lisäksi.",
+      "examples": [
+        {
+          "target": "bir",
+          "en": "yksi"
+        },
+        {
+          "target": "birinci",
+          "en": "ensimmäinen"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen yksi muuttuu ensimmäiseksi. Azerbaidžanissa peruslukuun lisätään pääte."
+        },
+        {
+          "lang": "fi",
+          "text": "Anna kilpailijalle sijoitusnauha numeron lisäksi."
+        },
+        {
+          "lang": "az",
+          "text": "bir"
+        },
+        {
+          "lang": "fi",
+          "text": "yksi"
+        },
+        {
+          "lang": "az",
+          "text": "birinci"
+        },
+        {
+          "lang": "fi",
+          "text": "ensimmäinen"
+        }
+      ]
+    },
+    "az_count": {
+      "grammar": "Suomen kaksi kirjaa on partitiivissa. Tässä azerbaidžanin lukusana saa peräänsä yksikön perusmuodon.",
+      "child": "Numero hoitaa jo laskemisen. Jätä monikon tarra pois.",
+      "text": "Suomen kaksi kirjaa on partitiivissa. Tässä azerbaidžanin lukusana saa peräänsä yksikön perusmuodon. Numero hoitaa jo laskemisen. Jätä monikon tarra pois.",
+      "examples": [
+        {
+          "target": "kitablar",
+          "en": "kirjat"
+        },
+        {
+          "target": "iki kitab",
+          "en": "kaksi kirjaa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen kaksi kirjaa on partitiivissa. Tässä azerbaidžanin lukusana saa peräänsä yksikön perusmuodon."
+        },
+        {
+          "lang": "fi",
+          "text": "Numero hoitaa jo laskemisen. Jätä monikon tarra pois."
+        },
+        {
+          "lang": "az",
+          "text": "kitablar"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjat"
+        },
+        {
+          "lang": "az",
+          "text": "iki kitab"
+        },
+        {
+          "lang": "fi",
+          "text": "kaksi kirjaa"
+        }
+      ]
+    },
+    "az_clock_minutes": {
+      "grammar": "Ilmoita seuraava tunti. İşləyib kertoo edellisestä tasatunnista kuluneet minuutit ja qalıb seuraavaan jäljellä olevat. Myös yarısıdır viittaa seuraavaan tuntiin.",
+      "child": "Ajattele matkaa kohti kolmea. Oletko kulkenut kymmenen minuuttia vai onko niitä jäljellä kymmenen?",
+      "text": "Ilmoita seuraava tunti. İşləyib kertoo edellisestä tasatunnista kuluneet minuutit ja qalıb seuraavaan jäljellä olevat. Myös yarısıdır viittaa seuraavaan tuntiin. Ajattele matkaa kohti kolmea. Oletko kulkenut kymmenen minuuttia vai onko niitä jäljellä kymmenen?",
+      "examples": [
+        {
+          "target": "Saat üçə on dəqiqə işləyib.",
+          "en": "Kello on kymmenen yli kaksi."
+        },
+        {
+          "target": "Saat üçə on dəqiqə qalıb.",
+          "en": "Kello on kymmentä vaille kolme."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ilmoita seuraava tunti. İşləyib kertoo edellisestä tasatunnista kuluneet minuutit ja qalıb seuraavaan jäljellä olevat. Myös yarısıdır viittaa seuraavaan tuntiin."
+        },
+        {
+          "lang": "fi",
+          "text": "Ajattele matkaa kohti kolmea. Oletko kulkenut kymmenen minuuttia vai onko niitä jäljellä kymmenen?"
+        },
+        {
+          "lang": "az",
+          "text": "Saat üçə on dəqiqə işləyib."
+        },
+        {
+          "lang": "fi",
+          "text": "Kello on kymmenen yli kaksi."
+        },
+        {
+          "lang": "az",
+          "text": "Saat üçə on dəqiqə qalıb."
+        },
+        {
+          "lang": "fi",
+          "text": "Kello on kymmentä vaille kolme."
+        }
+      ]
+    },
+    "az_subjects": {
+      "grammar": "Sən on tuttavallinen yksikkö. Siz sopii monelle tai kohteliaasti yhdelle. O voi tarkoittaa häntä tai sitä.",
+      "child": "Osoita ensin itseäsi ja sitten koko ryhmää.",
+      "text": "Sən on tuttavallinen yksikkö. Siz sopii monelle tai kohteliaasti yhdelle. O voi tarkoittaa häntä tai sitä. Osoita ensin itseäsi ja sitten koko ryhmää.",
+      "examples": [
+        {
+          "target": "mən",
+          "en": "minä"
+        },
+        {
+          "target": "biz",
+          "en": "me"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sən on tuttavallinen yksikkö. Siz sopii monelle tai kohteliaasti yhdelle. O voi tarkoittaa häntä tai sitä."
+        },
+        {
+          "lang": "fi",
+          "text": "Osoita ensin itseäsi ja sitten koko ryhmää."
+        },
+        {
+          "lang": "az",
+          "text": "mən"
+        },
+        {
+          "lang": "fi",
+          "text": "minä"
+        },
+        {
+          "lang": "az",
+          "text": "biz"
+        },
+        {
+          "lang": "fi",
+          "text": "me"
+        }
+      ]
+    },
+    "az_handover": {
+      "grammar": "Onu kertoo, mitä annetaan, ja mənə kertoo, kuka saa sen. Kielteinen käsky päättyy tässä tavuun mə.",
+      "child": "Kuvittele ojentavasi avain. Pysäytä liike, kun kuulet vermə.",
+      "text": "Onu kertoo, mitä annetaan, ja mənə kertoo, kuka saa sen. Kielteinen käsky päättyy tässä tavuun mə. Kuvittele ojentavasi avain. Pysäytä liike, kun kuulet vermə.",
+      "examples": [
+        {
+          "target": "Onu mənə ver.",
+          "en": "Anna se minulle."
+        },
+        {
+          "target": "Onu mənə vermə.",
+          "en": "Älä anna sitä minulle."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Onu kertoo, mitä annetaan, ja mənə kertoo, kuka saa sen. Kielteinen käsky päättyy tässä tavuun mə."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele ojentavasi avain. Pysäytä liike, kun kuulet vermə."
+        },
+        {
+          "lang": "az",
+          "text": "Onu mənə ver."
+        },
+        {
+          "lang": "fi",
+          "text": "Anna se minulle."
+        },
+        {
+          "lang": "az",
+          "text": "Onu mənə vermə."
+        },
+        {
+          "lang": "fi",
+          "text": "Älä anna sitä minulle."
+        }
+      ]
+    },
+    "az_local_cases": {
+      "grammar": "Erota paikka, lähtöpaikka ja määränpää. Suomen töissä on monikossa, mutta azerbaidžanissa riittää yksikkö işdə.",
+      "child": "Kuvittele piste kartalla ja nuoli siitä pois tai sitä kohti.",
+      "text": "Erota paikka, lähtöpaikka ja määränpää. Suomen töissä on monikossa, mutta azerbaidžanissa riittää yksikkö işdə. Kuvittele piste kartalla ja nuoli siitä pois tai sitä kohti.",
+      "examples": [
+        {
+          "target": "O, işdən gəlir.",
+          "en": "Hän tulee töistä."
+        },
+        {
+          "target": "O, işə gedir.",
+          "en": "Hän menee töihin."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Erota paikka, lähtöpaikka ja määränpää. Suomen töissä on monikossa, mutta azerbaidžanissa riittää yksikkö işdə."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele piste kartalla ja nuoli siitä pois tai sitä kohti."
+        },
+        {
+          "lang": "az",
+          "text": "O, işdən gəlir."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän tulee töistä."
+        },
+        {
+          "lang": "az",
+          "text": "O, işə gedir."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän menee töihin."
+        }
+      ]
+    },
+    "az_wish": {
+      "grammar": "Kohteliaassa toiveessa toiminnan perusmuoto edeltää sanaa istərdim. Kielteinen vastine on istəməzdim.",
+      "child": "Kuvittele tilaavasi juomaa. Mainitse juoma ensin ja jätä toiveen kohtelias osa loppuun.",
+      "text": "Kohteliaassa toiveessa toiminnan perusmuoto edeltää sanaa istərdim. Kielteinen vastine on istəməzdim. Kuvittele tilaavasi juomaa. Mainitse juoma ensin ja jätä toiveen kohtelias osa loppuun.",
+      "examples": [
+        {
+          "target": "Çay içmək istərdim.",
+          "en": "Haluaisin juoda teetä."
+        },
+        {
+          "target": "Çay içmək istəməzdim.",
+          "en": "En haluaisi juoda teetä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kohteliaassa toiveessa toiminnan perusmuoto edeltää sanaa istərdim. Kielteinen vastine on istəməzdim."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele tilaavasi juomaa. Mainitse juoma ensin ja jätä toiveen kohtelias osa loppuun."
+        },
+        {
+          "lang": "az",
+          "text": "Çay içmək istərdim."
+        },
+        {
+          "lang": "fi",
+          "text": "Haluaisin juoda teetä."
+        },
+        {
+          "lang": "az",
+          "text": "Çay içmək istəməzdim."
+        },
+        {
+          "lang": "fi",
+          "text": "En haluaisi juoda teetä."
+        }
+      ]
+    },
+    "az_hypothesis": {
+      "grammar": "Olsaydı ilmaisee tässä kuvitellun ehdon. Olardı kertoo, mitä silloin olisi.",
+      "child": "Kuvittele ensin lisää aikaa ja kerro sitten, mitä tekisit.",
+      "text": "Olsaydı ilmaisee tässä kuvitellun ehdon. Olardı kertoo, mitä silloin olisi. Kuvittele ensin lisää aikaa ja kerro sitten, mitä tekisit.",
+      "examples": [
+        {
+          "target": "Vaxtım olsaydı, oxuyardım.",
+          "en": "Jos minulla olisi aikaa, lukisin."
+        },
+        {
+          "target": "Bu əla olardı!",
+          "en": "Se olisi hienoa!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Olsaydı ilmaisee tässä kuvitellun ehdon. Olardı kertoo, mitä silloin olisi."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele ensin lisää aikaa ja kerro sitten, mitä tekisit."
+        },
+        {
+          "lang": "az",
+          "text": "Vaxtım olsaydı, oxuyardım."
+        },
+        {
+          "lang": "fi",
+          "text": "Jos minulla olisi aikaa, lukisin."
+        },
+        {
+          "lang": "az",
+          "text": "Bu əla olardı!"
+        },
+        {
+          "lang": "fi",
+          "text": "Se olisi hienoa!"
+        }
+      ]
+    },
+    "az_condition": {
+      "grammar": "Suomen jos saa vastineeksi päätteen -sa tai -sə. Erillinen əgər voi jäädä pois. Kielto tulee ennen ehtoa.",
+      "child": "Punnitse kahta tilannetta. Tuletko vai jäätkö pois?",
+      "text": "Suomen jos saa vastineeksi päätteen -sa tai -sə. Erillinen əgər voi jäädä pois. Kielto tulee ennen ehtoa. Punnitse kahta tilannetta. Tuletko vai jäätkö pois?",
+      "examples": [
+        {
+          "target": "Əgər gəlsən…",
+          "en": "Jos tulet…"
+        },
+        {
+          "target": "Əgər gəlməsən…",
+          "en": "Jos et tule…"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen jos saa vastineeksi päätteen -sa tai -sə. Erillinen əgər voi jäädä pois. Kielto tulee ennen ehtoa."
+        },
+        {
+          "lang": "fi",
+          "text": "Punnitse kahta tilannetta. Tuletko vai jäätkö pois?"
+        },
+        {
+          "lang": "az",
+          "text": "Əgər gəlsən…"
+        },
+        {
+          "lang": "fi",
+          "text": "Jos tulet…"
+        },
+        {
+          "lang": "az",
+          "text": "Əgər gəlməsən…"
+        },
+        {
+          "lang": "fi",
+          "text": "Jos et tule…"
+        }
+      ]
+    },
+    "az_open_future": {
+      "grammar": "Muoto -ar tai -ər voi ilmaista arviota, tapaa tai tarjousta. Kielteisessä muodossa huomaa ensimmäisen persoonan -mər ja kolmannen persoonan -məz.",
+      "child": "Sano mitä arvelet tekeväsi ja mitä toinen yleensä tekee.",
+      "text": "Muoto -ar tai -ər voi ilmaista arviota, tapaa tai tarjousta. Kielteisessä muodossa huomaa ensimmäisen persoonan -mər ja kolmannen persoonan -məz. Sano mitä arvelet tekeväsi ja mitä toinen yleensä tekee.",
+      "examples": [
+        {
+          "target": "Mən gələrəm.",
+          "en": "Minä varmaan tulen."
+        },
+        {
+          "target": "O, həmişə tez oyanar.",
+          "en": "Hän herää aina aikaisin."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Muoto -ar tai -ər voi ilmaista arviota, tapaa tai tarjousta. Kielteisessä muodossa huomaa ensimmäisen persoonan -mər ja kolmannen persoonan -məz."
+        },
+        {
+          "lang": "fi",
+          "text": "Sano mitä arvelet tekeväsi ja mitä toinen yleensä tekee."
+        },
+        {
+          "lang": "az",
+          "text": "Mən gələrəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä varmaan tulen."
+        },
+        {
+          "lang": "az",
+          "text": "O, həmişə tez oyanar."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän herää aina aikaisin."
+        }
+      ]
+    },
+    "az_obligation": {
+      "grammar": "Suomessa sanot minun täytyy. Azerbaidžanissa velvollisuus ja tekijä näkyvät verbissä. Kielto tulee ennen -malı tai -məli-tunnusta.",
+      "child": "Mikä sinun on tehtävä ja mitä et saa tehdä?",
+      "text": "Suomessa sanot minun täytyy. Azerbaidžanissa velvollisuus ja tekijä näkyvät verbissä. Kielto tulee ennen -malı tai -məli-tunnusta. Mikä sinun on tehtävä ja mitä et saa tehdä?",
+      "examples": [
+        {
+          "target": "Getməliyəm.",
+          "en": "Minun täytyy mennä."
+        },
+        {
+          "target": "Gecikməməliyəm.",
+          "en": "En saa myöhästyä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa sanot minun täytyy. Azerbaidžanissa velvollisuus ja tekijä näkyvät verbissä. Kielto tulee ennen -malı tai -məli-tunnusta."
+        },
+        {
+          "lang": "fi",
+          "text": "Mikä sinun on tehtävä ja mitä et saa tehdä?"
+        },
+        {
+          "lang": "az",
+          "text": "Getməliyəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Minun täytyy mennä."
+        },
+        {
+          "lang": "az",
+          "text": "Gecikməməliyəm."
+        },
+        {
+          "lang": "fi",
+          "text": "En saa myöhästyä."
+        }
+      ]
+    },
+    "az_evidential": {
+      "grammar": "Muodot -ıb ja -mış muunnelmineen voivat ilmaista havaittua tulosta, kokemusta tai kuultua tietoa. Suomen kuulemma sopii vain osaan tilanteista.",
+      "child": "Ulkona on märkää. Miten kertoisit sateesta, jos huomasit vasta lätäköt?",
+      "text": "Muodot -ıb ja -mış muunnelmineen voivat ilmaista havaittua tulosta, kokemusta tai kuultua tietoa. Suomen kuulemma sopii vain osaan tilanteista. Ulkona on märkää. Miten kertoisit sateesta, jos huomasit vasta lätäköt?",
+      "examples": [
+        {
+          "target": "Yağış yağıb!",
+          "en": "Onpa satanut!"
+        },
+        {
+          "target": "Bakıda olmuşam.",
+          "en": "Olen käynyt Bakussa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Muodot -ıb ja -mış muunnelmineen voivat ilmaista havaittua tulosta, kokemusta tai kuultua tietoa. Suomen kuulemma sopii vain osaan tilanteista."
+        },
+        {
+          "lang": "fi",
+          "text": "Ulkona on märkää. Miten kertoisit sateesta, jos huomasit vasta lätäköt?"
+        },
+        {
+          "lang": "az",
+          "text": "Yağış yağıb!"
+        },
+        {
+          "lang": "fi",
+          "text": "Onpa satanut!"
+        },
+        {
+          "lang": "az",
+          "text": "Bakıda olmuşam."
+        },
+        {
+          "lang": "fi",
+          "text": "Olen käynyt Bakussa."
+        }
+      ]
+    },
+    "az_past_event": {
+      "grammar": "Pääte -dı, -di, -du tai -dü kertoo menneestä tapahtumasta. Kielto tulee ennen ajan tunnusta ja persoona sen jälkeen.",
+      "child": "Kerro ensin, mitä teit eilen. Vaihda sitten tekijää.",
+      "text": "Pääte -dı, -di, -du tai -dü kertoo menneestä tapahtumasta. Kielto tulee ennen ajan tunnusta ja persoona sen jälkeen. Kerro ensin, mitä teit eilen. Vaihda sitten tekijää.",
+      "examples": [
+        {
+          "target": "Mən yatdım.",
+          "en": "Minä nukuin."
+        },
+        {
+          "target": "Sən yatdın.",
+          "en": "Sinä nukuit."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Pääte -dı, -di, -du tai -dü kertoo menneestä tapahtumasta. Kielto tulee ennen ajan tunnusta ja persoona sen jälkeen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin, mitä teit eilen. Vaihda sitten tekijää."
+        },
+        {
+          "lang": "az",
+          "text": "Mən yatdım."
+        },
+        {
+          "lang": "fi",
+          "text": "Minä nukuin."
+        },
+        {
+          "lang": "az",
+          "text": "Sən yatdın."
+        },
+        {
+          "lang": "fi",
+          "text": "Sinä nukuit."
+        }
+      ]
+    },
+    "az_concession": {
+      "grammar": "Baxmayaraq ki vastaa tässä suomen vaikka-sanaa. Päälausetta edeltävä asia voisi estää tekemisen, mutta tekeminen toteutuu silti.",
+      "child": "Ulkona on kylmä. Menet silti ulos.",
+      "text": "Baxmayaraq ki vastaa tässä suomen vaikka-sanaa. Päälausetta edeltävä asia voisi estää tekemisen, mutta tekeminen toteutuu silti. Ulkona on kylmä. Menet silti ulos.",
+      "examples": [
+        {
+          "target": "Baxmayaraq ki soyuq idi, çölə çıxdıq.",
+          "en": "Vaikka oli kylmä, menimme ulos."
+        },
+        {
+          "target": "Baxmayaraq ki yorğun idim, işi bitirdim.",
+          "en": "Vaikka olin väsynyt, sain työn valmiiksi."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Baxmayaraq ki vastaa tässä suomen vaikka-sanaa. Päälausetta edeltävä asia voisi estää tekemisen, mutta tekeminen toteutuu silti."
+        },
+        {
+          "lang": "fi",
+          "text": "Ulkona on kylmä. Menet silti ulos."
+        },
+        {
+          "lang": "az",
+          "text": "Baxmayaraq ki soyuq idi, çölə çıxdıq."
+        },
+        {
+          "lang": "fi",
+          "text": "Vaikka oli kylmä, menimme ulos."
+        },
+        {
+          "lang": "az",
+          "text": "Baxmayaraq ki yorğun idim, işi bitirdim."
+        },
+        {
+          "lang": "fi",
+          "text": "Vaikka olin väsynyt, sain työn valmiiksi."
+        }
+      ]
+    },
+    "az_purpose": {
+      "grammar": "Verbin perusmuoto ja sitä seuraava üçün ilmaisevat tavoitteen. Suomeksi voit käyttää jotta-lausetta.",
+      "child": "Minkä vuoksi kirjoitat asian muistiin? Jotta muistaisit sen.",
+      "text": "Verbin perusmuoto ja sitä seuraava üçün ilmaisevat tavoitteen. Suomeksi voit käyttää jotta-lausetta. Minkä vuoksi kirjoitat asian muistiin? Jotta muistaisit sen.",
+      "examples": [
+        {
+          "target": "Səni görmək üçün buraya gəldim.",
+          "en": "Tulin tänne nähdäkseni sinut."
+        },
+        {
+          "target": "Unutmamaq üçün onu yazdım.",
+          "en": "Kirjoitin sen muistiin, etten unohtaisi."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Verbin perusmuoto ja sitä seuraava üçün ilmaisevat tavoitteen. Suomeksi voit käyttää jotta-lausetta."
+        },
+        {
+          "lang": "fi",
+          "text": "Minkä vuoksi kirjoitat asian muistiin? Jotta muistaisit sen."
+        },
+        {
+          "lang": "az",
+          "text": "Səni görmək üçün buraya gəldim."
+        },
+        {
+          "lang": "fi",
+          "text": "Tulin tänne nähdäkseni sinut."
+        },
+        {
+          "lang": "az",
+          "text": "Unutmamaq üçün onu yazdım."
+        },
+        {
+          "lang": "fi",
+          "text": "Kirjoitin sen muistiin, etten unohtaisi."
+        }
+      ]
+    },
+    "az_reason": {
+      "grammar": "Çünki kertoo syyn. Sen jälkeen seuraa vastaus miksi-kysymykseen.",
+      "child": "Kerro ensin, mitä teit. Lisää sitten syy.",
+      "text": "Çünki kertoo syyn. Sen jälkeen seuraa vastaus miksi-kysymykseen. Kerro ensin, mitä teit. Lisää sitten syy.",
+      "examples": [
+        {
+          "target": "Evdə qaldım, çünki yorğun idim.",
+          "en": "Jäin kotiin, koska olin väsynyt."
+        },
+        {
+          "target": "Zəng etmədim, çünki gec idi.",
+          "en": "En soittanut, koska oli myöhä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Çünki kertoo syyn. Sen jälkeen seuraa vastaus miksi-kysymykseen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin, mitä teit. Lisää sitten syy."
+        },
+        {
+          "lang": "az",
+          "text": "Evdə qaldım, çünki yorğun idim."
+        },
+        {
+          "lang": "fi",
+          "text": "Jäin kotiin, koska olin väsynyt."
+        },
+        {
+          "lang": "az",
+          "text": "Zəng etmədim, çünki gec idi."
+        },
+        {
+          "lang": "fi",
+          "text": "En soittanut, koska oli myöhä."
+        }
+      ]
+    },
+    "az_that": {
+      "grammar": "Ki liittää ajatuksen tai viestin sitä edeltävään lauseeseen. Näissä virkkeissä azerbaidžanin pilkku seuraa sanaa ki.",
+      "child": "Aloita kertomalla, että tiedät jotakin. Lisää sitten tieto.",
+      "text": "Ki liittää ajatuksen tai viestin sitä edeltävään lauseeseen. Näissä virkkeissä azerbaidžanin pilkku seuraa sanaa ki. Aloita kertomalla, että tiedät jotakin. Lisää sitten tieto.",
+      "examples": [
+        {
+          "target": "Bilirəm ki, o buradadır.",
+          "en": "Tiedän, että hän on täällä."
+        },
+        {
+          "target": "Şadam ki, gəldin.",
+          "en": "Olen iloinen, että tulit."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ki liittää ajatuksen tai viestin sitä edeltävään lauseeseen. Näissä virkkeissä azerbaidžanin pilkku seuraa sanaa ki."
+        },
+        {
+          "lang": "fi",
+          "text": "Aloita kertomalla, että tiedät jotakin. Lisää sitten tieto."
+        },
+        {
+          "lang": "az",
+          "text": "Bilirəm ki, o buradadır."
+        },
+        {
+          "lang": "fi",
+          "text": "Tiedän, että hän on täällä."
+        },
+        {
+          "lang": "az",
+          "text": "Şadam ki, gəldin."
+        },
+        {
+          "lang": "fi",
+          "text": "Olen iloinen, että tulit."
+        }
+      ]
+    },
+    "az_passive": {
+      "grammar": "Kohteena oleva asia voi aloittaa lauseen. Tekijä jää usein mainitsematta. Suomen vastine voi olla passiivi tai itsestään tapahtuva muutos.",
+      "child": "Ovi aukeaa. Näetkö, kuka sen avasi?",
+      "text": "Kohteena oleva asia voi aloittaa lauseen. Tekijä jää usein mainitsematta. Suomen vastine voi olla passiivi tai itsestään tapahtuva muutos. Ovi aukeaa. Näetkö, kuka sen avasi?",
+      "examples": [
+        {
+          "target": "Qapı açıldı.",
+          "en": "Ovi aukesi."
+        },
+        {
+          "target": "Məktub yazıldı.",
+          "en": "Kirje kirjoitettiin."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kohteena oleva asia voi aloittaa lauseen. Tekijä jää usein mainitsematta. Suomen vastine voi olla passiivi tai itsestään tapahtuva muutos."
+        },
+        {
+          "lang": "fi",
+          "text": "Ovi aukeaa. Näetkö, kuka sen avasi?"
+        },
+        {
+          "lang": "az",
+          "text": "Qapı açıldı."
+        },
+        {
+          "lang": "fi",
+          "text": "Ovi aukesi."
+        },
+        {
+          "lang": "az",
+          "text": "Məktub yazıldı."
+        },
+        {
+          "lang": "fi",
+          "text": "Kirje kirjoitettiin."
+        }
+      ]
+    },
+    "az_self": {
+      "grammar": "Tekijä voi toimia itseensä kohdistuvalla tavalla tai hänen tilansa voi muuttua. Tarkista merkitys koko verbistä.",
+      "child": "Kuvittele aamutoimet ja oma olosi niiden jälkeen.",
+      "text": "Tekijä voi toimia itseensä kohdistuvalla tavalla tai hänen tilansa voi muuttua. Tarkista merkitys koko verbistä. Kuvittele aamutoimet ja oma olosi niiden jälkeen.",
+      "examples": [
+        {
+          "target": "O geyindi.",
+          "en": "Hän pukeutui."
+        },
+        {
+          "target": "O sevindi.",
+          "en": "Hän ilahtui."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Tekijä voi toimia itseensä kohdistuvalla tavalla tai hänen tilansa voi muuttua. Tarkista merkitys koko verbistä."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele aamutoimet ja oma olosi niiden jälkeen."
+        },
+        {
+          "lang": "az",
+          "text": "O geyindi."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän pukeutui."
+        },
+        {
+          "lang": "az",
+          "text": "O sevindi."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän ilahtui."
+        }
+      ]
+    },
+    "az_appear": {
+      "grammar": "Erota ulkoa havaittu vaikutelma ja oma kokemus. Görünmək voi merkitä näkymistä tai joltakin näyttämistä.",
+      "child": "Miltä ystävä näyttää ja miltä hänestä tuntuu?",
+      "text": "Erota ulkoa havaittu vaikutelma ja oma kokemus. Görünmək voi merkitä näkymistä tai joltakin näyttämistä. Miltä ystävä näyttää ja miltä hänestä tuntuu?",
+      "examples": [
+        {
+          "target": "O, yorğun görünür.",
+          "en": "Hän näyttää väsyneeltä."
+        },
+        {
+          "target": "O, özünü rahat hiss edir.",
+          "en": "Hän tuntee olonsa mukavaksi."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Erota ulkoa havaittu vaikutelma ja oma kokemus. Görünmək voi merkitä näkymistä tai joltakin näyttämistä."
+        },
+        {
+          "lang": "fi",
+          "text": "Miltä ystävä näyttää ja miltä hänestä tuntuu?"
+        },
+        {
+          "lang": "az",
+          "text": "O, yorğun görünür."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän näyttää väsyneeltä."
+        },
+        {
+          "lang": "az",
+          "text": "O, özünü rahat hiss edir."
+        },
+        {
+          "lang": "fi",
+          "text": "Hän tuntee olonsa mukavaksi."
+        }
+      ]
+    },
+    "az_meet": {
+      "grammar": "Görmək tarkoittaa näkemistä ja görüşmək tapaamista. Bir-biri ilə korostaa vastavuoroisuutta.",
+      "child": "Voit nähdä ystävän kaukaa. Tapaamisessa kohtaatte toisenne.",
+      "text": "Görmək tarkoittaa näkemistä ja görüşmək tapaamista. Bir-biri ilə korostaa vastavuoroisuutta. Voit nähdä ystävän kaukaa. Tapaamisessa kohtaatte toisenne.",
+      "examples": [
+        {
+          "target": "Onu gördüm.",
+          "en": "Näin hänet."
+        },
+        {
+          "target": "Görüşdük.",
+          "en": "Tapasimme."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Görmək tarkoittaa näkemistä ja görüşmək tapaamista. Bir-biri ilə korostaa vastavuoroisuutta."
+        },
+        {
+          "lang": "fi",
+          "text": "Voit nähdä ystävän kaukaa. Tapaamisessa kohtaatte toisenne."
+        },
+        {
+          "lang": "az",
+          "text": "Onu gördüm."
+        },
+        {
+          "lang": "fi",
+          "text": "Näin hänet."
+        },
+        {
+          "lang": "az",
+          "text": "Görüşdük."
+        },
+        {
+          "lang": "fi",
+          "text": "Tapasimme."
+        }
+      ]
+    },
+    "az_active": {
+      "grammar": "Erota tekeminen ja muutoksen aiheuttaminen. Opettele parit kokonaisina, sillä niiden muodostus vaihtelee.",
+      "child": "Kuka oppii ja kuka opettaa? Kuka valmistaa ruoan?",
+      "text": "Erota tekeminen ja muutoksen aiheuttaminen. Opettele parit kokonaisina, sillä niiden muodostus vaihtelee. Kuka oppii ja kuka opettaa? Kuka valmistaa ruoan?",
+      "examples": [
+        {
+          "target": "Şorba bişir.",
+          "en": "Keitto kypsyy."
+        },
+        {
+          "target": "Anam plov bişirir.",
+          "en": "Äitini valmistaa pilahvia."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Erota tekeminen ja muutoksen aiheuttaminen. Opettele parit kokonaisina, sillä niiden muodostus vaihtelee."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuka oppii ja kuka opettaa? Kuka valmistaa ruoan?"
+        },
+        {
+          "lang": "az",
+          "text": "Şorba bişir."
+        },
+        {
+          "lang": "fi",
+          "text": "Keitto kypsyy."
+        },
+        {
+          "lang": "az",
+          "text": "Anam plov bişirir."
+        },
+        {
+          "lang": "fi",
+          "text": "Äitini valmistaa pilahvia."
+        }
+      ]
+    },
+    "az_cause_action": {
+      "grammar": "Tekijä voi saada toisen tekemään jotakin tai aiheuttaa muutoksen. Suomen vastine voi olla teettää tai saada joku tekemään.",
+      "child": "Lukkoseppä avaa oven. Asiakas pyytää häntä tekemään sen.",
+      "text": "Tekijä voi saada toisen tekemään jotakin tai aiheuttaa muutoksen. Suomen vastine voi olla teettää tai saada joku tekemään. Lukkoseppä avaa oven. Asiakas pyytää häntä tekemään sen.",
+      "examples": [
+        {
+          "target": "Qapını ustaya açdırdıq.",
+          "en": "Annoimme ammattilaisen avata oven."
+        },
+        {
+          "target": "Bu hekayə hamını güldürdü.",
+          "en": "Tämä tarina sai kaikki nauramaan."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Tekijä voi saada toisen tekemään jotakin tai aiheuttaa muutoksen. Suomen vastine voi olla teettää tai saada joku tekemään."
+        },
+        {
+          "lang": "fi",
+          "text": "Lukkoseppä avaa oven. Asiakas pyytää häntä tekemään sen."
+        },
+        {
+          "lang": "az",
+          "text": "Qapını ustaya açdırdıq."
+        },
+        {
+          "lang": "fi",
+          "text": "Annoimme ammattilaisen avata oven."
+        },
+        {
+          "lang": "az",
+          "text": "Bu hekayə hamını güldürdü."
+        },
+        {
+          "lang": "fi",
+          "text": "Tämä tarina sai kaikki nauramaan."
+        }
+      ]
+    },
+    "az_possess": {
+      "grammar": "Omistaja voi näkyä pelkässä päätteessä kuten suomen sanassa kirjani. Muoto kitabları voi viitata eri omistajiin ja kirjojen määrään asiayhteyden mukaan.",
+      "child": "Osoita omaa kirjaasi ja vaihda sitten omistajaksi koko ryhmä.",
+      "text": "Omistaja voi näkyä pelkässä päätteessä kuten suomen sanassa kirjani. Muoto kitabları voi viitata eri omistajiin ja kirjojen määrään asiayhteyden mukaan. Osoita omaa kirjaasi ja vaihda sitten omistajaksi koko ryhmä.",
+      "examples": [
+        {
+          "target": "kitabım",
+          "en": "kirjani"
+        },
+        {
+          "target": "kitabımız",
+          "en": "kirjamme"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Omistaja voi näkyä pelkässä päätteessä kuten suomen sanassa kirjani. Muoto kitabları voi viitata eri omistajiin ja kirjojen määrään asiayhteyden mukaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Osoita omaa kirjaasi ja vaihda sitten omistajaksi koko ryhmä."
+        },
+        {
+          "lang": "az",
+          "text": "kitabım"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjani"
+        },
+        {
+          "lang": "az",
+          "text": "kitabımız"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjamme"
+        }
+      ]
+    },
+    "az_compound": {
+      "grammar": "Kun nimeät jonkin lajin, ensimmäinen sana jää usein perusmuotoon. Toisessa on kolmannen persoonan omistusliite. Suomen vastine on usein yhdyssana.",
+      "child": "Mitä kaupassa myydään ja mitä lasista juodaan?",
+      "text": "Kun nimeät jonkin lajin, ensimmäinen sana jää usein perusmuotoon. Toisessa on kolmannen persoonan omistusliite. Suomen vastine on usein yhdyssana. Mitä kaupassa myydään ja mitä lasista juodaan?",
+      "examples": [
+        {
+          "target": "kitab mağazası",
+          "en": "kirjakauppa"
+        },
+        {
+          "target": "çay stəkanı",
+          "en": "teelasi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kun nimeät jonkin lajin, ensimmäinen sana jää usein perusmuotoon. Toisessa on kolmannen persoonan omistusliite. Suomen vastine on usein yhdyssana."
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä kaupassa myydään ja mitä lasista juodaan?"
+        },
+        {
+          "lang": "az",
+          "text": "kitab mağazası"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjakauppa"
+        },
+        {
+          "lang": "az",
+          "text": "çay stəkanı"
+        },
+        {
+          "lang": "fi",
+          "text": "teelasi"
+        }
+      ]
+    },
+    "az_specific_owner": {
+      "grammar": "Ensimmäinen sana on genetiivissä ja jälkimmäinen saa omistusliitteen. Paikallissijan edelle tulee kolmannen persoonan omistusliitteen jälkeen n.",
+      "child": "Nimeä ensin ovi. Kerro sitten missä seisot.",
+      "text": "Ensimmäinen sana on genetiivissä ja jälkimmäinen saa omistusliitteen. Paikallissijan edelle tulee kolmannen persoonan omistusliitteen jälkeen n. Nimeä ensin ovi. Kerro sitten missä seisot.",
+      "examples": [
+        {
+          "target": "evin qapısı",
+          "en": "talon ovi"
+        },
+        {
+          "target": "evin qapısında",
+          "en": "talon ovella"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ensimmäinen sana on genetiivissä ja jälkimmäinen saa omistusliitteen. Paikallissijan edelle tulee kolmannen persoonan omistusliitteen jälkeen n."
+        },
+        {
+          "lang": "fi",
+          "text": "Nimeä ensin ovi. Kerro sitten missä seisot."
+        },
+        {
+          "lang": "az",
+          "text": "evin qapısı"
+        },
+        {
+          "lang": "fi",
+          "text": "talon ovi"
+        },
+        {
+          "lang": "az",
+          "text": "evin qapısında"
+        },
+        {
+          "lang": "fi",
+          "text": "talon ovella"
+        }
+      ]
+    },
+    "az_inflected": {
+      "grammar": "Perusmuoto voi taipua sijassa. Sanassa oxumağı q on vaihtunut ğ:ksi. Vertaa tekemisen kohdetta ja aloittamisen yhteydessä käytettävää muotoa.",
+      "child": "Mistä pidät? Mitä aloit tehdä? Kuuntele viimeistä vokaalia.",
+      "text": "Perusmuoto voi taipua sijassa. Sanassa oxumağı q on vaihtunut ğ:ksi. Vertaa tekemisen kohdetta ja aloittamisen yhteydessä käytettävää muotoa. Mistä pidät? Mitä aloit tehdä? Kuuntele viimeistä vokaalia.",
+      "examples": [
+        {
+          "target": "Oxumağı sevirəm.",
+          "en": "Rakastan lukemista."
+        },
+        {
+          "target": "Oxumağa başladım.",
+          "en": "Aloin lukea."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Perusmuoto voi taipua sijassa. Sanassa oxumağı q on vaihtunut ğ:ksi. Vertaa tekemisen kohdetta ja aloittamisen yhteydessä käytettävää muotoa."
+        },
+        {
+          "lang": "fi",
+          "text": "Mistä pidät? Mitä aloit tehdä? Kuuntele viimeistä vokaalia."
+        },
+        {
+          "lang": "az",
+          "text": "Oxumağı sevirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Rakastan lukemista."
+        },
+        {
+          "lang": "az",
+          "text": "Oxumağa başladım."
+        },
+        {
+          "lang": "fi",
+          "text": "Aloin lukea."
+        }
+      ]
+    },
+    "az_activity_owner": {
+      "grammar": "Omistusliite kertoo tekijän. Suomen että-lauseen sijaan azerbaidžanissa voi nimetä tapahtuman ja taivuttaa sitä osana lausetta.",
+      "child": "Kenen saapumista odotat?",
+      "text": "Omistusliite kertoo tekijän. Suomen että-lauseen sijaan azerbaidžanissa voi nimetä tapahtuman ja taivuttaa sitä osana lausetta. Kenen saapumista odotat?",
+      "examples": [
+        {
+          "target": "sənin gəlməyin",
+          "en": "sinun tulosi"
+        },
+        {
+          "target": "Sənin gəlməyini istəyirəm.",
+          "en": "Haluan, että tulet."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Omistusliite kertoo tekijän. Suomen että-lauseen sijaan azerbaidžanissa voi nimetä tapahtuman ja taivuttaa sitä osana lausetta."
+        },
+        {
+          "lang": "fi",
+          "text": "Kenen saapumista odotat?"
+        },
+        {
+          "lang": "az",
+          "text": "sənin gəlməyin"
+        },
+        {
+          "lang": "fi",
+          "text": "sinun tulosi"
+        },
+        {
+          "lang": "az",
+          "text": "Sənin gəlməyini istəyirəm."
+        },
+        {
+          "lang": "fi",
+          "text": "Haluan, että tulet."
+        }
+      ]
+    },
+    "az_relative": {
+      "grammar": "Määrite tulee ennen kuvattavaa asiaa. Muodossa yazdığın pääte ilmaisee kirjoittajan. Kun tekijä on kuvattava henkilö itse, käytetään usein -an tai -ən-muotoa.",
+      "child": "Tunnista ensin kirjoittaja ja sitten kirje.",
+      "text": "Määrite tulee ennen kuvattavaa asiaa. Muodossa yazdığın pääte ilmaisee kirjoittajan. Kun tekijä on kuvattava henkilö itse, käytetään usein -an tai -ən-muotoa. Tunnista ensin kirjoittaja ja sitten kirje.",
+      "examples": [
+        {
+          "target": "yazdığın məktub",
+          "en": "kirje, jonka kirjoitit"
+        },
+        {
+          "target": "gələn qatar",
+          "en": "saapuva juna"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Määrite tulee ennen kuvattavaa asiaa. Muodossa yazdığın pääte ilmaisee kirjoittajan. Kun tekijä on kuvattava henkilö itse, käytetään usein -an tai -ən-muotoa."
+        },
+        {
+          "lang": "fi",
+          "text": "Tunnista ensin kirjoittaja ja sitten kirje."
+        },
+        {
+          "lang": "az",
+          "text": "yazdığın məktub"
+        },
+        {
+          "lang": "fi",
+          "text": "kirje, jonka kirjoitit"
+        },
+        {
+          "lang": "az",
+          "text": "gələn qatar"
+        },
+        {
+          "lang": "fi",
+          "text": "saapuva juna"
+        }
+      ]
+    },
+    "az_post": {
+      "grammar": "Azerbaidžanin postpositio tulee pääsanansa jälkeen. Üçün kertoo kenelle jokin on tarkoitettu. İlə voi liittyä pääsanaan lyhentyneenä.",
+      "child": "Mieti ensin, kenelle lahja on. Kerro sitten, kenen kanssa lähdet.",
+      "text": "Azerbaidžanin postpositio tulee pääsanansa jälkeen. Üçün kertoo kenelle jokin on tarkoitettu. İlə voi liittyä pääsanaan lyhentyneenä. Mieti ensin, kenelle lahja on. Kerro sitten, kenen kanssa lähdet.",
+      "examples": [
+        {
+          "target": "sənin üçün",
+          "en": "sinua varten"
+        },
+        {
+          "target": "dostumla",
+          "en": "ystäväni kanssa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Azerbaidžanin postpositio tulee pääsanansa jälkeen. Üçün kertoo kenelle jokin on tarkoitettu. İlə voi liittyä pääsanaan lyhentyneenä."
+        },
+        {
+          "lang": "fi",
+          "text": "Mieti ensin, kenelle lahja on. Kerro sitten, kenen kanssa lähdet."
+        },
+        {
+          "lang": "az",
+          "text": "sənin üçün"
+        },
+        {
+          "lang": "fi",
+          "text": "sinua varten"
+        },
+        {
+          "lang": "az",
+          "text": "dostumla"
+        },
+        {
+          "lang": "fi",
+          "text": "ystäväni kanssa"
+        }
+      ]
+    },
+    "az_post_case": {
+      "grammar": "Edeltävä sana taipuu. Sonra ja əvvəl liittyvät usein lähtöä merkitsevään sijaan, qədər ja görə suuntaa merkitsevään sijaan.",
+      "child": "Merkitse aikajanalle lähtökohta ja loppuraja.",
+      "text": "Edeltävä sana taipuu. Sonra ja əvvəl liittyvät usein lähtöä merkitsevään sijaan, qədər ja görə suuntaa merkitsevään sijaan. Merkitse aikajanalle lähtökohta ja loppuraja.",
+      "examples": [
+        {
+          "target": "işdən sonra",
+          "en": "töiden jälkeen"
+        },
+        {
+          "target": "axşama qədər",
+          "en": "iltaan asti"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Edeltävä sana taipuu. Sonra ja əvvəl liittyvät usein lähtöä merkitsevään sijaan, qədər ja görə suuntaa merkitsevään sijaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Merkitse aikajanalle lähtökohta ja loppuraja."
+        },
+        {
+          "lang": "az",
+          "text": "işdən sonra"
+        },
+        {
+          "lang": "fi",
+          "text": "töiden jälkeen"
+        },
+        {
+          "lang": "az",
+          "text": "axşama qədər"
+        },
+        {
+          "lang": "fi",
+          "text": "iltaan asti"
+        }
+      ]
+    },
+    "az_quantity": {
+      "grammar": "Çox voi tarkoittaa paljon tai vahvistaa seuraavaa ilmausta. Heç bir kuuluu kielteiseen lauseeseen. Huomaa yksikkö ilmauksessa çox kitab.",
+      "child": "Kuvittele täysi ja tyhjä kirjahylly.",
+      "text": "Çox voi tarkoittaa paljon tai vahvistaa seuraavaa ilmausta. Heç bir kuuluu kielteiseen lauseeseen. Huomaa yksikkö ilmauksessa çox kitab. Kuvittele täysi ja tyhjä kirjahylly.",
+      "examples": [
+        {
+          "target": "Çox kitab var.",
+          "en": "Kirjoja on paljon."
+        },
+        {
+          "target": "Heç bir kitab yoxdur.",
+          "en": "Ei ole yhtään kirjaa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Çox voi tarkoittaa paljon tai vahvistaa seuraavaa ilmausta. Heç bir kuuluu kielteiseen lauseeseen. Huomaa yksikkö ilmauksessa çox kitab."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele täysi ja tyhjä kirjahylly."
+        },
+        {
+          "lang": "az",
+          "text": "Çox kitab var."
+        },
+        {
+          "lang": "fi",
+          "text": "Kirjoja on paljon."
+        },
+        {
+          "lang": "az",
+          "text": "Heç bir kitab yoxdur."
+        },
+        {
+          "lang": "fi",
+          "text": "Ei ole yhtään kirjaa."
+        }
+      ]
+    },
+    "az_welcome": {
+      "grammar": "Siz sopii kohteliaaseen puhutteluun tai usealle kuulijalle. Isäntä toivottaa tervetulleeksi ja vieras vastaa omalla ilmauksellaan.",
+      "child": "Kumpi puhuu ensin ovella, vieras vai vastaanottaja?",
+      "text": "Siz sopii kohteliaaseen puhutteluun tai usealle kuulijalle. Isäntä toivottaa tervetulleeksi ja vieras vastaa omalla ilmauksellaan. Kumpi puhuu ensin ovella, vieras vai vastaanottaja?",
+      "examples": [
+        {
+          "target": "Xoş gəlmisiniz!",
+          "en": "Tervetuloa!"
+        },
+        {
+          "target": "Xoş gördük!",
+          "en": "Kiitos, mukava nähdä!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Siz sopii kohteliaaseen puhutteluun tai usealle kuulijalle. Isäntä toivottaa tervetulleeksi ja vieras vastaa omalla ilmauksellaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Kumpi puhuu ensin ovella, vieras vai vastaanottaja?"
+        },
+        {
+          "lang": "az",
+          "text": "Xoş gəlmisiniz!"
+        },
+        {
+          "lang": "fi",
+          "text": "Tervetuloa!"
+        },
+        {
+          "lang": "az",
+          "text": "Xoş gördük!"
+        },
+        {
+          "lang": "fi",
+          "text": "Kiitos, mukava nähdä!"
+        }
+      ]
+    },
+    "az_courtesy": {
+      "grammar": "Valitse tuttavallinen tai kohtelias muoto tilanteen mukaan. Kiitokseen voi vastata Dəyməz ja anteeksipyyntöön Eybi yoxdur.",
+      "child": "Kuvittele ensin ystävä ja sitten uusi asiakas.",
+      "text": "Valitse tuttavallinen tai kohtelias muoto tilanteen mukaan. Kiitokseen voi vastata Dəyməz ja anteeksipyyntöön Eybi yoxdur. Kuvittele ensin ystävä ja sitten uusi asiakas.",
+      "examples": [
+        {
+          "target": "Çox sağ ol!",
+          "en": "Paljon kiitoksia! (tutulle)"
+        },
+        {
+          "target": "Çox sağ olun!",
+          "en": "Paljon kiitoksia! (kohteliaasti)"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Valitse tuttavallinen tai kohtelias muoto tilanteen mukaan. Kiitokseen voi vastata Dəyməz ja anteeksipyyntöön Eybi yoxdur."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele ensin ystävä ja sitten uusi asiakas."
+        },
+        {
+          "lang": "az",
+          "text": "Çox sağ ol!"
+        },
+        {
+          "lang": "fi",
+          "text": "Paljon kiitoksia! (tutulle)"
+        },
+        {
+          "lang": "az",
+          "text": "Çox sağ olun!"
+        },
+        {
+          "lang": "fi",
+          "text": "Paljon kiitoksia! (kohteliaasti)"
+        }
+      ]
+    },
+    "az_agreement": {
+      "grammar": "Samaa mieltä ollessa persoona näkyy sanassa razıyam. Kiellossa se näkyy sanassa deyiləm.",
+      "child": "Voit hyväksyä ehdotuksen tai olla eri mieltä.",
+      "text": "Samaa mieltä ollessa persoona näkyy sanassa razıyam. Kiellossa se näkyy sanassa deyiləm. Voit hyväksyä ehdotuksen tai olla eri mieltä.",
+      "examples": [
+        {
+          "target": "Razıyam.",
+          "en": "Olen samaa mieltä."
+        },
+        {
+          "target": "Razı deyiləm.",
+          "en": "Olen eri mieltä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Samaa mieltä ollessa persoona näkyy sanassa razıyam. Kiellossa se näkyy sanassa deyiləm."
+        },
+        {
+          "lang": "fi",
+          "text": "Voit hyväksyä ehdotuksen tai olla eri mieltä."
+        },
+        {
+          "lang": "az",
+          "text": "Razıyam."
+        },
+        {
+          "lang": "fi",
+          "text": "Olen samaa mieltä."
+        },
+        {
+          "lang": "az",
+          "text": "Razı deyiləm."
+        },
+        {
+          "lang": "fi",
+          "text": "Olen eri mieltä."
+        }
+      ]
+    },
+    "az_soft_news": {
+      "grammar": "Təəssüf ki johdattaa ikävään uutiseen. Problem deyil voi puolestaan rauhoittaa keskustelukumppania.",
+      "child": "Liput loppuivat. Miten kertoisit sen ystävälle?",
+      "text": "Təəssüf ki johdattaa ikävään uutiseen. Problem deyil voi puolestaan rauhoittaa keskustelukumppania. Liput loppuivat. Miten kertoisit sen ystävälle?",
+      "examples": [
+        {
+          "target": "Təəssüf ki, biletlər qurtarıb.",
+          "en": "Valitettavasti liput ovat loppuneet."
+        },
+        {
+          "target": "Problem deyil.",
+          "en": "Ei haittaa."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Təəssüf ki johdattaa ikävään uutiseen. Problem deyil voi puolestaan rauhoittaa keskustelukumppania."
+        },
+        {
+          "lang": "fi",
+          "text": "Liput loppuivat. Miten kertoisit sen ystävälle?"
+        },
+        {
+          "lang": "az",
+          "text": "Təəssüf ki, biletlər qurtarıb."
+        },
+        {
+          "lang": "fi",
+          "text": "Valitettavasti liput ovat loppuneet."
+        },
+        {
+          "lang": "az",
+          "text": "Problem deyil."
+        },
+        {
+          "lang": "fi",
+          "text": "Ei haittaa."
+        }
+      ]
+    },
+    "az_opinion": {
+      "grammar": "Məncə aloittaa oman arvion. Səncə pyytää kuulijan näkemystä. Huomaa myös rakenne mənə elə gəlir ki.",
+      "child": "Vaihda puhujan mielipide kysymykseksi.",
+      "text": "Məncə aloittaa oman arvion. Səncə pyytää kuulijan näkemystä. Huomaa myös rakenne mənə elə gəlir ki. Vaihda puhujan mielipide kysymykseksi.",
+      "examples": [
+        {
+          "target": "Məncə…",
+          "en": "Minun mielestäni…"
+        },
+        {
+          "target": "Səncə…",
+          "en": "Sinun mielestäsi…"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Məncə aloittaa oman arvion. Səncə pyytää kuulijan näkemystä. Huomaa myös rakenne mənə elə gəlir ki."
+        },
+        {
+          "lang": "fi",
+          "text": "Vaihda puhujan mielipide kysymykseksi."
+        },
+        {
+          "lang": "az",
+          "text": "Məncə…"
+        },
+        {
+          "lang": "fi",
+          "text": "Minun mielestäni…"
+        },
+        {
+          "lang": "az",
+          "text": "Səncə…"
+        },
+        {
+          "lang": "fi",
+          "text": "Sinun mielestäsi…"
+        }
+      ]
+    },
+    "az_reaction": {
+      "grammar": "Lyhyt vastaus voi ilmaista hyväksyntää tai epäilyä. Kysymyksen ja vahvistuksen erottaa usein sävelkulusta.",
+      "child": "Kuuntele yllättyneen kysymyksen ja varman vastauksen eroa.",
+      "text": "Lyhyt vastaus voi ilmaista hyväksyntää tai epäilyä. Kysymyksen ja vahvistuksen erottaa usein sävelkulusta. Kuuntele yllättyneen kysymyksen ja varman vastauksen eroa.",
+      "examples": [
+        {
+          "target": "Doğrudan?",
+          "en": "Ihanko totta?"
+        },
+        {
+          "target": "Bəli, doğrudan!",
+          "en": "Kyllä, ihan totta!"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Lyhyt vastaus voi ilmaista hyväksyntää tai epäilyä. Kysymyksen ja vahvistuksen erottaa usein sävelkulusta."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuuntele yllättyneen kysymyksen ja varman vastauksen eroa."
+        },
+        {
+          "lang": "az",
+          "text": "Doğrudan?"
+        },
+        {
+          "lang": "fi",
+          "text": "Ihanko totta?"
+        },
+        {
+          "lang": "az",
+          "text": "Bəli, doğrudan!"
+        },
+        {
+          "lang": "fi",
+          "text": "Kyllä, ihan totta!"
+        }
+      ]
+    },
+    "az_offers": {
+      "grammar": "Erota avun vastaanottaja sizə ja henkilö, jolta pyydät jotakin, səndən. Jälkimmäinen on tuttavallinen.",
+      "child": "Tarjoatko apua vai pyydätkö palvelusta?",
+      "text": "Erota avun vastaanottaja sizə ja henkilö, jolta pyydät jotakin, səndən. Jälkimmäinen on tuttavallinen. Tarjoatko apua vai pyydätkö palvelusta?",
+      "examples": [
+        {
+          "target": "Sizə necə kömək edə bilərəm?",
+          "en": "Miten voin auttaa teitä?"
+        },
+        {
+          "target": "Səndən bir xahiş edə bilərəm?",
+          "en": "Voinko pyytää sinulta palvelusta?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Erota avun vastaanottaja sizə ja henkilö, jolta pyydät jotakin, səndən. Jälkimmäinen on tuttavallinen."
+        },
+        {
+          "lang": "fi",
+          "text": "Tarjoatko apua vai pyydätkö palvelusta?"
+        },
+        {
+          "lang": "az",
+          "text": "Sizə necə kömək edə bilərəm?"
+        },
+        {
+          "lang": "fi",
+          "text": "Miten voin auttaa teitä?"
+        },
+        {
+          "lang": "az",
+          "text": "Səndən bir xahiş edə bilərəm?"
+        },
+        {
+          "lang": "fi",
+          "text": "Voinko pyytää sinulta palvelusta?"
+        }
+      ]
+    },
+    "az_contrast": {
+      "grammar": "Amma ja lakin tuovat esiin vastakohdan. Əslində voi puolestaan korjata kuulijan käsitystä.",
+      "child": "Mitä kertoisit aurinkoisesta mutta kylmästä päivästä?",
+      "text": "Amma ja lakin tuovat esiin vastakohdan. Əslində voi puolestaan korjata kuulijan käsitystä. Mitä kertoisit aurinkoisesta mutta kylmästä päivästä?",
+      "examples": [
+        {
+          "target": "Hava günəşlidir, amma soyuqdur.",
+          "en": "Sää on aurinkoinen mutta kylmä."
+        },
+        {
+          "target": "Əslində, razıyam.",
+          "en": "Itse asiassa olen samaa mieltä."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Amma ja lakin tuovat esiin vastakohdan. Əslində voi puolestaan korjata kuulijan käsitystä."
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä kertoisit aurinkoisesta mutta kylmästä päivästä?"
+        },
+        {
+          "lang": "az",
+          "text": "Hava günəşlidir, amma soyuqdur."
+        },
+        {
+          "lang": "fi",
+          "text": "Sää on aurinkoinen mutta kylmä."
+        },
+        {
+          "lang": "az",
+          "text": "Əslində, razıyam."
+        },
+        {
+          "lang": "fi",
+          "text": "Itse asiassa olen samaa mieltä."
+        }
+      ]
+    },
+    "az_consequence": {
+      "grammar": "Ona görə də esittelee seurauksen. Deməli tiivistää päätelmän.",
+      "child": "Mistä syystä otit taksin ja mitä siitä seuraa?",
+      "text": "Ona görə də esittelee seurauksen. Deməli tiivistää päätelmän. Mistä syystä otit taksin ja mitä siitä seuraa?",
+      "examples": [
+        {
+          "target": "Yağış yağırdı, ona görə də taksi tutduq.",
+          "en": "Satoi, joten otimme taksin."
+        },
+        {
+          "target": "Deməli, görüşürük.",
+          "en": "Tapaamme siis."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ona görə də esittelee seurauksen. Deməli tiivistää päätelmän."
+        },
+        {
+          "lang": "fi",
+          "text": "Mistä syystä otit taksin ja mitä siitä seuraa?"
+        },
+        {
+          "lang": "az",
+          "text": "Yağış yağırdı, ona görə də taksi tutduq."
+        },
+        {
+          "lang": "fi",
+          "text": "Satoi, joten otimme taksin."
+        },
+        {
+          "lang": "az",
+          "text": "Deməli, görüşürük."
+        },
+        {
+          "lang": "fi",
+          "text": "Tapaamme siis."
+        }
+      ]
+    },
+    "az_addition": {
+      "grammar": "Həm … həm də rinnastaa kaksi asiaa. Məsələn lisää esimerkin ja xüsusilə nostaa yhden asian esiin.",
+      "child": "Kerro ensin kaksi vaihtoehtoa ja painota sitten toista.",
+      "text": "Həm … həm də rinnastaa kaksi asiaa. Məsələn lisää esimerkin ja xüsusilə nostaa yhden asian esiin. Kerro ensin kaksi vaihtoehtoa ja painota sitten toista.",
+      "examples": [
+        {
+          "target": "həm çay, həm də qəhvə",
+          "en": "sekä tee että kahvi"
+        },
+        {
+          "target": "xüsusilə mayda",
+          "en": "varsinkin toukokuussa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Həm … həm də rinnastaa kaksi asiaa. Məsələn lisää esimerkin ja xüsusilə nostaa yhden asian esiin."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin kaksi vaihtoehtoa ja painota sitten toista."
+        },
+        {
+          "lang": "az",
+          "text": "həm çay, həm də qəhvə"
+        },
+        {
+          "lang": "fi",
+          "text": "sekä tee että kahvi"
+        },
+        {
+          "lang": "az",
+          "text": "xüsusilə mayda"
+        },
+        {
+          "lang": "fi",
+          "text": "varsinkin toukokuussa"
+        }
+      ]
+    },
+    "az_which": {
+      "grammar": "Nə kysyy asiaa avoimesti. Hansı rajaa vaihtoehdon esimerkiksi tiettyyn kirjaan. Epäsuorassa kysymyksessä kysymyssana voi jäädä näkyviin.",
+      "child": "Ensin näet jonkun lukevan. Sitten huomaat, että hänellä on kirja.",
+      "text": "Nə kysyy asiaa avoimesti. Hansı rajaa vaihtoehdon esimerkiksi tiettyyn kirjaan. Epäsuorassa kysymyksessä kysymyssana voi jäädä näkyviin. Ensin näet jonkun lukevan. Sitten huomaat, että hänellä on kirja.",
+      "examples": [
+        {
+          "target": "O, nə oxuyur?",
+          "en": "Mitä hän lukee?"
+        },
+        {
+          "target": "O, hansı kitabı oxuyur?",
+          "en": "Mitä kirjaa hän lukee?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Nə kysyy asiaa avoimesti. Hansı rajaa vaihtoehdon esimerkiksi tiettyyn kirjaan. Epäsuorassa kysymyksessä kysymyssana voi jäädä näkyviin."
+        },
+        {
+          "lang": "fi",
+          "text": "Ensin näet jonkun lukevan. Sitten huomaat, että hänellä on kirja."
+        },
+        {
+          "lang": "az",
+          "text": "O, nə oxuyur?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä hän lukee?"
+        },
+        {
+          "lang": "az",
+          "text": "O, hansı kitabı oxuyur?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä kirjaa hän lukee?"
+        }
+      ]
+    },
+    "az_count_measure": {
+      "grammar": "Käytä neçə kun lasket kappaleita. Nə qədər sopii määrään, kestoon ja etäisyyteen. Kellonaikaa kysytään sanan neçə muodoilla.",
+      "child": "Laske lasit ja mittaa vesi.",
+      "text": "Käytä neçə kun lasket kappaleita. Nə qədər sopii määrään, kestoon ja etäisyyteen. Kellonaikaa kysytään sanan neçə muodoilla. Laske lasit ja mittaa vesi.",
+      "examples": [
+        {
+          "target": "neçə kitab",
+          "en": "kuinka monta kirjaa"
+        },
+        {
+          "target": "nə qədər su",
+          "en": "kuinka paljon vettä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Käytä neçə kun lasket kappaleita. Nə qədər sopii määrään, kestoon ja etäisyyteen. Kellonaikaa kysytään sanan neçə muodoilla."
+        },
+        {
+          "lang": "fi",
+          "text": "Laske lasit ja mittaa vesi."
+        },
+        {
+          "lang": "az",
+          "text": "neçə kitab"
+        },
+        {
+          "lang": "fi",
+          "text": "kuinka monta kirjaa"
+        },
+        {
+          "lang": "az",
+          "text": "nə qədər su"
+        },
+        {
+          "lang": "fi",
+          "text": "kuinka paljon vettä"
+        }
+      ]
+    },
+    "az_who_case": {
+      "grammar": "Kim taipuu sen mukaan, onko kyse tekijästä, omistajasta, vastaanottajasta vai jostakin muusta tehtävästä.",
+      "child": "Seuraa avaimen matkaa yhdeltä ihmiseltä toiselle.",
+      "text": "Kim taipuu sen mukaan, onko kyse tekijästä, omistajasta, vastaanottajasta vai jostakin muusta tehtävästä. Seuraa avaimen matkaa yhdeltä ihmiseltä toiselle.",
+      "examples": [
+        {
+          "target": "kimdən",
+          "en": "keneltä"
+        },
+        {
+          "target": "kimə",
+          "en": "kenelle"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kim taipuu sen mukaan, onko kyse tekijästä, omistajasta, vastaanottajasta vai jostakin muusta tehtävästä."
+        },
+        {
+          "lang": "fi",
+          "text": "Seuraa avaimen matkaa yhdeltä ihmiseltä toiselle."
+        },
+        {
+          "lang": "az",
+          "text": "kimdən"
+        },
+        {
+          "lang": "fi",
+          "text": "keneltä"
+        },
+        {
+          "lang": "az",
+          "text": "kimə"
+        },
+        {
+          "lang": "fi",
+          "text": "kenelle"
+        }
+      ]
+    },
+    "az_comparison": {
+      "grammar": "Vertailukohta saa päätteen -dan tai -dən ja daha edeltää vertailtavaa ominaisuutta. Suomen komparatiivi sisältää jo vertailun.",
+      "child": "Kumpi kulkee nopeammin, bussi vai metro?",
+      "text": "Vertailukohta saa päätteen -dan tai -dən ja daha edeltää vertailtavaa ominaisuutta. Suomen komparatiivi sisältää jo vertailun. Kumpi kulkee nopeammin, bussi vai metro?",
+      "examples": [
+        {
+          "target": "avtobusdan daha sürətli",
+          "en": "bussia nopeampi"
+        },
+        {
+          "target": "daha böyük masa",
+          "en": "isompi pöytä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Vertailukohta saa päätteen -dan tai -dən ja daha edeltää vertailtavaa ominaisuutta. Suomen komparatiivi sisältää jo vertailun."
+        },
+        {
+          "lang": "fi",
+          "text": "Kumpi kulkee nopeammin, bussi vai metro?"
+        },
+        {
+          "lang": "az",
+          "text": "avtobusdan daha sürətli"
+        },
+        {
+          "lang": "fi",
+          "text": "bussia nopeampi"
+        },
+        {
+          "lang": "az",
+          "text": "daha böyük masa"
+        },
+        {
+          "lang": "fi",
+          "text": "isompi pöytä"
+        }
+      ]
+    },
+    "az_superlative": {
+      "grammar": "Azerbaidžanissa ən on erillinen sana. Suomen vastine voi vaihtaa vartaloa kuten hyvä ja paras. Muista myös ilmaus ən azı.",
+      "child": "Valitse lyhin reitti kaikkien joukosta.",
+      "text": "Azerbaidžanissa ən on erillinen sana. Suomen vastine voi vaihtaa vartaloa kuten hyvä ja paras. Muista myös ilmaus ən azı. Valitse lyhin reitti kaikkien joukosta.",
+      "examples": [
+        {
+          "target": "ən qısa yol",
+          "en": "lyhin tie"
+        },
+        {
+          "target": "ən yaxşı dostum",
+          "en": "paras ystäväni"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Azerbaidžanissa ən on erillinen sana. Suomen vastine voi vaihtaa vartaloa kuten hyvä ja paras. Muista myös ilmaus ən azı."
+        },
+        {
+          "lang": "fi",
+          "text": "Valitse lyhin reitti kaikkien joukosta."
+        },
+        {
+          "lang": "az",
+          "text": "ən qısa yol"
+        },
+        {
+          "lang": "fi",
+          "text": "lyhin tie"
+        },
+        {
+          "lang": "az",
+          "text": "ən yaxşı dostum"
+        },
+        {
+          "lang": "fi",
+          "text": "paras ystäväni"
+        }
+      ]
+    },
+    "az_describe": {
+      "grammar": "Ominaisuutta voi kuvata eri sanoin. Päätteet -lı ja -sız muunnelmineen muodostavat usein vastaparin.",
+      "child": "Kumpaan teekuppiin sokeri lisättiin?",
+      "text": "Ominaisuutta voi kuvata eri sanoin. Päätteet -lı ja -sız muunnelmineen muodostavat usein vastaparin. Kumpaan teekuppiin sokeri lisättiin?",
+      "examples": [
+        {
+          "target": "şəkərli çay",
+          "en": "sokeroitu tee"
+        },
+        {
+          "target": "şəkərsiz çay",
+          "en": "tee ilman sokeria"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ominaisuutta voi kuvata eri sanoin. Päätteet -lı ja -sız muunnelmineen muodostavat usein vastaparin."
+        },
+        {
+          "lang": "fi",
+          "text": "Kumpaan teekuppiin sokeri lisättiin?"
+        },
+        {
+          "lang": "az",
+          "text": "şəkərli çay"
+        },
+        {
+          "lang": "fi",
+          "text": "sokeroitu tee"
+        },
+        {
+          "lang": "az",
+          "text": "şəkərsiz çay"
+        },
+        {
+          "lang": "fi",
+          "text": "tee ilman sokeria"
+        }
+      ]
+    },
+    "az_seasons": {
+      "grammar": "Erota kevät yaz ja kesä yay. Vuodenajan loppuun voi lisätä ajanilmauksen päätteen. Sateen laadun kertoo sana yağış tai qar.",
+      "child": "Mitä sateen jälkeen jää maahan, vettä vai lunta?",
+      "text": "Erota kevät yaz ja kesä yay. Vuodenajan loppuun voi lisätä ajanilmauksen päätteen. Sateen laadun kertoo sana yağış tai qar. Mitä sateen jälkeen jää maahan, vettä vai lunta?",
+      "examples": [
+        {
+          "target": "Yağış yağır.",
+          "en": "Sataa vettä."
+        },
+        {
+          "target": "Qar yağır.",
+          "en": "Sataa lunta."
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Erota kevät yaz ja kesä yay. Vuodenajan loppuun voi lisätä ajanilmauksen päätteen. Sateen laadun kertoo sana yağış tai qar."
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä sateen jälkeen jää maahan, vettä vai lunta?"
+        },
+        {
+          "lang": "az",
+          "text": "Yağış yağır."
+        },
+        {
+          "lang": "fi",
+          "text": "Sataa vettä."
+        },
+        {
+          "lang": "az",
+          "text": "Qar yağır."
+        },
+        {
+          "lang": "fi",
+          "text": "Sataa lunta."
+        }
+      ]
+    },
+    "az_home_work": {
+      "grammar": "Perheestä ja työstä puhuttaessa omistus näkyy usein sanan lopussa. Monikon tunnus voi edeltää omistusliitettä.",
+      "child": "Kerro ensin yhdestä työstä ja sitten useista työtovereista.",
+      "text": "Perheestä ja työstä puhuttaessa omistus näkyy usein sanan lopussa. Monikon tunnus voi edeltää omistusliitettä. Kerro ensin yhdestä työstä ja sitten useista työtovereista.",
+      "examples": [
+        {
+          "target": "işim",
+          "en": "työni"
+        },
+        {
+          "target": "həmkarlarım",
+          "en": "työtoverini"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Perheestä ja työstä puhuttaessa omistus näkyy usein sanan lopussa. Monikon tunnus voi edeltää omistusliitettä."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin yhdestä työstä ja sitten useista työtovereista."
+        },
+        {
+          "lang": "az",
+          "text": "işim"
+        },
+        {
+          "lang": "fi",
+          "text": "työni"
+        },
+        {
+          "lang": "az",
+          "text": "həmkarlarım"
+        },
+        {
+          "lang": "fi",
+          "text": "työtoverini"
+        }
+      ]
+    },
+    "az_routine": {
+      "grammar": "Aloita päivän kuvailu sanalla əvvəlcə ja jatka sanalla sonra. Toistuvuutta voi ilmaista myös sanalla hər.",
+      "child": "Kuinka usein harrastat liikuntaa?",
+      "text": "Aloita päivän kuvailu sanalla əvvəlcə ja jatka sanalla sonra. Toistuvuutta voi ilmaista myös sanalla hər. Kuinka usein harrastat liikuntaa?",
+      "examples": [
+        {
+          "target": "hər səhər",
+          "en": "joka aamu"
+        },
+        {
+          "target": "həftədə üç dəfə",
+          "en": "kolmesti viikossa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Aloita päivän kuvailu sanalla əvvəlcə ja jatka sanalla sonra. Toistuvuutta voi ilmaista myös sanalla hər."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuinka usein harrastat liikuntaa?"
+        },
+        {
+          "lang": "az",
+          "text": "hər səhər"
+        },
+        {
+          "lang": "fi",
+          "text": "joka aamu"
+        },
+        {
+          "lang": "az",
+          "text": "həftədə üç dəfə"
+        },
+        {
+          "lang": "fi",
+          "text": "kolmesti viikossa"
+        }
+      ]
+    },
+    "az_job_family": {
+      "grammar": "Sanasta iş saa tekijän lisäämällä -çi ja työtä vailla olevan lisäämällä -siz. Verbi işləmək tarkoittaa työskentelyä.",
+      "child": "Etsi sama lyhyt sana työntekijän ja työttömän nimityksistä.",
+      "text": "Sanasta iş saa tekijän lisäämällä -çi ja työtä vailla olevan lisäämällä -siz. Verbi işləmək tarkoittaa työskentelyä. Etsi sama lyhyt sana työntekijän ja työttömän nimityksistä.",
+      "examples": [
+        {
+          "target": "işçi",
+          "en": "työntekijä"
+        },
+        {
+          "target": "işsiz",
+          "en": "työtön"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sanasta iş saa tekijän lisäämällä -çi ja työtä vailla olevan lisäämällä -siz. Verbi işləmək tarkoittaa työskentelyä."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi sama lyhyt sana työntekijän ja työttömän nimityksistä."
+        },
+        {
+          "lang": "az",
+          "text": "işçi"
+        },
+        {
+          "lang": "fi",
+          "text": "työntekijä"
+        },
+        {
+          "lang": "az",
+          "text": "işsiz"
+        },
+        {
+          "lang": "fi",
+          "text": "työtön"
+        }
+      ]
+    },
+    "az_write_family": {
+      "grammar": "Yazmaq tarkoittaa kirjoittamista. Erota siitä muodostettu kirjoitus ja sen tekijää tarkoittava sana. Yazıçı tarkoittaa erityisesti kirjailijaa.",
+      "child": "Kumpi voi allekirjoittaa tekstin?",
+      "text": "Yazmaq tarkoittaa kirjoittamista. Erota siitä muodostettu kirjoitus ja sen tekijää tarkoittava sana. Yazıçı tarkoittaa erityisesti kirjailijaa. Kumpi voi allekirjoittaa tekstin?",
+      "examples": [
+        {
+          "target": "yazı",
+          "en": "kirjoitus"
+        },
+        {
+          "target": "yazıçı",
+          "en": "kirjailija"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Yazmaq tarkoittaa kirjoittamista. Erota siitä muodostettu kirjoitus ja sen tekijää tarkoittava sana. Yazıçı tarkoittaa erityisesti kirjailijaa."
+        },
+        {
+          "lang": "fi",
+          "text": "Kumpi voi allekirjoittaa tekstin?"
+        },
+        {
+          "lang": "az",
+          "text": "yazı"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjoitus"
+        },
+        {
+          "lang": "az",
+          "text": "yazıçı"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjailija"
+        }
+      ]
+    },
+    "az_knowledge": {
+      "grammar": "Bilmək ilmaisee tietämistä. Bilik nimeää tiedon ja bilikli kuvaa tietävää ihmistä. Myös sanaan söz voi liittyä johdin.",
+      "child": "Mikä sana tarkoittaa tietoa ja mikä kuvaa opettajaa?",
+      "text": "Bilmək ilmaisee tietämistä. Bilik nimeää tiedon ja bilikli kuvaa tietävää ihmistä. Myös sanaan söz voi liittyä johdin. Mikä sana tarkoittaa tietoa ja mikä kuvaa opettajaa?",
+      "examples": [
+        {
+          "target": "bilik",
+          "en": "tieto"
+        },
+        {
+          "target": "bilikli müəllim",
+          "en": "asiantunteva opettaja"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Bilmək ilmaisee tietämistä. Bilik nimeää tiedon ja bilikli kuvaa tietävää ihmistä. Myös sanaan söz voi liittyä johdin."
+        },
+        {
+          "lang": "fi",
+          "text": "Mikä sana tarkoittaa tietoa ja mikä kuvaa opettajaa?"
+        },
+        {
+          "lang": "az",
+          "text": "bilik"
+        },
+        {
+          "lang": "fi",
+          "text": "tieto"
+        },
+        {
+          "lang": "az",
+          "text": "bilikli müəllim"
+        },
+        {
+          "lang": "fi",
+          "text": "asiantunteva opettaja"
+        }
+      ]
+    },
+    "az_reader": {
+      "grammar": "Lukijaa ja kuljettajaa tarkoittavat sanat liittyvät vastaavia tekoja ilmaiseviin verbeihin. Vertaa myös vokaaleja.",
+      "child": "Mitä lukija tekee ja mitä kuljettaja tekee?",
+      "text": "Lukijaa ja kuljettajaa tarkoittavat sanat liittyvät vastaavia tekoja ilmaiseviin verbeihin. Vertaa myös vokaaleja. Mitä lukija tekee ja mitä kuljettaja tekee?",
+      "examples": [
+        {
+          "target": "oxumaq — oxucu",
+          "en": "lukea — lukija"
+        },
+        {
+          "target": "sürmək — sürücü",
+          "en": "ajaa — kuljettaja"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Lukijaa ja kuljettajaa tarkoittavat sanat liittyvät vastaavia tekoja ilmaiseviin verbeihin. Vertaa myös vokaaleja."
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä lukija tekee ja mitä kuljettaja tekee?"
+        },
+        {
+          "lang": "az",
+          "text": "oxumaq — oxucu"
+        },
+        {
+          "lang": "fi",
+          "text": "lukea — lukija"
+        },
+        {
+          "lang": "az",
+          "text": "sürmək — sürücü"
+        },
+        {
+          "lang": "fi",
+          "text": "ajaa — kuljettaja"
+        }
+      ]
+    },
+    "az_start_family": {
+      "grammar": "Başlamaq kertoo alkamisesta ja başlanğıc nimeää alun. Başlıq voi tarkoittaa otsikkoa. Tarkista merkitys asiayhteydestä myös silloin, kun alku näyttää tutulta.",
+      "child": "Otsikko ja alku ovat eri asioita kirjassa.",
+      "text": "Başlamaq kertoo alkamisesta ja başlanğıc nimeää alun. Başlıq voi tarkoittaa otsikkoa. Tarkista merkitys asiayhteydestä myös silloin, kun alku näyttää tutulta. Otsikko ja alku ovat eri asioita kirjassa.",
+      "examples": [
+        {
+          "target": "başlanğıc",
+          "en": "alku"
+        },
+        {
+          "target": "başlıq",
+          "en": "otsikko"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Başlamaq kertoo alkamisesta ja başlanğıc nimeää alun. Başlıq voi tarkoittaa otsikkoa. Tarkista merkitys asiayhteydestä myös silloin, kun alku näyttää tutulta."
+        },
+        {
+          "lang": "fi",
+          "text": "Otsikko ja alku ovat eri asioita kirjassa."
+        },
+        {
+          "lang": "az",
+          "text": "başlanğıc"
+        },
+        {
+          "lang": "fi",
+          "text": "alku"
+        },
+        {
+          "lang": "az",
+          "text": "başlıq"
+        },
+        {
+          "lang": "fi",
+          "text": "otsikko"
+        }
+      ]
+    },
+    "az_favourite": {
+      "grammar": "Sevimli kuvaa jotakin pidettyä. Ilmauksessa sevimli şəhərim omistus näkyy sanassa şəhərim ja lauseen lopussa on vielä -dir.",
+      "child": "Kerro ensin kaupunkisi ja lisää sitten, että se on suosikkisi.",
+      "text": "Sevimli kuvaa jotakin pidettyä. Ilmauksessa sevimli şəhərim omistus näkyy sanassa şəhərim ja lauseen lopussa on vielä -dir. Kerro ensin kaupunkisi ja lisää sitten, että se on suosikkisi.",
+      "examples": [
+        {
+          "target": "şəhərim",
+          "en": "kaupunkini"
+        },
+        {
+          "target": "sevimli şəhərim",
+          "en": "lempikaupunkini"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sevimli kuvaa jotakin pidettyä. Ilmauksessa sevimli şəhərim omistus näkyy sanassa şəhərim ja lauseen lopussa on vielä -dir."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin kaupunkisi ja lisää sitten, että se on suosikkisi."
+        },
+        {
+          "lang": "az",
+          "text": "şəhərim"
+        },
+        {
+          "lang": "fi",
+          "text": "kaupunkini"
+        },
+        {
+          "lang": "az",
+          "text": "sevimli şəhərim"
+        },
+        {
+          "lang": "fi",
+          "text": "lempikaupunkini"
+        }
+      ]
+    },
+    "az_word_build_2": {
+      "grammar": "Ammattia kuvaavan johtimen muoto riippuu viimeisestä vokaalista. Kirjailijaa tarkoittavassa sanassa on -çı ja kuljettajaa tarkoittavassa -cü. Paikkaa voi ilmaista yhdyssanan osa xana.",
+      "child": "Kuvittele kirjasto ja sen työntekijä. Kun lisäät kirjaston nimeen -çı, saat henkilön.",
+      "text": "Ammattia kuvaavan johtimen muoto riippuu viimeisestä vokaalista. Kirjailijaa tarkoittavassa sanassa on -çı ja kuljettajaa tarkoittavassa -cü. Paikkaa voi ilmaista yhdyssanan osa xana. Kuvittele kirjasto ja sen työntekijä. Kun lisäät kirjaston nimeen -çı, saat henkilön.",
+      "examples": [
+        {
+          "target": "kitabxana",
+          "en": "kirjasto"
+        },
+        {
+          "target": "kitabxanaçı",
+          "en": "kirjastonhoitaja"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ammattia kuvaavan johtimen muoto riippuu viimeisestä vokaalista. Kirjailijaa tarkoittavassa sanassa on -çı ja kuljettajaa tarkoittavassa -cü. Paikkaa voi ilmaista yhdyssanan osa xana."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kirjasto ja sen työntekijä. Kun lisäät kirjaston nimeen -çı, saat henkilön."
+        },
+        {
+          "lang": "az",
+          "text": "kitabxana"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjasto"
+        },
+        {
+          "lang": "az",
+          "text": "kitabxanaçı"
+        },
+        {
+          "lang": "fi",
+          "text": "kirjastonhoitaja"
+        }
+      ]
+    },
+    "az_word_build_3": {
+      "grammar": "Suomen päätettä -uus tai -yys vastaa usein -lıq, -lik, -luq tai -lük. Vokaalilla alkavan päätteen edellä loppu voi muuttua, kuten parissa dostluq ja dostluğumuz.",
+      "child": "Ajattele ensin ystävää ja sitten sitä, mikä teitä yhdistää.",
+      "text": "Suomen päätettä -uus tai -yys vastaa usein -lıq, -lik, -luq tai -lük. Vokaalilla alkavan päätteen edellä loppu voi muuttua, kuten parissa dostluq ja dostluğumuz. Ajattele ensin ystävää ja sitten sitä, mikä teitä yhdistää.",
+      "examples": [
+        {
+          "target": "dost",
+          "en": "ystävä"
+        },
+        {
+          "target": "dostluq",
+          "en": "ystävyys"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen päätettä -uus tai -yys vastaa usein -lıq, -lik, -luq tai -lük. Vokaalilla alkavan päätteen edellä loppu voi muuttua, kuten parissa dostluq ja dostluğumuz."
+        },
+        {
+          "lang": "fi",
+          "text": "Ajattele ensin ystävää ja sitten sitä, mikä teitä yhdistää."
+        },
+        {
+          "lang": "az",
+          "text": "dost"
+        },
+        {
+          "lang": "fi",
+          "text": "ystävä"
+        },
+        {
+          "lang": "az",
+          "text": "dostluq"
+        },
+        {
+          "lang": "fi",
+          "text": "ystävyys"
+        }
+      ]
+    },
+    "az_word_build_4": {
+      "grammar": "Johtimet -lı ja -sız muunnelmineen ilmaisevat usein, onko jotakin mukana. Suomen sana ilmainen vastaa sanaa pulsuz, joka tarkoittaa kirjaimellisesti rahatta.",
+      "child": "Kuvittele kaksi kuppia. Vain toiseen kaadetaan maitoa.",
+      "text": "Johtimet -lı ja -sız muunnelmineen ilmaisevat usein, onko jotakin mukana. Suomen sana ilmainen vastaa sanaa pulsuz, joka tarkoittaa kirjaimellisesti rahatta. Kuvittele kaksi kuppia. Vain toiseen kaadetaan maitoa.",
+      "examples": [
+        {
+          "target": "südlü qəhvə",
+          "en": "maitokahvi"
+        },
+        {
+          "target": "südsüz qəhvə",
+          "en": "kahvi ilman maitoa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Johtimet -lı ja -sız muunnelmineen ilmaisevat usein, onko jotakin mukana. Suomen sana ilmainen vastaa sanaa pulsuz, joka tarkoittaa kirjaimellisesti rahatta."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kaksi kuppia. Vain toiseen kaadetaan maitoa."
+        },
+        {
+          "lang": "az",
+          "text": "südlü qəhvə"
+        },
+        {
+          "lang": "fi",
+          "text": "maitokahvi"
+        },
+        {
+          "lang": "az",
+          "text": "südsüz qəhvə"
+        },
+        {
+          "lang": "fi",
+          "text": "kahvi ilman maitoa"
+        }
+      ]
+    },
+    "az_word_build_5": {
+      "grammar": "Suomen yhdyssanaa voi vastata kaksi sanaa. Ilmauksessa hava limanı jälkimmäinen sana saa päätteen -ı. Myös yksi suomalainen verbi voi tarvita sanaparin, kuten zəng etmək.",
+      "child": "Etsi ensin paikkaa tarkoittava pari ja sitten tekemistä tarkoittava pari.",
+      "text": "Suomen yhdyssanaa voi vastata kaksi sanaa. Ilmauksessa hava limanı jälkimmäinen sana saa päätteen -ı. Myös yksi suomalainen verbi voi tarvita sanaparin, kuten zəng etmək. Etsi ensin paikkaa tarkoittava pari ja sitten tekemistä tarkoittava pari.",
+      "examples": [
+        {
+          "target": "hava limanı",
+          "en": "lentoasema"
+        },
+        {
+          "target": "kömək etmək",
+          "en": "auttaa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen yhdyssanaa voi vastata kaksi sanaa. Ilmauksessa hava limanı jälkimmäinen sana saa päätteen -ı. Myös yksi suomalainen verbi voi tarvita sanaparin, kuten zəng etmək."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi ensin paikkaa tarkoittava pari ja sitten tekemistä tarkoittava pari."
+        },
+        {
+          "lang": "az",
+          "text": "hava limanı"
+        },
+        {
+          "lang": "fi",
+          "text": "lentoasema"
+        },
+        {
+          "lang": "az",
+          "text": "kömək etmək"
+        },
+        {
+          "lang": "fi",
+          "text": "auttaa"
+        }
+      ]
+    },
+    "az_word_build_6": {
+      "grammar": "Toisto voi ilmaista tapaa tai tiheyttä. Tekijää kuvaava -an tai -ən tulee suomen va- tai vä-partisiipin tavoin ennen pääsanaa. Ilmauksen voi suomentaa myös joka-lauseella.",
+      "child": "Kysy ensin miten ja sitten kuka. Etsi jälkimmäisessä vastauksessa kuvattu ihminen.",
+      "text": "Toisto voi ilmaista tapaa tai tiheyttä. Tekijää kuvaava -an tai -ən tulee suomen va- tai vä-partisiipin tavoin ennen pääsanaa. Ilmauksen voi suomentaa myös joka-lauseella. Kysy ensin miten ja sitten kuka. Etsi jälkimmäisessä vastauksessa kuvattu ihminen.",
+      "examples": [
+        {
+          "target": "tez-tez",
+          "en": "usein"
+        },
+        {
+          "target": "danışan qadın",
+          "en": "puhuva nainen"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Toisto voi ilmaista tapaa tai tiheyttä. Tekijää kuvaava -an tai -ən tulee suomen va- tai vä-partisiipin tavoin ennen pääsanaa. Ilmauksen voi suomentaa myös joka-lauseella."
+        },
+        {
+          "lang": "fi",
+          "text": "Kysy ensin miten ja sitten kuka. Etsi jälkimmäisessä vastauksessa kuvattu ihminen."
+        },
+        {
+          "lang": "az",
+          "text": "tez-tez"
+        },
+        {
+          "lang": "fi",
+          "text": "usein"
+        },
+        {
+          "lang": "az",
+          "text": "danışan qadın"
+        },
+        {
+          "lang": "fi",
+          "text": "puhuva nainen"
+        }
+      ]
+    },
+    "az_first_politeness": {
+      "grammar": "Teitittelyn tunnistaa usein z-äänteestä. Etunimen jäljessä müəllim voi toimia kunnioittavana puhutteluna myös opettajan ammatin ulkopuolella.",
+      "child": "Vertaa ensin tutun ja vieraan kuulumisia kysyviä muotoja.",
+      "text": "Teitittelyn tunnistaa usein z-äänteestä. Etunimen jäljessä müəllim voi toimia kunnioittavana puhutteluna myös opettajan ammatin ulkopuolella. Vertaa ensin tutun ja vieraan kuulumisia kysyviä muotoja.",
+      "examples": [
+        {
+          "target": "Necəsən?",
+          "en": "Mitä sinulle kuuluu?"
+        },
+        {
+          "target": "Necəsiniz?",
+          "en": "Mitä teille kuuluu?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Teitittelyn tunnistaa usein z-äänteestä. Etunimen jäljessä müəllim voi toimia kunnioittavana puhutteluna myös opettajan ammatin ulkopuolella."
+        },
+        {
+          "lang": "fi",
+          "text": "Vertaa ensin tutun ja vieraan kuulumisia kysyviä muotoja."
+        },
+        {
+          "lang": "az",
+          "text": "Necəsən?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä sinulle kuuluu?"
+        },
+        {
+          "lang": "az",
+          "text": "Necəsiniz?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä teille kuuluu?"
+        }
+      ]
+    },
+    "az_origin_work": {
+      "grammar": "Kotiseutua kysyttäessä haralı saa persoonapäätteen. Työtä kysyttäessä nə işlə tarkoittaa suunnilleen minkä työn parissa.",
+      "child": "Kysy ensin kotiseutua ja sitten ammattia.",
+      "text": "Kotiseutua kysyttäessä haralı saa persoonapäätteen. Työtä kysyttäessä nə işlə tarkoittaa suunnilleen minkä työn parissa. Kysy ensin kotiseutua ja sitten ammattia.",
+      "examples": [
+        {
+          "target": "Haralısınız?",
+          "en": "Mistä olette kotoisin?"
+        },
+        {
+          "target": "Nə işlə məşğulsunuz?",
+          "en": "Mitä teette työksenne?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kotiseutua kysyttäessä haralı saa persoonapäätteen. Työtä kysyttäessä nə işlə tarkoittaa suunnilleen minkä työn parissa."
+        },
+        {
+          "lang": "fi",
+          "text": "Kysy ensin kotiseutua ja sitten ammattia."
+        },
+        {
+          "lang": "az",
+          "text": "Haralısınız?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mistä olette kotoisin?"
+        },
+        {
+          "lang": "az",
+          "text": "Nə işlə məşğulsunuz?"
+        },
+        {
+          "lang": "fi",
+          "text": "Mitä teette työksenne?"
+        }
+      ]
+    },
+    "az_stay_duration": {
+      "grammar": "Kysymyksessä nə vaxtdan bəri sana bəri vastaa sanaa lähtien. Jatkuvaa oleskelua voi kuvata kestolla ja nykyhetken ilmauksella, vaikka suomessa käytetään perfektiä.",
+      "child": "Erota aloitushetki ja kulunut aika.",
+      "text": "Kysymyksessä nə vaxtdan bəri sana bəri vastaa sanaa lähtien. Jatkuvaa oleskelua voi kuvata kestolla ja nykyhetken ilmauksella, vaikka suomessa käytetään perfektiä. Erota aloitushetki ja kulunut aika.",
+      "examples": [
+        {
+          "target": "iki aydır",
+          "en": "jo kaksi kuukautta"
+        },
+        {
+          "target": "buradayam",
+          "en": "olen täällä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kysymyksessä nə vaxtdan bəri sana bəri vastaa sanaa lähtien. Jatkuvaa oleskelua voi kuvata kestolla ja nykyhetken ilmauksella, vaikka suomessa käytetään perfektiä."
+        },
+        {
+          "lang": "fi",
+          "text": "Erota aloitushetki ja kulunut aika."
+        },
+        {
+          "lang": "az",
+          "text": "iki aydır"
+        },
+        {
+          "lang": "fi",
+          "text": "jo kaksi kuukautta"
+        },
+        {
+          "lang": "az",
+          "text": "buradayam"
+        },
+        {
+          "lang": "fi",
+          "text": "olen täällä"
+        }
+      ]
+    },
+    "az_scene_3_1": {
+      "grammar": "Suomen haluaisin vastaa tässä muotoa istərdim. Ilmaus zəhmət olmasa pehmentää pyyntöä. Armudu kuvaa päärynän muotoista teelasia, ja stəkanda kertoo, missä tee tarjoillaan.",
+      "child": "Valitse ensin astia ja sitten juoma. Lisää lopuksi kohtelias toive.",
+      "text": "Suomen haluaisin vastaa tässä muotoa istərdim. Ilmaus zəhmət olmasa pehmentää pyyntöä. Armudu kuvaa päärynän muotoista teelasia, ja stəkanda kertoo, missä tee tarjoillaan. Valitse ensin astia ja sitten juoma. Lisää lopuksi kohtelias toive.",
+      "examples": [
+        {
+          "target": "armudu stəkanda",
+          "en": "päärynän muotoisessa lasissa"
+        },
+        {
+          "target": "çay istərdim",
+          "en": "haluaisin teetä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen haluaisin vastaa tässä muotoa istərdim. Ilmaus zəhmət olmasa pehmentää pyyntöä. Armudu kuvaa päärynän muotoista teelasia, ja stəkanda kertoo, missä tee tarjoillaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Valitse ensin astia ja sitten juoma. Lisää lopuksi kohtelias toive."
+        },
+        {
+          "lang": "az",
+          "text": "armudu stəkanda"
+        },
+        {
+          "lang": "fi",
+          "text": "päärynän muotoisessa lasissa"
+        },
+        {
+          "lang": "az",
+          "text": "çay istərdim"
+        },
+        {
+          "lang": "fi",
+          "text": "haluaisin teetä"
+        }
+      ]
+    },
+    "az_scene_3_2": {
+      "grammar": "Suomessa sanotaan kaksi kiloa omenoita. Ilmauksessa iki kilo alma sekä mitta että hedelmä ovat yksikössä. Kysy hintaa sanalla neçəyədir. Manat jakautuu sataan qəpikiin.",
+      "child": "Sano ensin määrä ja mitta ja nimeä lopuksi ostos.",
+      "text": "Suomessa sanotaan kaksi kiloa omenoita. Ilmauksessa iki kilo alma sekä mitta että hedelmä ovat yksikössä. Kysy hintaa sanalla neçəyədir. Manat jakautuu sataan qəpikiin. Sano ensin määrä ja mitta ja nimeä lopuksi ostos.",
+      "examples": [
+        {
+          "target": "bir kilo nar",
+          "en": "kilo granaattiomenia"
+        },
+        {
+          "target": "iki kilo alma",
+          "en": "kaksi kiloa omenoita"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomessa sanotaan kaksi kiloa omenoita. Ilmauksessa iki kilo alma sekä mitta että hedelmä ovat yksikössä. Kysy hintaa sanalla neçəyədir. Manat jakautuu sataan qəpikiin."
+        },
+        {
+          "lang": "fi",
+          "text": "Sano ensin määrä ja mitta ja nimeä lopuksi ostos."
+        },
+        {
+          "lang": "az",
+          "text": "bir kilo nar"
+        },
+        {
+          "lang": "fi",
+          "text": "kilo granaattiomenia"
+        },
+        {
+          "lang": "az",
+          "text": "iki kilo alma"
+        },
+        {
+          "lang": "fi",
+          "text": "kaksi kiloa omenoita"
+        }
+      ]
+    },
+    "az_scene_4_1": {
+      "grammar": "Suomen minulla on pää kipeä ilmaistaan nimeämällä oma ruumiinosa ja kertomalla, että siihen sattuu. Sanan baş lopussa -ım vastaa suomen omistusliitettä -ni. Avunpyynnössä çağırın on kohtelias tai usealle osoitettu käsky.",
+      "child": "Osoita ensin kipukohtaa. Kerro sitten, mikä ruumiinosa on kipeä.",
+      "text": "Suomen minulla on pää kipeä ilmaistaan nimeämällä oma ruumiinosa ja kertomalla, että siihen sattuu. Sanan baş lopussa -ım vastaa suomen omistusliitettä -ni. Avunpyynnössä çağırın on kohtelias tai usealle osoitettu käsky. Osoita ensin kipukohtaa. Kerro sitten, mikä ruumiinosa on kipeä.",
+      "examples": [
+        {
+          "target": "başım ağrıyır",
+          "en": "päätäni särkee"
+        },
+        {
+          "target": "boğazım ağrıyır",
+          "en": "kurkkuni on kipeä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen minulla on pää kipeä ilmaistaan nimeämällä oma ruumiinosa ja kertomalla, että siihen sattuu. Sanan baş lopussa -ım vastaa suomen omistusliitettä -ni. Avunpyynnössä çağırın on kohtelias tai usealle osoitettu käsky."
+        },
+        {
+          "lang": "fi",
+          "text": "Osoita ensin kipukohtaa. Kerro sitten, mikä ruumiinosa on kipeä."
+        },
+        {
+          "lang": "az",
+          "text": "başım ağrıyır"
+        },
+        {
+          "lang": "fi",
+          "text": "päätäni särkee"
+        },
+        {
+          "lang": "az",
+          "text": "boğazım ağrıyır"
+        },
+        {
+          "lang": "fi",
+          "text": "kurkkuni on kipeä"
+        }
+      ]
+    },
+    "az_scene_4_2": {
+      "grammar": "Suomen voisitteko voidaan ilmaista liittämällä tekemiseen bilmək ja teitittelymuoto. Gəlin ja monikon ensimmäisen persoonan kehotus kuten baxaq kutsuvat muut mukaan.",
+      "child": "Kun et kuule sanaa, pyydä ensin toistoa ja sitten kirjoittamista.",
+      "text": "Suomen voisitteko voidaan ilmaista liittämällä tekemiseen bilmək ja teitittelymuoto. Gəlin ja monikon ensimmäisen persoonan kehotus kuten baxaq kutsuvat muut mukaan. Kun et kuule sanaa, pyydä ensin toistoa ja sitten kirjoittamista.",
+      "examples": [
+        {
+          "target": "təkrar edə bilərsiniz?",
+          "en": "voisitteko toistaa?"
+        },
+        {
+          "target": "yaza bilərsiniz?",
+          "en": "voisitteko kirjoittaa?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen voisitteko voidaan ilmaista liittämällä tekemiseen bilmək ja teitittelymuoto. Gəlin ja monikon ensimmäisen persoonan kehotus kuten baxaq kutsuvat muut mukaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Kun et kuule sanaa, pyydä ensin toistoa ja sitten kirjoittamista."
+        },
+        {
+          "lang": "az",
+          "text": "təkrar edə bilərsiniz?"
+        },
+        {
+          "lang": "fi",
+          "text": "voisitteko toistaa?"
+        },
+        {
+          "lang": "az",
+          "text": "yaza bilərsiniz?"
+        },
+        {
+          "lang": "fi",
+          "text": "voisitteko kirjoittaa?"
+        }
+      ]
+    },
+    "az_scene_5_1": {
+      "grammar": "Suomen pöydän alla ja azerbaidžanin masanın altında alkavat genetiivillä. Jälkimmäiseen sanaan liittyvät omistus ja paikka. Rakenteessa alt-ı-n-da n yhdistää omistusmuodon paikallissijaan.",
+      "child": "Kuvittele pöytä. Siirrä katse pöydän päältä sen alle.",
+      "text": "Suomen pöydän alla ja azerbaidžanin masanın altında alkavat genetiivillä. Jälkimmäiseen sanaan liittyvät omistus ja paikka. Rakenteessa alt-ı-n-da n yhdistää omistusmuodon paikallissijaan. Kuvittele pöytä. Siirrä katse pöydän päältä sen alle.",
+      "examples": [
+        {
+          "target": "masanın üstündə",
+          "en": "pöydän päällä"
+        },
+        {
+          "target": "masanın altında",
+          "en": "pöydän alla"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen pöydän alla ja azerbaidžanin masanın altında alkavat genetiivillä. Jälkimmäiseen sanaan liittyvät omistus ja paikka. Rakenteessa alt-ı-n-da n yhdistää omistusmuodon paikallissijaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele pöytä. Siirrä katse pöydän päältä sen alle."
+        },
+        {
+          "lang": "az",
+          "text": "masanın üstündə"
+        },
+        {
+          "lang": "fi",
+          "text": "pöydän päällä"
+        },
+        {
+          "lang": "az",
+          "text": "masanın altında"
+        },
+        {
+          "lang": "fi",
+          "text": "pöydän alla"
+        }
+      ]
+    },
+    "az_scene_5_2": {
+      "grammar": "Suomen alle, alla ja alta erottavat suunnan ja paikan. Sama ero näkyy muodoissa altına, altında ja altından. Kaupungin nimeen suunta voidaan merkitä suoraan, kuten Bakıdan ja Bakıya.",
+      "child": "Kysy ensin, mistä lähdet. Kerro vasta sitten, minne menet.",
+      "text": "Suomen alle, alla ja alta erottavat suunnan ja paikan. Sama ero näkyy muodoissa altına, altında ja altından. Kaupungin nimeen suunta voidaan merkitä suoraan, kuten Bakıdan ja Bakıya. Kysy ensin, mistä lähdet. Kerro vasta sitten, minne menet.",
+      "examples": [
+        {
+          "target": "çantanın içinə",
+          "en": "laukun sisään"
+        },
+        {
+          "target": "çantanın içindən",
+          "en": "laukun sisältä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen alle, alla ja alta erottavat suunnan ja paikan. Sama ero näkyy muodoissa altına, altında ja altından. Kaupungin nimeen suunta voidaan merkitä suoraan, kuten Bakıdan ja Bakıya."
+        },
+        {
+          "lang": "fi",
+          "text": "Kysy ensin, mistä lähdet. Kerro vasta sitten, minne menet."
+        },
+        {
+          "lang": "az",
+          "text": "çantanın içinə"
+        },
+        {
+          "lang": "fi",
+          "text": "laukun sisään"
+        },
+        {
+          "lang": "az",
+          "text": "çantanın içindən"
+        },
+        {
+          "lang": "fi",
+          "text": "laukun sisältä"
+        }
+      ]
+    },
+    "az_exchange_1_1": {
+      "grammar": "Pyyntö istərdinizmi vastaa suomen kohteliasta kysymystä haluaisitteko. Ilmauksessa sizə uyğundur sopiva aika sopii jollekin, joten henkilö saa suunnan päätteen kuten suomen sanassa teille.",
+      "child": "Kerro ensin, mikä päivä sopii. Sovi kellonajasta vasta sen jälkeen.",
+      "text": "Pyyntö istərdinizmi vastaa suomen kohteliasta kysymystä haluaisitteko. Ilmauksessa sizə uyğundur sopiva aika sopii jollekin, joten henkilö saa suunnan päätteen kuten suomen sanassa teille. Kerro ensin, mikä päivä sopii. Sovi kellonajasta vasta sen jälkeen.",
+      "examples": [
+        {
+          "target": "gəlmək istərdinizmi?",
+          "en": "haluaisitteko tulla?"
+        },
+        {
+          "target": "böyük məmnuniyyətlə",
+          "en": "oikein mielelläni"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Pyyntö istərdinizmi vastaa suomen kohteliasta kysymystä haluaisitteko. Ilmauksessa sizə uyğundur sopiva aika sopii jollekin, joten henkilö saa suunnan päätteen kuten suomen sanassa teille."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin, mikä päivä sopii. Sovi kellonajasta vasta sen jälkeen."
+        },
+        {
+          "lang": "az",
+          "text": "gəlmək istərdinizmi?"
+        },
+        {
+          "lang": "fi",
+          "text": "haluaisitteko tulla?"
+        },
+        {
+          "lang": "az",
+          "text": "böyük məmnuniyyətlə"
+        },
+        {
+          "lang": "fi",
+          "text": "oikein mielelläni"
+        }
+      ]
+    },
+    "az_exchange_1_2": {
+      "grammar": "Məncə esittelee oman mielipiteen. Kun olet samaa mieltä jonkun kanssa, liitä henkilöön -la tai -lə. Sizinlə vastaa suomen sanaa kanssanne.",
+      "child": "Voit sanoa ymmärtäväsi toista ja silti kertoa eriävän mielipiteen.",
+      "text": "Məncə esittelee oman mielipiteen. Kun olet samaa mieltä jonkun kanssa, liitä henkilöön -la tai -lə. Sizinlə vastaa suomen sanaa kanssanne. Voit sanoa ymmärtäväsi toista ja silti kertoa eriävän mielipiteen.",
+      "examples": [
+        {
+          "target": "sizinlə",
+          "en": "kanssanne"
+        },
+        {
+          "target": "qismən razıyam",
+          "en": "olen osittain samaa mieltä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Məncə esittelee oman mielipiteen. Kun olet samaa mieltä jonkun kanssa, liitä henkilöön -la tai -lə. Sizinlə vastaa suomen sanaa kanssanne."
+        },
+        {
+          "lang": "fi",
+          "text": "Voit sanoa ymmärtäväsi toista ja silti kertoa eriävän mielipiteen."
+        },
+        {
+          "lang": "az",
+          "text": "sizinlə"
+        },
+        {
+          "lang": "fi",
+          "text": "kanssanne"
+        },
+        {
+          "lang": "az",
+          "text": "qismən razıyam"
+        },
+        {
+          "lang": "fi",
+          "text": "olen osittain samaa mieltä"
+        }
+      ]
+    },
+    "az_exchange_1_3": {
+      "grammar": "Əvvəlcə ja sonra järjestävät tapahtumat ajassa. İmiş voi tässä ilmaista jälkeenpäin havaittua asiaa. Suomen olipa välittää yllätyksen, vaikka kielten muodot eroavat toisistaan.",
+      "child": "Kerro ensin mitä tapahtui, sitten miten reagoit. Kysy lopuksi toisen kuulumisia.",
+      "text": "Əvvəlcə ja sonra järjestävät tapahtumat ajassa. İmiş voi tässä ilmaista jälkeenpäin havaittua asiaa. Suomen olipa välittää yllätyksen, vaikka kielten muodot eroavat toisistaan. Kerro ensin mitä tapahtui, sitten miten reagoit. Kysy lopuksi toisen kuulumisia.",
+      "examples": [
+        {
+          "target": "əvvəlcə",
+          "en": "ensin"
+        },
+        {
+          "target": "qısası",
+          "en": "lyhyesti sanottuna"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Əvvəlcə ja sonra järjestävät tapahtumat ajassa. İmiş voi tässä ilmaista jälkeenpäin havaittua asiaa. Suomen olipa välittää yllätyksen, vaikka kielten muodot eroavat toisistaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin mitä tapahtui, sitten miten reagoit. Kysy lopuksi toisen kuulumisia."
+        },
+        {
+          "lang": "az",
+          "text": "əvvəlcə"
+        },
+        {
+          "lang": "fi",
+          "text": "ensin"
+        },
+        {
+          "lang": "az",
+          "text": "qısası"
+        },
+        {
+          "lang": "fi",
+          "text": "lyhyesti sanottuna"
+        }
+      ]
+    },
+    "az_exchange_2_1": {
+      "grammar": "Suorassa lainauksessa sana deyə voi yhdistää repliikin kertojan verbiin. Suomen kysyi ja vastasi tulevat tässä repliikin jälkeen. Div on tämän sadun jättiläinen.",
+      "child": "Vaihda ääntä, kun jättiläinen kysyy. Palaa kertojan ääneen, kun kerrot kuka vastasi.",
+      "text": "Suorassa lainauksessa sana deyə voi yhdistää repliikin kertojan verbiin. Suomen kysyi ja vastasi tulevat tässä repliikin jälkeen. Div on tämän sadun jättiläinen. Vaihda ääntä, kun jättiläinen kysyy. Palaa kertojan ääneen, kun kerrot kuka vastasi.",
+      "examples": [
+        {
+          "target": "deyə soruşdu",
+          "en": "hän kysyi"
+        },
+        {
+          "target": "deyə cavab verdi",
+          "en": "hän vastasi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suorassa lainauksessa sana deyə voi yhdistää repliikin kertojan verbiin. Suomen kysyi ja vastasi tulevat tässä repliikin jälkeen. Div on tämän sadun jättiläinen."
+        },
+        {
+          "lang": "fi",
+          "text": "Vaihda ääntä, kun jättiläinen kysyy. Palaa kertojan ääneen, kun kerrot kuka vastasi."
+        },
+        {
+          "lang": "az",
+          "text": "deyə soruşdu"
+        },
+        {
+          "lang": "fi",
+          "text": "hän kysyi"
+        },
+        {
+          "lang": "az",
+          "text": "deyə cavab verdi"
+        },
+        {
+          "lang": "fi",
+          "text": "hän vastasi"
+        }
+      ]
+    },
+    "az_exchange_2_2": {
+      "grammar": "Azerbaidžanin axtarırdı kuvaa meneillään ollutta etsintää. Anladı kertoo oivalluksesta. Suomeksi kummassakin voi olla sama mennyt aikamuoto, joten mieti, mikä oli taustaa ja mikä muutti tilannetta.",
+      "child": "Kuvittele ensin koko kylmä yö ja sitten yksi oivalluksen hetki.",
+      "text": "Azerbaidžanin axtarırdı kuvaa meneillään ollutta etsintää. Anladı kertoo oivalluksesta. Suomeksi kummassakin voi olla sama mennyt aikamuoto, joten mieti, mikä oli taustaa ja mikä muutti tilannetta. Kuvittele ensin koko kylmä yö ja sitten yksi oivalluksen hetki.",
+      "examples": [
+        {
+          "target": "yemək axtarırdı",
+          "en": "etsi ruokaa"
+        },
+        {
+          "target": "anladı",
+          "en": "ymmärsi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Azerbaidžanin axtarırdı kuvaa meneillään ollutta etsintää. Anladı kertoo oivalluksesta. Suomeksi kummassakin voi olla sama mennyt aikamuoto, joten mieti, mikä oli taustaa ja mikä muutti tilannetta."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele ensin koko kylmä yö ja sitten yksi oivalluksen hetki."
+        },
+        {
+          "lang": "az",
+          "text": "yemək axtarırdı"
+        },
+        {
+          "lang": "fi",
+          "text": "etsi ruokaa"
+        },
+        {
+          "lang": "az",
+          "text": "anladı"
+        },
+        {
+          "lang": "fi",
+          "text": "ymmärsi"
+        }
+      ]
+    },
+    "az_exchange_2_3": {
+      "grammar": "Kun suomeksi lainataan naapurilta, azerbaidžanissa käytetään lähtösijaa qonşusundan. Ilmaus borc aldı merkitsee lainaksi ottamista. Palautettaessa tekijä pysyy samana, mutta verbi vaihtuu.",
+      "child": "Seuraa, missä iso ja pieni kattila ovat. Pidä tauko juuri ennen vastausta.",
+      "text": "Kun suomeksi lainataan naapurilta, azerbaidžanissa käytetään lähtösijaa qonşusundan. Ilmaus borc aldı merkitsee lainaksi ottamista. Palautettaessa tekijä pysyy samana, mutta verbi vaihtuu. Seuraa, missä iso ja pieni kattila ovat. Pidä tauko juuri ennen vastausta.",
+      "examples": [
+        {
+          "target": "borc aldı",
+          "en": "otti lainaksi"
+        },
+        {
+          "target": "geri qaytarmadı",
+          "en": "ei palauttanut"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kun suomeksi lainataan naapurilta, azerbaidžanissa käytetään lähtösijaa qonşusundan. Ilmaus borc aldı merkitsee lainaksi ottamista. Palautettaessa tekijä pysyy samana, mutta verbi vaihtuu."
+        },
+        {
+          "lang": "fi",
+          "text": "Seuraa, missä iso ja pieni kattila ovat. Pidä tauko juuri ennen vastausta."
+        },
+        {
+          "lang": "az",
+          "text": "borc aldı"
+        },
+        {
+          "lang": "fi",
+          "text": "otti lainaksi"
+        },
+        {
+          "lang": "az",
+          "text": "geri qaytarmadı"
+        },
+        {
+          "lang": "fi",
+          "text": "ei palauttanut"
+        }
+      ]
+    },
+    "az_exchange_2_4": {
+      "grammar": "Özümə viittaa puhujaan itseensä ja özünə tässä kertomuksen päähenkilöön. Suomessa itselleni ja itselleen ilmaisevat saman eron. Kun vaihdat kertojasta puhujaksi, vaihda myös persoona.",
+      "child": "Kerro ensin, mitä hän etsii itselleen. Vastaa sitten hänen omalla äänellään.",
+      "text": "Özümə viittaa puhujaan itseensä ja özünə tässä kertomuksen päähenkilöön. Suomessa itselleni ja itselleen ilmaisevat saman eron. Kun vaihdat kertojasta puhujaksi, vaihda myös persoona. Kerro ensin, mitä hän etsii itselleen. Vastaa sitten hänen omalla äänellään.",
+      "examples": [
+        {
+          "target": "özümə",
+          "en": "itselleni"
+        },
+        {
+          "target": "özünə",
+          "en": "itselleen"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Özümə viittaa puhujaan itseensä ja özünə tässä kertomuksen päähenkilöön. Suomessa itselleni ja itselleen ilmaisevat saman eron. Kun vaihdat kertojasta puhujaksi, vaihda myös persoona."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin, mitä hän etsii itselleen. Vastaa sitten hänen omalla äänellään."
+        },
+        {
+          "lang": "az",
+          "text": "özümə"
+        },
+        {
+          "lang": "fi",
+          "text": "itselleni"
+        },
+        {
+          "lang": "az",
+          "text": "özünə"
+        },
+        {
+          "lang": "fi",
+          "text": "itselleen"
+        }
+      ]
+    },
+    "az_exchange_3_1": {
+      "grammar": "Paikan nimi saa sijapäätteen. Sanassa Bakıdan loppu on samaa lähtösijaa kuin suomen sanassa Bakusta. Kun ilmauksessa on jo omistusliite, väliin voi tulla n, kuten sanassa meydanından.",
+      "child": "Aloita torilta ja päätä kävely rannalle. Kuuntele, mikä sana kertoo lähtöpaikan.",
+      "text": "Paikan nimi saa sijapäätteen. Sanassa Bakıdan loppu on samaa lähtösijaa kuin suomen sanassa Bakusta. Kun ilmauksessa on jo omistusliite, väliin voi tulla n, kuten sanassa meydanından. Aloita torilta ja päätä kävely rannalle. Kuuntele, mikä sana kertoo lähtöpaikan.",
+      "examples": [
+        {
+          "target": "Fəvvarələr meydanından",
+          "en": "Suihkulähteiden aukiolta"
+        },
+        {
+          "target": "dəniz sahilinə",
+          "en": "merenrantaan"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Paikan nimi saa sijapäätteen. Sanassa Bakıdan loppu on samaa lähtösijaa kuin suomen sanassa Bakusta. Kun ilmauksessa on jo omistusliite, väliin voi tulla n, kuten sanassa meydanından."
+        },
+        {
+          "lang": "fi",
+          "text": "Aloita torilta ja päätä kävely rannalle. Kuuntele, mikä sana kertoo lähtöpaikan."
+        },
+        {
+          "lang": "az",
+          "text": "Fəvvarələr meydanından"
+        },
+        {
+          "lang": "fi",
+          "text": "Suihkulähteiden aukiolta"
+        },
+        {
+          "lang": "az",
+          "text": "dəniz sahilinə"
+        },
+        {
+          "lang": "fi",
+          "text": "merenrantaan"
+        }
+      ]
+    },
+    "az_exchange_3_2": {
+      "grammar": "Limonla ja mürəbbə ilə ilmaisevat, minkä kanssa tee tarjotaan. Yoxsa erottaa kysymyksen vaihtoehdot. Kun molemmat ominaisuudet kuuluvat yhteen, käytä rakennetta həm … həm də, suomeksi sekä … että.",
+      "child": "Kysy ensin haluaako vieras sitruunaa vai hilloa. Kerro sitten kaksi asiaa, jotka kuulit melodiassa.",
+      "text": "Limonla ja mürəbbə ilə ilmaisevat, minkä kanssa tee tarjotaan. Yoxsa erottaa kysymyksen vaihtoehdot. Kun molemmat ominaisuudet kuuluvat yhteen, käytä rakennetta həm … həm də, suomeksi sekä … että. Kysy ensin haluaako vieras sitruunaa vai hilloa. Kerro sitten kaksi asiaa, jotka kuulit melodiassa.",
+      "examples": [
+        {
+          "target": "limonla",
+          "en": "sitruunan kanssa"
+        },
+        {
+          "target": "mürəbbə ilə",
+          "en": "hillon kanssa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Limonla ja mürəbbə ilə ilmaisevat, minkä kanssa tee tarjotaan. Yoxsa erottaa kysymyksen vaihtoehdot. Kun molemmat ominaisuudet kuuluvat yhteen, käytä rakennetta həm … həm də, suomeksi sekä … että."
+        },
+        {
+          "lang": "fi",
+          "text": "Kysy ensin haluaako vieras sitruunaa vai hilloa. Kerro sitten kaksi asiaa, jotka kuulit melodiassa."
+        },
+        {
+          "lang": "az",
+          "text": "limonla"
+        },
+        {
+          "lang": "fi",
+          "text": "sitruunan kanssa"
+        },
+        {
+          "lang": "az",
+          "text": "mürəbbə ilə"
+        },
+        {
+          "lang": "fi",
+          "text": "hillon kanssa"
+        }
+      ]
+    },
+    "az_exchange_3_3": {
+      "grammar": "Suomen ilmausta tunnettu jostakin vastaa tässä məşhurdur ja sitä edeltävä ilə tai sen lyhyt muoto. Kun kuvaat matkaa, erota lähtöpaikan -dan ja määränpään -yə.",
+      "child": "Kuvittele kartalle nuoli Bakusta Şəkiin. Kerro sitten, mistä kohde tunnetaan.",
+      "text": "Suomen ilmausta tunnettu jostakin vastaa tässä məşhurdur ja sitä edeltävä ilə tai sen lyhyt muoto. Kun kuvaat matkaa, erota lähtöpaikan -dan ja määränpään -yə. Kuvittele kartalle nuoli Bakusta Şəkiin. Kerro sitten, mistä kohde tunnetaan.",
+      "examples": [
+        {
+          "target": "Bakıdan",
+          "en": "Bakusta"
+        },
+        {
+          "target": "Şəkiyə",
+          "en": "Şəkiin"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen ilmausta tunnettu jostakin vastaa tässä məşhurdur ja sitä edeltävä ilə tai sen lyhyt muoto. Kun kuvaat matkaa, erota lähtöpaikan -dan ja määränpään -yə."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kartalle nuoli Bakusta Şəkiin. Kerro sitten, mistä kohde tunnetaan."
+        },
+        {
+          "lang": "az",
+          "text": "Bakıdan"
+        },
+        {
+          "lang": "fi",
+          "text": "Bakusta"
+        },
+        {
+          "lang": "az",
+          "text": "Şəkiyə"
+        },
+        {
+          "lang": "fi",
+          "text": "Şəkiin"
+        }
+      ]
+    },
+    "az_exchange_4_1": {
+      "grammar": "Açdım kertoo oman teon. Muoto yağıb voi kertoa myöhemmin havaitusta tuloksesta ja açılıbmış yllätyksenä selvinneestä tapahtumasta. Pelkkä pääte ei aina kerro, kuka näki mitä. Tarkista myös kertojan käyttämät ilmaukset.",
+      "child": "Mieti, näitkö lumen satavan vai huomasitko lumen aamulla.",
+      "text": "Açdım kertoo oman teon. Muoto yağıb voi kertoa myöhemmin havaitusta tuloksesta ja açılıbmış yllätyksenä selvinneestä tapahtumasta. Pelkkä pääte ei aina kerro, kuka näki mitä. Tarkista myös kertojan käyttämät ilmaukset. Mieti, näitkö lumen satavan vai huomasitko lumen aamulla.",
+      "examples": [
+        {
+          "target": "gördüm",
+          "en": "näin"
+        },
+        {
+          "target": "görünür",
+          "en": "nähtävästi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Açdım kertoo oman teon. Muoto yağıb voi kertoa myöhemmin havaitusta tuloksesta ja açılıbmış yllätyksenä selvinneestä tapahtumasta. Pelkkä pääte ei aina kerro, kuka näki mitä. Tarkista myös kertojan käyttämät ilmaukset."
+        },
+        {
+          "lang": "fi",
+          "text": "Mieti, näitkö lumen satavan vai huomasitko lumen aamulla."
+        },
+        {
+          "lang": "az",
+          "text": "gördüm"
+        },
+        {
+          "lang": "fi",
+          "text": "näin"
+        },
+        {
+          "lang": "az",
+          "text": "görünür"
+        },
+        {
+          "lang": "fi",
+          "text": "nähtävästi"
+        }
+      ]
+    },
+    "az_exchange_4_2": {
+      "grammar": "Dedi ki aloittaa usein suomen että-lauseen. Kysymyksessä soruşdu ki voi saada jatkokseen kysymyssanan tai kysymyspäätteen. Suomen onko auki vastaa tässä sanaa açıqdırmı.",
+      "child": "Kuuntele ensin, kertooko vai kysyykö toinen. Valitse sitten sopiva aloitus.",
+      "text": "Dedi ki aloittaa usein suomen että-lauseen. Kysymyksessä soruşdu ki voi saada jatkokseen kysymyssanan tai kysymyspäätteen. Suomen onko auki vastaa tässä sanaa açıqdırmı. Kuuntele ensin, kertooko vai kysyykö toinen. Valitse sitten sopiva aloitus.",
+      "examples": [
+        {
+          "target": "o dedi ki",
+          "en": "hän sanoi, että"
+        },
+        {
+          "target": "o soruşdu ki",
+          "en": "hän kysyi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Dedi ki aloittaa usein suomen että-lauseen. Kysymyksessä soruşdu ki voi saada jatkokseen kysymyssanan tai kysymyspäätteen. Suomen onko auki vastaa tässä sanaa açıqdırmı."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuuntele ensin, kertooko vai kysyykö toinen. Valitse sitten sopiva aloitus."
+        },
+        {
+          "lang": "az",
+          "text": "o dedi ki"
+        },
+        {
+          "lang": "fi",
+          "text": "hän sanoi, että"
+        },
+        {
+          "lang": "az",
+          "text": "o soruşdu ki"
+        },
+        {
+          "lang": "fi",
+          "text": "hän kysyi"
+        }
+      ]
+    },
+    "az_exchange_4_3": {
+      "grammar": "Buna görə esittelee seurauksen. Buna baxmayaraq kertoo, että jotakin tapahtui esteestä huolimatta. Molemmissa buna viittaa juuri edellä kerrottuun asiaan.",
+      "child": "Ruuhka voi selittää metron valinnan. Tuuli taas ei estänyt laivan lähtöä.",
+      "text": "Buna görə esittelee seurauksen. Buna baxmayaraq kertoo, että jotakin tapahtui esteestä huolimatta. Molemmissa buna viittaa juuri edellä kerrottuun asiaan. Ruuhka voi selittää metron valinnan. Tuuli taas ei estänyt laivan lähtöä.",
+      "examples": [
+        {
+          "target": "buna görə",
+          "en": "siksi"
+        },
+        {
+          "target": "buna baxmayaraq",
+          "en": "siitä huolimatta"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Buna görə esittelee seurauksen. Buna baxmayaraq kertoo, että jotakin tapahtui esteestä huolimatta. Molemmissa buna viittaa juuri edellä kerrottuun asiaan."
+        },
+        {
+          "lang": "fi",
+          "text": "Ruuhka voi selittää metron valinnan. Tuuli taas ei estänyt laivan lähtöä."
+        },
+        {
+          "lang": "az",
+          "text": "buna görə"
+        },
+        {
+          "lang": "fi",
+          "text": "siksi"
+        },
+        {
+          "lang": "az",
+          "text": "buna baxmayaraq"
+        },
+        {
+          "lang": "fi",
+          "text": "siitä huolimatta"
+        }
+      ]
+    },
+    "az_assessment_1_1": {
+      "grammar": "Sukunimi on soyad. Omistusliite erottaa sanat adım ja adınız samaan tapaan kuin suomessa nimeni ja nimenne. Ikää ilmaistaan rakenteella yaşım var, vaikka suomeksi sanotaan olen tietyn ikäinen.",
+      "child": "Kuvittele kaksi saraketta lomakkeessa. Kysy toisen nimeä ja vastaa sitten omasta puolestasi.",
+      "text": "Sukunimi on soyad. Omistusliite erottaa sanat adım ja adınız samaan tapaan kuin suomessa nimeni ja nimenne. Ikää ilmaistaan rakenteella yaşım var, vaikka suomeksi sanotaan olen tietyn ikäinen. Kuvittele kaksi saraketta lomakkeessa. Kysy toisen nimeä ja vastaa sitten omasta puolestasi.",
+      "examples": [
+        {
+          "target": "adım",
+          "en": "nimeni"
+        },
+        {
+          "target": "adınız",
+          "en": "nimenne"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sukunimi on soyad. Omistusliite erottaa sanat adım ja adınız samaan tapaan kuin suomessa nimeni ja nimenne. Ikää ilmaistaan rakenteella yaşım var, vaikka suomeksi sanotaan olen tietyn ikäinen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele kaksi saraketta lomakkeessa. Kysy toisen nimeä ja vastaa sitten omasta puolestasi."
+        },
+        {
+          "lang": "az",
+          "text": "adım"
+        },
+        {
+          "lang": "fi",
+          "text": "nimeni"
+        },
+        {
+          "lang": "az",
+          "text": "adınız"
+        },
+        {
+          "lang": "fi",
+          "text": "nimenne"
+        }
+      ]
+    },
+    "az_assessment_1_2": {
+      "grammar": "Sekä suomen puoli kolme että azerbaidžanin üçün yarısı nimeävät seuraavan täyden tunnin. Tapahtuman ajankohtaan liittyy paikallissija. Siksi puoli kahdeksalta on səkkizin yarısında eli 7.30.",
+      "child": "Piirrä kelloon ensin 7.30 ja sitten 8.15. Kummassakin ilmauksessa kuulet kahdeksan eri muodossa.",
+      "text": "Sekä suomen puoli kolme että azerbaidžanin üçün yarısı nimeävät seuraavan täyden tunnin. Tapahtuman ajankohtaan liittyy paikallissija. Siksi puoli kahdeksalta on səkkizin yarısında eli 7.30. Piirrä kelloon ensin 7.30 ja sitten 8.15. Kummassakin ilmauksessa kuulet kahdeksan eri muodossa.",
+      "examples": [
+        {
+          "target": "saat yeddidə",
+          "en": "seitsemältä"
+        },
+        {
+          "target": "saat səkkizin yarısında",
+          "en": "puoli kahdeksalta"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sekä suomen puoli kolme että azerbaidžanin üçün yarısı nimeävät seuraavan täyden tunnin. Tapahtuman ajankohtaan liittyy paikallissija. Siksi puoli kahdeksalta on səkkizin yarısında eli 7.30."
+        },
+        {
+          "lang": "fi",
+          "text": "Piirrä kelloon ensin 7.30 ja sitten 8.15. Kummassakin ilmauksessa kuulet kahdeksan eri muodossa."
+        },
+        {
+          "lang": "az",
+          "text": "saat yeddidə"
+        },
+        {
+          "lang": "fi",
+          "text": "seitsemältä"
+        },
+        {
+          "lang": "az",
+          "text": "saat səkkizin yarısında"
+        },
+        {
+          "lang": "fi",
+          "text": "puoli kahdeksalta"
+        }
+      ]
+    },
+    "az_assessment_1_3": {
+      "grammar": "Kysymyspääte -mı mukautuu vokaaleihin. Muoto bilərəmmi sisältää sekä persoonan että kysymyksen tunnuksen. Suomen voinko alkaa verbillä, mutta azerbaidžanin kysymys voi päättyä tähän muotoon.",
+      "child": "Kokeile sanoa voin ja voinko peräkkäin. Kuuntele jälkimmäisen pitkää m-äännettä.",
+      "text": "Kysymyspääte -mı mukautuu vokaaleihin. Muoto bilərəmmi sisältää sekä persoonan että kysymyksen tunnuksen. Suomen voinko alkaa verbillä, mutta azerbaidžanin kysymys voi päättyä tähän muotoon. Kokeile sanoa voin ja voinko peräkkäin. Kuuntele jälkimmäisen pitkää m-äännettä.",
+      "examples": [
+        {
+          "target": "bilərəm",
+          "en": "voin"
+        },
+        {
+          "target": "bilərəmmi?",
+          "en": "voinko?"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Kysymyspääte -mı mukautuu vokaaleihin. Muoto bilərəmmi sisältää sekä persoonan että kysymyksen tunnuksen. Suomen voinko alkaa verbillä, mutta azerbaidžanin kysymys voi päättyä tähän muotoon."
+        },
+        {
+          "lang": "fi",
+          "text": "Kokeile sanoa voin ja voinko peräkkäin. Kuuntele jälkimmäisen pitkää m-äännettä."
+        },
+        {
+          "lang": "az",
+          "text": "bilərəm"
+        },
+        {
+          "lang": "fi",
+          "text": "voin"
+        },
+        {
+          "lang": "az",
+          "text": "bilərəmmi?"
+        },
+        {
+          "lang": "fi",
+          "text": "voinko?"
+        }
+      ]
+    },
+    "az_assessment_2_1": {
+      "grammar": "Yazılmaq tarkoittaa tässä ilmoittautumista tai ajan varaamista. Lääkärin vastaanotto on həkim qəbulu. Suunta näkyy muodossa qəbuluna kuten suomen sanassa vastaanotolle.",
+      "child": "Valitse ensin palvelu, sitten sopiva ajankohta. Harjoittele lopuksi lyhyttä kiitosta.",
+      "text": "Yazılmaq tarkoittaa tässä ilmoittautumista tai ajan varaamista. Lääkärin vastaanotto on həkim qəbulu. Suunta näkyy muodossa qəbuluna kuten suomen sanassa vastaanotolle. Valitse ensin palvelu, sitten sopiva ajankohta. Harjoittele lopuksi lyhyttä kiitosta.",
+      "examples": [
+        {
+          "target": "boş vaxt",
+          "en": "vapaa aika"
+        },
+        {
+          "target": "səhər yeməyi",
+          "en": "aamiainen"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Yazılmaq tarkoittaa tässä ilmoittautumista tai ajan varaamista. Lääkärin vastaanotto on həkim qəbulu. Suunta näkyy muodossa qəbuluna kuten suomen sanassa vastaanotolle."
+        },
+        {
+          "lang": "fi",
+          "text": "Valitse ensin palvelu, sitten sopiva ajankohta. Harjoittele lopuksi lyhyttä kiitosta."
+        },
+        {
+          "lang": "az",
+          "text": "boş vaxt"
+        },
+        {
+          "lang": "fi",
+          "text": "vapaa aika"
+        },
+        {
+          "lang": "az",
+          "text": "səhər yeməyi"
+        },
+        {
+          "lang": "fi",
+          "text": "aamiainen"
+        }
+      ]
+    },
+    "az_assessment_2_2": {
+      "grammar": "Menneen ajan persoonapäätteistä kuulee, kuka teki mitä. Sanassa görüşdüm tekijä on minä. Sanassa baxdıq tekijöitä on useita ja puhuja on mukana. Suomeksikin persoonan voi kuulla verbistä.",
+      "child": "Kerro ensin omasta tapaamisestasi ja vaihda sitten me-muotoon.",
+      "text": "Menneen ajan persoonapäätteistä kuulee, kuka teki mitä. Sanassa görüşdüm tekijä on minä. Sanassa baxdıq tekijöitä on useita ja puhuja on mukana. Suomeksikin persoonan voi kuulla verbistä. Kerro ensin omasta tapaamisestasi ja vaihda sitten me-muotoon.",
+      "examples": [
+        {
+          "target": "görüşdüm",
+          "en": "tapasin"
+        },
+        {
+          "target": "baxdıq",
+          "en": "katsoimme"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Menneen ajan persoonapäätteistä kuulee, kuka teki mitä. Sanassa görüşdüm tekijä on minä. Sanassa baxdıq tekijöitä on useita ja puhuja on mukana. Suomeksikin persoonan voi kuulla verbistä."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin omasta tapaamisestasi ja vaihda sitten me-muotoon."
+        },
+        {
+          "lang": "az",
+          "text": "görüşdüm"
+        },
+        {
+          "lang": "fi",
+          "text": "tapasin"
+        },
+        {
+          "lang": "az",
+          "text": "baxdıq"
+        },
+        {
+          "lang": "fi",
+          "text": "katsoimme"
+        }
+      ]
+    },
+    "az_assessment_2_3": {
+      "grammar": "Suomeksi huomenna riittää usein osoittamaan tulevaa aikaa. Azerbaidžanissa tulevaisuus näkyy myös verbissä. Muodossa gətirəcəyəm pääte kertoo samalla, että minä tuon jotakin.",
+      "child": "Vertaa, mitä aiot tehdä yksin ja mitä teette yhdessä.",
+      "text": "Suomeksi huomenna riittää usein osoittamaan tulevaa aikaa. Azerbaidžanissa tulevaisuus näkyy myös verbissä. Muodossa gətirəcəyəm pääte kertoo samalla, että minä tuon jotakin. Vertaa, mitä aiot tehdä yksin ja mitä teette yhdessä.",
+      "examples": [
+        {
+          "target": "gətirəcəyəm",
+          "en": "tuon tulevaisuudessa"
+        },
+        {
+          "target": "görüşəcəyik",
+          "en": "tapaamme tulevaisuudessa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomeksi huomenna riittää usein osoittamaan tulevaa aikaa. Azerbaidžanissa tulevaisuus näkyy myös verbissä. Muodossa gətirəcəyəm pääte kertoo samalla, että minä tuon jotakin."
+        },
+        {
+          "lang": "fi",
+          "text": "Vertaa, mitä aiot tehdä yksin ja mitä teette yhdessä."
+        },
+        {
+          "lang": "az",
+          "text": "gətirəcəyəm"
+        },
+        {
+          "lang": "fi",
+          "text": "tuon tulevaisuudessa"
+        },
+        {
+          "lang": "az",
+          "text": "görüşəcəyik"
+        },
+        {
+          "lang": "fi",
+          "text": "tapaamme tulevaisuudessa"
+        }
+      ]
+    },
+    "az_assessment_3_1": {
+      "grammar": "Üstünlük vermək liittyy suuntaa ilmaisevaan muotoon kuten oxumağa. Suomeksi sanotaan luen mieluummin. Çünki aloittaa perustelun, mutta olduğu üçün sijoittaa syyn seurauksen edelle.",
+      "child": "Valitse ensin sinulle sopiva vaihtoehto. Kerro sitten miksi.",
+      "text": "Üstünlük vermək liittyy suuntaa ilmaisevaan muotoon kuten oxumağa. Suomeksi sanotaan luen mieluummin. Çünki aloittaa perustelun, mutta olduğu üçün sijoittaa syyn seurauksen edelle. Valitse ensin sinulle sopiva vaihtoehto. Kerro sitten miksi.",
+      "examples": [
+        {
+          "target": "məncə",
+          "en": "minusta"
+        },
+        {
+          "target": "digər tərəfdən",
+          "en": "toisaalta"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Üstünlük vermək liittyy suuntaa ilmaisevaan muotoon kuten oxumağa. Suomeksi sanotaan luen mieluummin. Çünki aloittaa perustelun, mutta olduğu üçün sijoittaa syyn seurauksen edelle."
+        },
+        {
+          "lang": "fi",
+          "text": "Valitse ensin sinulle sopiva vaihtoehto. Kerro sitten miksi."
+        },
+        {
+          "lang": "az",
+          "text": "məncə"
+        },
+        {
+          "lang": "fi",
+          "text": "minusta"
+        },
+        {
+          "lang": "az",
+          "text": "digər tərəfdən"
+        },
+        {
+          "lang": "fi",
+          "text": "toisaalta"
+        }
+      ]
+    },
+    "az_assessment_3_2": {
+      "grammar": "İşləmisinizmi kysyy kokemusta tähän mennessä. Vastauksen işləmişəm vastine on olen työskennellyt. Kun toiminta jatkuu yhä, iki ildir voi yhdistyä nykyhetken muotoon, vaikka suomessa käytetään perfektiä.",
+      "child": "Erota päättynyt projekti ja edelleen jatkuva vapaaehtoistyö.",
+      "text": "İşləmisinizmi kysyy kokemusta tähän mennessä. Vastauksen işləmişəm vastine on olen työskennellyt. Kun toiminta jatkuu yhä, iki ildir voi yhdistyä nykyhetken muotoon, vaikka suomessa käytetään perfektiä. Erota päättynyt projekti ja edelleen jatkuva vapaaehtoistyö.",
+      "examples": [
+        {
+          "target": "üç il əvvəl",
+          "en": "kolme vuotta sitten"
+        },
+        {
+          "target": "iki ildir",
+          "en": "jo kaksi vuotta"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "İşləmisinizmi kysyy kokemusta tähän mennessä. Vastauksen işləmişəm vastine on olen työskennellyt. Kun toiminta jatkuu yhä, iki ildir voi yhdistyä nykyhetken muotoon, vaikka suomessa käytetään perfektiä."
+        },
+        {
+          "lang": "fi",
+          "text": "Erota päättynyt projekti ja edelleen jatkuva vapaaehtoistyö."
+        },
+        {
+          "lang": "az",
+          "text": "üç il əvvəl"
+        },
+        {
+          "lang": "fi",
+          "text": "kolme vuotta sitten"
+        },
+        {
+          "lang": "az",
+          "text": "iki ildir"
+        },
+        {
+          "lang": "fi",
+          "text": "jo kaksi vuotta"
+        }
+      ]
+    },
+    "az_assessment_3_3": {
+      "grammar": "Aldığım məhsul tarkoittaa ostamaani tuotetta. Tekijä näkyy pääsanaa edeltävässä muodossa aldığım. Syy ilmauksessa gecikdiyi üçün voidaan suomentaa koska-lauseella.",
+      "child": "Kerro ensin mitä tilasit, sitten mitä sait ja lopuksi mitä toivot tehtävän.",
+      "text": "Aldığım məhsul tarkoittaa ostamaani tuotetta. Tekijä näkyy pääsanaa edeltävässä muodossa aldığım. Syy ilmauksessa gecikdiyi üçün voidaan suomentaa koska-lauseella. Kerro ensin mitä tilasit, sitten mitä sait ja lopuksi mitä toivot tehtävän.",
+      "examples": [
+        {
+          "target": "səhərdən bəri",
+          "en": "aamusta lähtien"
+        },
+        {
+          "target": "xəbər olan kimi",
+          "en": "heti kun tulee uutisia"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Aldığım məhsul tarkoittaa ostamaani tuotetta. Tekijä näkyy pääsanaa edeltävässä muodossa aldığım. Syy ilmauksessa gecikdiyi üçün voidaan suomentaa koska-lauseella."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin mitä tilasit, sitten mitä sait ja lopuksi mitä toivot tehtävän."
+        },
+        {
+          "lang": "az",
+          "text": "səhərdən bəri"
+        },
+        {
+          "lang": "fi",
+          "text": "aamusta lähtien"
+        },
+        {
+          "lang": "az",
+          "text": "xəbər olan kimi"
+        },
+        {
+          "lang": "fi",
+          "text": "heti kun tulee uutisia"
+        }
+      ]
+    },
+    "az_assessment_4_1": {
+      "grammar": "Birincisi ja ikincisi jäsentävät perustelut. Rinnastuksessa isə tulee usein vastakkain asetetun ilmauksen jälkeen, kuten suomen taas. Yekun olaraq kokoaa lopputuloksen.",
+      "child": "Merkitse väitteen viereen ensin etu ja sitten riski. Päätä puheenvuoro omalla arviollasi.",
+      "text": "Birincisi ja ikincisi jäsentävät perustelut. Rinnastuksessa isə tulee usein vastakkain asetetun ilmauksen jälkeen, kuten suomen taas. Yekun olaraq kokoaa lopputuloksen. Merkitse väitteen viereen ensin etu ja sitten riski. Päätä puheenvuoro omalla arviollasi.",
+      "examples": [
+        {
+          "target": "digər tərəfdən",
+          "en": "toisaalta"
+        },
+        {
+          "target": "yekun olaraq",
+          "en": "yhteenvetona"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Birincisi ja ikincisi jäsentävät perustelut. Rinnastuksessa isə tulee usein vastakkain asetetun ilmauksen jälkeen, kuten suomen taas. Yekun olaraq kokoaa lopputuloksen."
+        },
+        {
+          "lang": "fi",
+          "text": "Merkitse väitteen viereen ensin etu ja sitten riski. Päätä puheenvuoro omalla arviollasi."
+        },
+        {
+          "lang": "az",
+          "text": "digər tərəfdən"
+        },
+        {
+          "lang": "fi",
+          "text": "toisaalta"
+        },
+        {
+          "lang": "az",
+          "text": "yekun olaraq"
+        },
+        {
+          "lang": "fi",
+          "text": "yhteenvetona"
+        }
+      ]
+    },
+    "az_assessment_4_2": {
+      "grammar": "Suomen passiivin tapaan tekijä voi jäädä mainitsematta. Ilmauksessa elan ediləcək jälkimmäinen osa osoittaa sekä passiivin että tulevan ajan. Tərəfindən voi tuoda esiin tekijän, joka suomeksi usein nostetaan lauseen alkuun.",
+      "child": "Kerro ensin päätös. Mieti vasta sen jälkeen, tarvitseeko kuulijan tietää kuka sen teki.",
+      "text": "Suomen passiivin tapaan tekijä voi jäädä mainitsematta. Ilmauksessa elan ediləcək jälkimmäinen osa osoittaa sekä passiivin että tulevan ajan. Tərəfindən voi tuoda esiin tekijän, joka suomeksi usein nostetaan lauseen alkuun. Kerro ensin päätös. Mieti vasta sen jälkeen, tarvitseeko kuulijan tietää kuka sen teki.",
+      "examples": [
+        {
+          "target": "elan edildi",
+          "en": "ilmoitettiin"
+        },
+        {
+          "target": "elan ediləcək",
+          "en": "ilmoitetaan myöhemmin"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Suomen passiivin tapaan tekijä voi jäädä mainitsematta. Ilmauksessa elan ediləcək jälkimmäinen osa osoittaa sekä passiivin että tulevan ajan. Tərəfindən voi tuoda esiin tekijän, joka suomeksi usein nostetaan lauseen alkuun."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro ensin päätös. Mieti vasta sen jälkeen, tarvitseeko kuulijan tietää kuka sen teki."
+        },
+        {
+          "lang": "az",
+          "text": "elan edildi"
+        },
+        {
+          "lang": "fi",
+          "text": "ilmoitettiin"
+        },
+        {
+          "lang": "az",
+          "text": "elan ediləcək"
+        },
+        {
+          "lang": "fi",
+          "text": "ilmoitetaan myöhemmin"
+        }
+      ]
+    },
+    "az_assessment_4_3": {
+      "grammar": "Olsa da voi vastata sanaa vaikka. Olsaydı puolestaan voi aloittaa kuvitellun ehdon. Suomen olisi voi viitata nykyiseen mahdollisuuteen tai yhdessä partisiipin kanssa menneeseen tapahtumaan. Päättele aika asiayhteydestä.",
+      "child": "Kokeile ensin lausetta vaikka sataa ja sitten lausetta jos olisi satanut.",
+      "text": "Olsa da voi vastata sanaa vaikka. Olsaydı puolestaan voi aloittaa kuvitellun ehdon. Suomen olisi voi viitata nykyiseen mahdollisuuteen tai yhdessä partisiipin kanssa menneeseen tapahtumaan. Päättele aika asiayhteydestä. Kokeile ensin lausetta vaikka sataa ja sitten lausetta jos olisi satanut.",
+      "examples": [
+        {
+          "target": "olsa da",
+          "en": "vaikka olisi"
+        },
+        {
+          "target": "olsaydı",
+          "en": "jos olisi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Olsa da voi vastata sanaa vaikka. Olsaydı puolestaan voi aloittaa kuvitellun ehdon. Suomen olisi voi viitata nykyiseen mahdollisuuteen tai yhdessä partisiipin kanssa menneeseen tapahtumaan. Päättele aika asiayhteydestä."
+        },
+        {
+          "lang": "fi",
+          "text": "Kokeile ensin lausetta vaikka sataa ja sitten lausetta jos olisi satanut."
+        },
+        {
+          "lang": "az",
+          "text": "olsa da"
+        },
+        {
+          "lang": "fi",
+          "text": "vaikka olisi"
+        },
+        {
+          "lang": "az",
+          "text": "olsaydı"
+        },
+        {
+          "lang": "fi",
+          "text": "jos olisi"
+        }
+      ]
+    },
+    "az_assessment_5_1": {
+      "grammar": "Xahiş edirik ilmaisee lähettäjän pyynnön. Sen edellä tekeminen voidaan ilmaista substantiivin tavoin. Təsdiq etməyinizi vastaa tässä suomen rakennetta että vahvistatte. Huomaa puhuteltavan pääte pyydetyssä toiminnassa.",
+      "child": "Etsi viestistä ensin toiminta, sitten määräaika ja lopuksi se, kuka pyytää.",
+      "text": "Xahiş edirik ilmaisee lähettäjän pyynnön. Sen edellä tekeminen voidaan ilmaista substantiivin tavoin. Təsdiq etməyinizi vastaa tässä suomen rakennetta että vahvistatte. Huomaa puhuteltavan pääte pyydetyssä toiminnassa. Etsi viestistä ensin toiminta, sitten määräaika ja lopuksi se, kuka pyytää.",
+      "examples": [
+        {
+          "target": "xahiş edirik",
+          "en": "pyydämme"
+        },
+        {
+          "target": "nəzərinizə çatdırırıq",
+          "en": "saatamme tietoonne"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Xahiş edirik ilmaisee lähettäjän pyynnön. Sen edellä tekeminen voidaan ilmaista substantiivin tavoin. Təsdiq etməyinizi vastaa tässä suomen rakennetta että vahvistatte. Huomaa puhuteltavan pääte pyydetyssä toiminnassa."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi viestistä ensin toiminta, sitten määräaika ja lopuksi se, kuka pyytää."
+        },
+        {
+          "lang": "az",
+          "text": "xahiş edirik"
+        },
+        {
+          "lang": "fi",
+          "text": "pyydämme"
+        },
+        {
+          "lang": "az",
+          "text": "nəzərinizə çatdırırıq"
+        },
+        {
+          "lang": "fi",
+          "text": "saatamme tietoonne"
+        }
+      ]
+    },
+    "az_assessment_5_2": {
+      "grammar": "Görünür ki jättää päätelmään varauksen. Demək olar ki voi tarkoittaa asiayhteyden mukaan lähes tai voidaan sanoa, että. Tarkista, määrittääkö ilmaus valmiuden astetta vai kokonaista väitettä.",
+      "child": "Lue arvio ensin ilman varausta. Lisää sitten sana, joka kertoo kuinka varma olet.",
+      "text": "Görünür ki jättää päätelmään varauksen. Demək olar ki voi tarkoittaa asiayhteyden mukaan lähes tai voidaan sanoa, että. Tarkista, määrittääkö ilmaus valmiuden astetta vai kokonaista väitettä. Lue arvio ensin ilman varausta. Lisää sitten sana, joka kertoo kuinka varma olet.",
+      "examples": [
+        {
+          "target": "demək olar ki, hazırdır",
+          "en": "on lähes valmis"
+        },
+        {
+          "target": "müəyyən mənada",
+          "en": "tietyssä mielessä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Görünür ki jättää päätelmään varauksen. Demək olar ki voi tarkoittaa asiayhteyden mukaan lähes tai voidaan sanoa, että. Tarkista, määrittääkö ilmaus valmiuden astetta vai kokonaista väitettä."
+        },
+        {
+          "lang": "fi",
+          "text": "Lue arvio ensin ilman varausta. Lisää sitten sana, joka kertoo kuinka varma olet."
+        },
+        {
+          "lang": "az",
+          "text": "demək olar ki, hazırdır"
+        },
+        {
+          "lang": "fi",
+          "text": "on lähes valmis"
+        },
+        {
+          "lang": "az",
+          "text": "müəyyən mənada"
+        },
+        {
+          "lang": "fi",
+          "text": "tietyssä mielessä"
+        }
+      ]
+    },
+    "az_assessment_5_3": {
+      "grammar": "Onun hazırladığı metodologiya voidaan purkaa suomeksi ilmaukseksi menetelmä, jonka hän laati. Tekijä ja tekeminen edeltävät pääsanaa. Muoto birləşdirərək puolestaan ilmaisee tapaa ja vastaa tässä suomen muotoa yhdistämällä.",
+      "child": "Etsi ensin lauseen pääasia ja liitä siihen tieto tekijästä ja tekotavasta.",
+      "text": "Onun hazırladığı metodologiya voidaan purkaa suomeksi ilmaukseksi menetelmä, jonka hän laati. Tekijä ja tekeminen edeltävät pääsanaa. Muoto birləşdirərək puolestaan ilmaisee tapaa ja vastaa tässä suomen muotoa yhdistämällä. Etsi ensin lauseen pääasia ja liitä siihen tieto tekijästä ja tekotavasta.",
+      "examples": [
+        {
+          "target": "onun hazırladığı",
+          "en": "hänen laatimansa"
+        },
+        {
+          "target": "anlamadan",
+          "en": "ymmärtämättä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Onun hazırladığı metodologiya voidaan purkaa suomeksi ilmaukseksi menetelmä, jonka hän laati. Tekijä ja tekeminen edeltävät pääsanaa. Muoto birləşdirərək puolestaan ilmaisee tapaa ja vastaa tässä suomen muotoa yhdistämällä."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi ensin lauseen pääasia ja liitä siihen tieto tekijästä ja tekotavasta."
+        },
+        {
+          "lang": "az",
+          "text": "onun hazırladığı"
+        },
+        {
+          "lang": "fi",
+          "text": "hänen laatimansa"
+        },
+        {
+          "lang": "az",
+          "text": "anlamadan"
+        },
+        {
+          "lang": "fi",
+          "text": "ymmärtämättä"
+        }
+      ]
+    },
+    "az_assessment_6_1": {
+      "grammar": "Ilmaus göz yummaq vastaa tässä silmien sulkemista ongelmalta. Vertauksessa beş barmağı kimi puhutaan viidestä sormesta, mutta suomeksi paikka tunnetaan kuin omat taskut. Säilytä ajatus, vaikka kuva vaihtuu.",
+      "child": "Kuvittele ensin tilanne. Valitse vasta sitten sanonta, jota käyttäisit itse.",
+      "text": "Ilmaus göz yummaq vastaa tässä silmien sulkemista ongelmalta. Vertauksessa beş barmağı kimi puhutaan viidestä sormesta, mutta suomeksi paikka tunnetaan kuin omat taskut. Säilytä ajatus, vaikka kuva vaihtuu. Kuvittele ensin tilanne. Valitse vasta sitten sanonta, jota käyttäisit itse.",
+      "examples": [
+        {
+          "target": "əl tutmaq",
+          "en": "ojentaa auttava käsi"
+        },
+        {
+          "target": "sözünün üstündə durmaq",
+          "en": "pitää sanansa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Ilmaus göz yummaq vastaa tässä silmien sulkemista ongelmalta. Vertauksessa beş barmağı kimi puhutaan viidestä sormesta, mutta suomeksi paikka tunnetaan kuin omat taskut. Säilytä ajatus, vaikka kuva vaihtuu."
+        },
+        {
+          "lang": "fi",
+          "text": "Kuvittele ensin tilanne. Valitse vasta sitten sanonta, jota käyttäisit itse."
+        },
+        {
+          "lang": "az",
+          "text": "əl tutmaq"
+        },
+        {
+          "lang": "fi",
+          "text": "ojentaa auttava käsi"
+        },
+        {
+          "lang": "az",
+          "text": "sözünün üstündə durmaq"
+        },
+        {
+          "lang": "fi",
+          "text": "pitää sanansa"
+        }
+      ]
+    },
+    "az_assessment_6_2": {
+      "grammar": "Rakenteessa yalnız … deyil, … kimi rajataan ensin liian suppea kuvaus ja täydennetään sitä. Muoto itirmədən ilmaisee, että jokin tapahtuu menettämättä toista ominaisuutta. Suomen vastaava muoto päättyy usein -matta tai -mättä.",
+      "child": "Etsi tekstistä asia, joka uudistuu, ja kerro sitten, mikä siinä säilyy.",
+      "text": "Rakenteessa yalnız … deyil, … kimi rajataan ensin liian suppea kuvaus ja täydennetään sitä. Muoto itirmədən ilmaisee, että jokin tapahtuu menettämättä toista ominaisuutta. Suomen vastaava muoto päättyy usein -matta tai -mättä. Etsi tekstistä asia, joka uudistuu, ja kerro sitten, mikä siinä säilyy.",
+      "examples": [
+        {
+          "target": "öz köklərini itirmədən",
+          "en": "juuriaan menettämättä"
+        },
+        {
+          "target": "dialoq məkanı kimi",
+          "en": "vuoropuhelun paikkana"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Rakenteessa yalnız … deyil, … kimi rajataan ensin liian suppea kuvaus ja täydennetään sitä. Muoto itirmədən ilmaisee, että jokin tapahtuu menettämättä toista ominaisuutta. Suomen vastaava muoto päättyy usein -matta tai -mättä."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi tekstistä asia, joka uudistuu, ja kerro sitten, mikä siinä säilyy."
+        },
+        {
+          "lang": "az",
+          "text": "öz köklərini itirmədən"
+        },
+        {
+          "lang": "fi",
+          "text": "juuriaan menettämättä"
+        },
+        {
+          "lang": "az",
+          "text": "dialoq məkanı kimi"
+        },
+        {
+          "lang": "fi",
+          "text": "vuoropuhelun paikkana"
+        }
+      ]
+    },
+    "az_assessment_6_3": {
+      "grammar": "Sana məhz kohdistaa painon tiettyyn asiaan kuten suomen juuri. Rakenne nə qədər … bir o qədər rinnastaa kaksi muutosta. Suomeksi vastaava vertailu alkaa sanoilla mitä ja sitä.",
+      "child": "Sano lause kahdesti. Korosta ensin syytä ja sitten seurausta.",
+      "text": "Sana məhz kohdistaa painon tiettyyn asiaan kuten suomen juuri. Rakenne nə qədər … bir o qədər rinnastaa kaksi muutosta. Suomeksi vastaava vertailu alkaa sanoilla mitä ja sitä. Sano lause kahdesti. Korosta ensin syytä ja sitten seurausta.",
+      "examples": [
+        {
+          "target": "məhz bu",
+          "en": "juuri tämä"
+        },
+        {
+          "target": "bir gecədə",
+          "en": "yhdessä yössä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Sana məhz kohdistaa painon tiettyyn asiaan kuten suomen juuri. Rakenne nə qədər … bir o qədər rinnastaa kaksi muutosta. Suomeksi vastaava vertailu alkaa sanoilla mitä ja sitä."
+        },
+        {
+          "lang": "fi",
+          "text": "Sano lause kahdesti. Korosta ensin syytä ja sitten seurausta."
+        },
+        {
+          "lang": "az",
+          "text": "məhz bu"
+        },
+        {
+          "lang": "fi",
+          "text": "juuri tämä"
+        },
+        {
+          "lang": "az",
+          "text": "bir gecədə"
+        },
+        {
+          "lang": "fi",
+          "text": "yhdessä yössä"
+        }
+      ]
+    },
+    "az_assessment_7_1": {
+      "grammar": "Altı ildir yhdistyy tässä nykyhetken muotoon yaşayıram. Suomen olen asunut ilmaisee, että asuminen on jatkunut kuusi vuotta. Erota kesto ja kertaluonteinen tapahtuma kuten kurssille osallistuminen.",
+      "child": "Kerro yksi asia asumisesta, yksi työstä ja yksi syy hakemiseen.",
+      "text": "Altı ildir yhdistyy tässä nykyhetken muotoon yaşayıram. Suomen olen asunut ilmaisee, että asuminen on jatkunut kuusi vuotta. Erota kesto ja kertaluonteinen tapahtuma kuten kurssille osallistuminen. Kerro yksi asia asumisesta, yksi työstä ja yksi syy hakemiseen.",
+      "examples": [
+        {
+          "target": "altı ildir",
+          "en": "jo kuusi vuotta"
+        },
+        {
+          "target": "vətəndaş olmaq",
+          "en": "tulla kansalaiseksi"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Altı ildir yhdistyy tässä nykyhetken muotoon yaşayıram. Suomen olen asunut ilmaisee, että asuminen on jatkunut kuusi vuotta. Erota kesto ja kertaluonteinen tapahtuma kuten kurssille osallistuminen."
+        },
+        {
+          "lang": "fi",
+          "text": "Kerro yksi asia asumisesta, yksi työstä ja yksi syy hakemiseen."
+        },
+        {
+          "lang": "az",
+          "text": "altı ildir"
+        },
+        {
+          "lang": "fi",
+          "text": "jo kuusi vuotta"
+        },
+        {
+          "lang": "az",
+          "text": "vətəndaş olmaq"
+        },
+        {
+          "lang": "fi",
+          "text": "tulla kansalaiseksi"
+        }
+      ]
+    },
+    "az_assessment_7_2": {
+      "grammar": "Päivämäärässä kuukauden nimi on genetiivissä kuten mayın ja päivän numero saa ajankohtaa osoittavan päätteen. Suomen toukokuun 28. päivänä vastaa rakennetta mayın 28-də. Lue myös numerot ääneen.",
+      "child": "Liitä kumpaankin vuosilukuun oikea tapahtuma. Kumpi tuli ensin?",
+      "text": "Päivämäärässä kuukauden nimi on genetiivissä kuten mayın ja päivän numero saa ajankohtaa osoittavan päätteen. Suomen toukokuun 28. päivänä vastaa rakennetta mayın 28-də. Lue myös numerot ääneen. Liitä kumpaankin vuosilukuun oikea tapahtuma. Kumpi tuli ensin?",
+      "examples": [
+        {
+          "target": "dövlət dili",
+          "en": "virallinen kieli"
+        },
+        {
+          "target": "dövlət rəmzləri",
+          "en": "valtion tunnukset"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Päivämäärässä kuukauden nimi on genetiivissä kuten mayın ja päivän numero saa ajankohtaa osoittavan päätteen. Suomen toukokuun 28. päivänä vastaa rakennetta mayın 28-də. Lue myös numerot ääneen."
+        },
+        {
+          "lang": "fi",
+          "text": "Liitä kumpaankin vuosilukuun oikea tapahtuma. Kumpi tuli ensin?"
+        },
+        {
+          "lang": "az",
+          "text": "dövlət dili"
+        },
+        {
+          "lang": "fi",
+          "text": "virallinen kieli"
+        },
+        {
+          "lang": "az",
+          "text": "dövlət rəmzləri"
+        },
+        {
+          "lang": "fi",
+          "text": "valtion tunnukset"
+        }
+      ]
+    },
+    "az_assessment_7_3": {
+      "grammar": "Hüququ var ilmaisee oikeutta ja -malıdır tai -məlidir velvollisuutta. Menneen ajan aldırdı kertoo siitä, mitä henkilö teetti. Esimerkin kymmenen päivää kuvaa hänen toimintaansa, ei yleistä määräaikaa.",
+      "child": "Etsi lauseesta, onko kyse oikeudesta, velvollisuudesta vai jo tehdystä asiasta.",
+      "text": "Hüququ var ilmaisee oikeutta ja -malıdır tai -məlidir velvollisuutta. Menneen ajan aldırdı kertoo siitä, mitä henkilö teetti. Esimerkin kymmenen päivää kuvaa hänen toimintaansa, ei yleistä määräaikaa. Etsi lauseesta, onko kyse oikeudesta, velvollisuudesta vai jo tehdystä asiasta.",
+      "examples": [
+        {
+          "target": "səs vermək",
+          "en": "äänestää"
+        },
+        {
+          "target": "qanun qarşısında",
+          "en": "lain edessä"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "Hüququ var ilmaisee oikeutta ja -malıdır tai -məlidir velvollisuutta. Menneen ajan aldırdı kertoo siitä, mitä henkilö teetti. Esimerkin kymmenen päivää kuvaa hänen toimintaansa, ei yleistä määräaikaa."
+        },
+        {
+          "lang": "fi",
+          "text": "Etsi lauseesta, onko kyse oikeudesta, velvollisuudesta vai jo tehdystä asiasta."
+        },
+        {
+          "lang": "az",
+          "text": "səs vermək"
+        },
+        {
+          "lang": "fi",
+          "text": "äänestää"
+        },
+        {
+          "lang": "az",
+          "text": "qanun qarşısında"
+        },
+        {
+          "lang": "fi",
+          "text": "lain edessä"
+        }
+      ]
+    },
+    "az_assessment_7_4": {
+      "grammar": "İcazənizlə vastaa suomen ilmausta luvallanne. Verbin muoto izah edim esittää puhujan oman ehdotuksen. Tulevan ajan passiivissa göndəriləcək huomio siirtyy siihen, mitä lähetetään.",
+      "child": "Pyydä ensin puheenvuoro ja lisää sitten yksi yksityiskohta. Päätä vastaus kiitokseen.",
+      "text": "İcazənizlə vastaa suomen ilmausta luvallanne. Verbin muoto izah edim esittää puhujan oman ehdotuksen. Tulevan ajan passiivissa göndəriləcək huomio siirtyy siihen, mitä lähetetään. Pyydä ensin puheenvuoro ja lisää sitten yksi yksityiskohta. Päätä vastaus kiitokseen.",
+      "examples": [
+        {
+          "target": "icazənizlə",
+          "en": "luvallanne"
+        },
+        {
+          "target": "davam edin",
+          "en": "jatkakaa"
+        }
+      ],
+      "parts": [
+        {
+          "lang": "fi",
+          "text": "İcazənizlə vastaa suomen ilmausta luvallanne. Verbin muoto izah edim esittää puhujan oman ehdotuksen. Tulevan ajan passiivissa göndəriləcək huomio siirtyy siihen, mitä lähetetään."
+        },
+        {
+          "lang": "fi",
+          "text": "Pyydä ensin puheenvuoro ja lisää sitten yksi yksityiskohta. Päätä vastaus kiitokseen."
+        },
+        {
+          "lang": "az",
+          "text": "icazənizlə"
+        },
+        {
+          "lang": "fi",
+          "text": "luvallanne"
+        },
+        {
+          "lang": "az",
+          "text": "davam edin"
+        },
+        {
+          "lang": "fi",
+          "text": "jatkakaa"
+        }
+      ]
+    }
+  }
+}

@@ -9,6 +9,7 @@ Usage:  python3 build.py [--bump] [--no-bump]
 """
 import argparse
 import base64
+import gzip
 import datetime
 import json
 import os
@@ -32,6 +33,16 @@ MARKER = "__COURSE_DATA__"
 # present verbatim — a template rewording that lost it used to leave a downloaded copy
 # advertising all three languages, silently.
 SITE_TITLE = "TongueBlock — Hands-Free Language Learning"
+PUBLIC_FONTS = """  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet">
+  </noscript>"""
 
 # Import next_version helper for automatic version advancement
 try:
@@ -73,13 +84,15 @@ def discover_courses(root=ROOT):
     profiles = load_profiles(root)
     by_folder = {p["folder"]: p for p in profiles.values()}
     found = []
-    for f in sorted((root / "Languages").rglob("course.json")):
+    courses = list((root / "Languages").rglob("course.json"))
+    for f in sorted(courses):
         rel = f.parent.relative_to(root / "Languages")
         parts = rel.parts
         target = by_folder.get(parts[0])
         if target is None:
             raise ValueError(f"{f}: no Languages/{parts[0]}/language.json profile")
         c = json.loads(f.read_text(encoding="utf-8"))
+        integrated = "journey" in c
         if len(parts) == 3 and parts[1] == "overlays":
             src_code = parts[2]
             spine = f"{parts[0]}/spine"
@@ -128,6 +141,9 @@ def discover_courses(root=ROOT):
             "_coach": json.loads((f.parent / "coach.json").read_text(encoding="utf-8"))
                       if (f.parent / "coach.json").exists() else None,
         })
+        if integrated:
+            entry["_journey"] = c["journey"]
+            entry["_heldStages"] = c.get("heldStages", 0)
         found.append(entry)
     ids = [e["id"] for e in found]
     dupes = {i for i in ids if ids.count(i) > 1}
@@ -486,7 +502,7 @@ def parse_md(text: str, spine_prompts=None, target_lang="fi"):
 
 
 def build(root=ROOT):
-    out = {"version": 1, "built": "", "languages": []}
+    out = {"version": 1, "built": "", "privatePreview": False, "languages": []}
     for L in LANGUAGES:
         is_spine_overlay = bool(L.get("spine") and L.get("overlay"))
         base = root / "Languages" / (L["overlay"] if is_spine_overlay else L["folder"])
@@ -517,6 +533,16 @@ def build(root=ROOT):
         }
         if L.get("_coach"):
             lang["coach"] = L["_coach"]
+        if "_journey" in L:
+            groups = json.loads((base / "coach_routes.json").read_text())[lang["to"]]
+            lang["journey"] = L["_journey"]
+            lang["routes"] = {}
+            for key, ids in groups.items():
+                for pid in ids:
+                    if pid in lang["routes"] or key not in lang["coach"]["insights"]:
+                        raise ValueError((lang["id"], pid, key))
+                    lang["routes"][pid] = key
+            lang["heldStages"] = L["_heldStages"]
         for LV in LEVELS:
             d = base / LV["folder"]
             if not d.exists():
@@ -655,7 +681,8 @@ def main():
     print("TongueBlock — building…")
     data = build()
     data["built"] = datetime.date.today().isoformat()
-    tpl = get_template()
+    tpl = get_template().replace("__PRIVATE_CSP__", '<meta http-equiv="Content-Security-Policy" content="connect-src \'self\' blob: data:; form-action \'none\'">' if data["privatePreview"] else "")
+    tpl = tpl.replace("__PUBLIC_FONTS__", "" if data["privatePreview"] else PUBLIC_FONTS)
     assert MARKER in tpl, "template is missing the data marker"
     assert "__CANONICAL_URL__" in tpl, "template is missing the canonical-URL token"
     assert SITE_TITLE in tpl, "template is missing the multi-language title text"
@@ -672,8 +699,13 @@ def main():
     # Ensure standalone output directory exists
     STANDALONE_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 1. Target: Full multi-language distribution
-    html = (tpl.replace(MARKER, safe_json_dumps(data))
+    # 1. Target: Full multi-language distribution. Compress when the complete
+    # course JSON would exceed the Pages per-asset limit.
+    embedded_data = safe_json_dumps(data)
+    if len(embedded_data.encode()) > 20 * 1024**2:
+        packed = gzip.compress(embedded_data.encode(), compresslevel=6, mtime=0)
+        embedded_data = json.dumps(base64.b64encode(packed).decode())
+    html = (tpl.replace(MARKER, embedded_data)
                .replace("__UI_STRINGS__", safe_json_dumps(all_ui_strings))
                .replace("__CANONICAL_URL__", SITE_URL + "/")
                .replace("__SITE_URL__", SITE_URL))
@@ -681,6 +713,8 @@ def main():
     assert "__UI_STRINGS__" not in html, "UI_STRINGS marker was not substituted"
     assert "__CANONICAL_URL__" not in html, "canonical URL token was not substituted"
     assert "__SITE_URL__" not in html, "site URL token was not substituted"
+    if len(html.encode()) >= 25 * 1024**2:
+        raise ValueError("Complete edition exceeds Pages file limit")
     OUT.write_text(html, encoding="utf-8")
     index_file = WEB / "index.html"
     index_file.write_text(html, encoding="utf-8")
@@ -691,6 +725,7 @@ def main():
         lang_data = {
             "version": data["version"],
             "built": data["built"],
+            "privatePreview": data["privatePreview"],
             "languages": [lang]
         }
         src_locale = lang.get("from", "en")

@@ -697,7 +697,7 @@
                 toast(uiT('dl_singleOnly'), 'info');
                 return;
               }
-              var content = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+              var content = originalPage;
               var blob = new Blob([content], { type: 'text/html;charset=utf-8' });
               var blobUrl = URL.createObjectURL(blob);
               var a = document.createElement('a');
@@ -711,19 +711,32 @@
               Sound.bowl();
               toast(uiT('dl_exported', { file: filename }), 'download');
             } else {
-              /* The sibling standalone could not be fetched (offline copy without its
-                 neighbours): link to the resolved URL rather than the old root-relative one. */
-              var a = document.createElement('a');
-              a.href = relativeUrl;
-              a.download = filename;
-              a.target = '_blank';
-              document.body.appendChild(a);
-              a.click();
-              document.body.removeChild(a);
-              if (typeof Stats !== 'undefined' && Stats.track) {
-                var dlKey = downloadCourseKey(filename);
-                Stats.track('download', dlKey);
+              // A complete download can generate a single course even when its
+              // sibling files are unavailable. Use the clean pre-boot document.
+              var id = downloadCourseKey(filename);
+              var selected = COURSE.languages.find(function (item) { return item.id === id; });
+              if (!selected) return;
+              var result = originalPage;
+              if (!isSingleLanguageBuild()) {
+                var payload = JSON.stringify({version: COURSE.version, built: COURSE.built, privatePreview: PRIVATE_INTEGRATION, languages: [selected]})
+                  .replace(/</g, '\\u003c');
+                var start = result.indexOf('var embedded = ');
+                var end = result.indexOf(';\n      if (typeof embedded', start);
+                if (start < 0 || end < 0) return;
+                result = result.slice(0, start) + 'var embedded = ' + payload + result.slice(end);
+                result = result.replace(/<title>[^<]*<\/title>/, function () {
+                  return '<title>' + selected.title.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>';
+                });
               }
+              var fileUrl = URL.createObjectURL(new Blob([result], {type:'text/html;charset=utf-8'}));
+              var link = document.createElement('a');
+              link.href = fileUrl;
+              link.download = filename;
+              document.body.appendChild(link);
+              link.click();
+              link.remove();
+              setTimeout(function () { URL.revokeObjectURL(fileUrl); }, 1500);
+              toast(uiT('dl_exported', { file: filename }), 'download');
             }
           });
       }
@@ -1577,7 +1590,7 @@
             var b = el('button', 'choose-btn');
             b.setAttribute('data-level-id', lv.id);
             var isCert = state.certifiedLevels && state.certifiedLevels[state.lang + '|' + lv.id];
-            
+
             var totalDays = (lv.days || []).length;
             var completedDays = 0;
             for (var di = 0; di < totalDays; di++) {
@@ -1737,6 +1750,7 @@
             b.appendChild(el('span', 'flag', l.flag));
             var body = el('span', 'course-row-body');
             body.appendChild(el('span', 'nm', courseDisplayName(l)));
+            if (l.heldStages) body.appendChild(el('span', 'ds', uiT('heldStagesExcluded', { n: l.heldStages })));
             if (t) {
               body.appendChild(el('span', 'ds', t.lv.name + ' · ' + (t.d.title || '')));
               var pct = courseProgressPct(l);

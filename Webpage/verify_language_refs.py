@@ -231,7 +231,7 @@ def scan_curriculum():
         folders = []
         if course.get("spine"):
             folders.append((ROOT / "Languages" / course["spine"], {course.get("to", "en")}))
-        folders.append((ROOT / "Languages" / course["folder"], allowed))
+        folders.append((ROOT / course.get("_draft", pathlib.Path("Languages") / course["folder"]), allowed))
         for folder, folder_allowed in folders:
             if not folder.is_dir():
                 continue
@@ -331,7 +331,7 @@ def scan_prompt_realia():
         target, source = course["to"], course["from"]
         if not any(target in forms for _, forms in _PLACE_TARGET):
             continue
-        folder = ROOT / "Languages" / course["folder"]
+        folder = ROOT / course.get("_draft", pathlib.Path("Languages") / course["folder"])
         if not folder.is_dir():
             continue
         # A spine + overlay course keeps the cue in the overlay and the answer in the spine, joined

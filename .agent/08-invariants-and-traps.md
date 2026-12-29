@@ -12,7 +12,7 @@ The failure modes that cost real debugging time. Each invariant is written as *r
 | 4 | Numeric prefixes define CSS/JS load and concatenation order | Renaming a module changes execution order, not just its label | same as above |
 | 5 | Bump `APP_VERSION` in all four places together, in the strict `vYYYY.MM.DDNN` format (system date + that date's build number); Cloudflare Pages must reassemble with `--no-bump` | Service worker keeps a stale `CACHE_NAME` and serves the old app indefinitely; an off-scheme version breaks release history; a Pages-side bump makes deployed and local artifacts disagree | `python3 Webpage/next_version.py --check`; verify all generated targets and test `CF_PAGES=1 python3 Webpage/build.py --no-bump` |
 | 6 | `Sound` must keep `click`, `correct`, `error`, `bowl` as **callable** members | `Sound.error()` is called inside test recording; a missing method throws mid-transaction and stalls the test session. The four are declared as silent stubs in `01_constants.js` and reassigned to named voices in `13_sfx.js` — the *sound* may live in either file, but the **method** must exist even when `13_sfx.js` never runs | `grep -c "click:\|correct:\|error:\|bowl:" Webpage/src/js/01_constants.js` (expect 4) and `grep -c "Sound\\.\(click\|correct\|error\|bowl\) =" Webpage/src/js/13_sfx.js` (expect 4) |
-| 7 | Never hand-edit the five generated HTML artifacts | The edit vanishes on the next build and the source of truth diverges | generated files appear in `git diff` only after a build |
+| 7 | Never hand-edit generated HTML artifacts | The edit vanishes on the next build and the source of truth diverges | generated files appear in `git diff` only after a build |
 | 8 | `src/template.html` must keep `__COURSE_DATA__`, `/* __INLINE_CSS__ */`, `/* __INLINE_JS__ */`, `__ICON_{32,180,256}__`, `<!-- __DOWNLOAD_CARDS__ -->` | `build.py` asserts on the data and download-cards markers and throws; the others fail silently, producing an app with no styling or no logic | `grep -c "__COURSE_DATA__\|__INLINE_CSS__\|__INLINE_JS__" Webpage/src/template.html` |
 | 9 | Renaming a `localStorage` **key**, or a field/value stored inside the profile, needs a migration shim — and the shim must cover **both** the boot load and the backup-restore path | Every existing learner silently loses that progress, or the retired name reappears in the UI: `polishMeta[*].modality` and `testHistory[*].modality` are rendered uppercased in Reports, so a stale value shows the old word in the product | `grep -n "langdaily" Webpage/src/js/01_constants.js` (key rename) and `grep -n "migrateLegacyDrillNames" Webpage/src/js/03_state.js Webpage/src/js/04_navigation.js` (field/value rename — `03_state.js` translates on load, `04_navigation.js` translates a restored backup); `grep -n "migrateCourseIds" Webpage/src/js/03_state.js Webpage/src/js/04_navigation.js` (course-ID rename `fi`→`en-fi` …, 2026-12-08: every `lang|…` key, `lang`, resume pointers and test history; `nativeLang` and `selectedVoices` are language codes and stay — regression scenario *Course-ID rename* in `tests/journey.test.cjs`) |
 | 10 | Never `git push` without explicit user instruction | A push auto-deploys to Cloudflare Pages | AGENTS.md Cardinal Rule 1 |
@@ -135,12 +135,12 @@ python3 Webpage/build.py
 # 2. Prove the rebuild changed nothing (run right after a doc-only edit)
 git status --short
 
-# 3. Prompt parity: every authored prompt row must reach all five shipped artifacts,
+# 3. Prompt parity: every authored prompt row must reach its shipped course artifacts,
 #    in its own lesson. Structural checks (missing |---| separator, prompt-like blocks
 #    demoted to reference tables, 4+-column tables that can never drill) come with it.
 python3 Webpage/verify_prompts.py                 # add --per-lesson / --json report.json
 #    Expect zero missing, extra, malformed or mispaired prompts, and zero retired
-#    `warmup`/`modelFirst` fields across the five targets. The reference-chart
+#    `warmup`/`modelFirst` fields across the targets. The reference-chart
 #    inventory is informational. Current prompt totals live in 02-curriculum-model.md.
 
 # 4. Dead documentation references (paths named in docs that no longer exist)
@@ -165,10 +165,10 @@ grep -rn "SpeechRec.stop()" Webpage/src/js                # must cover resetDril
                                                           # revealAnswer (08_block), finishTestSession and
                                                           # the spoken-test paths (10_assessment)
 
-# 7. Licence notice (AGENTS.md Cardinal Rule 6): the notice has to survive into all thirteen artifacts,
+# 7. Licence notice (AGENTS.md Cardinal Rule 6): the notice has to survive into all 32 artifacts,
 #    and the header comment is the only copy that travels inside a file a learner downloads.
 grep -c 'CC BY-NC-ND 4.0' Webpage/TongueBlock.html Webpage/index.html \
-  Webpage/standalone/TongueBlock_*.html                                        # eleven files, each >= 4
+  Webpage/standalone/TongueBlock_*.html                                        # 30 files, each >= 4
 head -12 Webpage/TongueBlock.html                        # the copyright / licence header comment
 head -1 LICENSE && grep -c 'creativecommons.org' LICENSE # the verbatim code, unmodified
 ```

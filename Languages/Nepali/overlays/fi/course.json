@@ -1,0 +1,95 @@
+{
+  "nativeName": "nepali",
+  "id": "fi-ne",
+  "from": "fi",
+  "to": "ne",
+  "order": 10000,
+  "title": "Esikatselu: suomesta nepaliin",
+  "pause": "Pysähdy ja sano lause nepaliksi",
+  "micro": "Lue suomenkielinen vihje ja vastaa nepaliksi.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Peruspalikat",
+      "desc": "Luonnos: perusharjoituksia."
+    },
+    "sound_and_numbers": {
+      "desc": "Äänteet, luvut ja aika (luonnos)",
+      "name": "Äänteet ja luvut"
+    },
+    "grammar_inventory": {
+      "name": "Kielioppiharjoitukset",
+      "desc": "Pronominit, verbit ja kysymykset (luonnos)"
+    },
+    "structural_expansion": {
+      "name": "Lauserakenteet",
+      "desc": "Aikamuodot, lauseet, omistus ja määrä (luonnos)"
+    },
+    "conversational_flow": {
+      "name": "Sujuva keskustelu",
+      "desc": "Keskustelua, kysymyksiä ja arkisia aiheita (luonnos)"
+    },
+    "exam_certification": {
+      "name": "Kielitaitoharjoituksia",
+      "desc": "Harjoittelua ilman virallista arviointia (luonnos)"
+    },
+    "master_dialogues": {
+      "name": "Keskusteluharjoitukset",
+      "desc": "Kutsut ja mielipiteet (luonnos)"
+    },
+    "real_world_scenarios": {
+      "name": "Arjen tilanteet",
+      "desc": "Ensitapaaminen (luonnos)"
+    },
+    "word_architecture": {
+      "name": "Sanojen rakenne",
+      "desc": "Sanaperheet (luonnos)"
+    },
+    "register": {
+      "name": "Kielimuodot",
+      "desc": "Puhuttelu eri tilanteissa"
+    }
+  },
+  "download": {
+    "title": "Esikatselu: suomesta nepaliin",
+    "meta": "FI → NE",
+    "desc": "Luonnos: perusharjoituksia.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "nepali",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "tämä",
+      "on (kun kerrot, mikä jokin on)",
+      "talo",
+      "Tämä on talo."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Tämä on talo.",
+        "Oppitunti 1 — Mikä tämä on?"
+      ],
+      [
+        "Stage_02_",
+        "Olen kotona.",
+        "Oppitunti 1 — Missä olet?"
+      ],
+      [
+        "Stage_04_",
+        "Menen kotiin.",
+        "Oppitunti 1 — Minä ja sinä arjessa"
+      ],
+      [
+        "Stage_07_",
+        "Syön parhaillaan riisiä.",
+        "Oppitunti 1 — Mitä teet juuri nyt?"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

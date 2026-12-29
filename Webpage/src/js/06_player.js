@@ -955,7 +955,7 @@
                 } else {
                   // All 3 pairs completed!
                   // Check if Spoken Teacher Pitfall Coach is enabled and has a milestone grammar tip
-                  var insightObj = (state.spokenCoach !== false) ? getSpecificGrammarInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null) : null;
+                  var insightObj = (state.spokenCoach !== false) ? getSpecificGrammarInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null, p.id) : null;
                   var shouldSpeakCoach = false;
                   if (insightObj && insightObj.key && !spokenCoachSpokenKeys[insightObj.key]
                       && coachExamplesAreReady(insightObj, p)) {
@@ -1169,7 +1169,7 @@
           map = {};
           for (var i = 0; i < prompts.length; i++) {
             var prev = i > 0 ? prompts[i - 1] : null;
-            var ins = getSpecificGrammarInsight(prompts[i].ans, prompts[i].en, prev ? prev.ans : null, prev ? prev.en : null);
+            var ins = getSpecificGrammarInsight(prompts[i].ans, prompts[i].en, prev ? prev.ans : null, prev ? prev.en : null, prompts[i].id);
             if (ins && ins.key && map[ins.key] === undefined) map[ins.key] = i;
           }
           insightFirstIndexCache.set(d, map);
@@ -1219,13 +1219,13 @@
         if (typeof getSpecificGrammarInsight === 'function') {
           var curP = prompts[idx];
           var prevP = prompts[idx - 1];
-          var curIns = getSpecificGrammarInsight(curP.ans, curP.en, prevP ? prevP.ans : null, prevP ? prevP.en : null);
+          var curIns = getSpecificGrammarInsight(curP.ans, curP.en, prevP ? prevP.ans : null, prevP ? prevP.en : null, curP.id);
           if (curIns && curIns.key && curIns.child) {
             var seenEarlier = false;
             for (var j = 0; j < idx; j++) {
               var pj = prompts[j];
               var prevJ = j > 0 ? prompts[j - 1] : null;
-              var earlier = getSpecificGrammarInsight(pj.ans, pj.en, prevJ ? prevJ.ans : null, prevJ ? prevJ.en : null);
+              var earlier = getSpecificGrammarInsight(pj.ans, pj.en, prevJ ? prevJ.ans : null, prevJ ? prevJ.en : null, pj.id);
               if (earlier && earlier.key === curIns.key) {
                 seenEarlier = true;
                 break;
@@ -2906,7 +2906,7 @@
                Teacher Insight explains it. */
             renderEarTunerWidget(cbody, p, d);
 
-            var insightObj = getSpecificGrammarInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null);
+            var insightObj = getSpecificGrammarInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null, p.id);
             /* The insight is a flat section, not an accordion of its own: it is adopted into the
                merged "Lesson Notes, Guide & Insights" panel (09_shortcuts.js), which owns the only
                collapse control. Staying a plain node is what lets the panel move it with
@@ -2963,7 +2963,7 @@
 
             var icontent = el('div', 'insight-content');
             var insightEmpty = false;
-            
+
             if (insightObj && insightObj.grammar && insightObj.child) {
               var gPara = el('p', null, null);
               var gTag = el('strong', null, uiT('insightGrammarLabel'));
@@ -3009,7 +3009,7 @@
                 icontent.appendChild(exBox);
               }
             } else {
-              var defaultText = getTeacherInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null);
+              var defaultText = getTeacherInsight(p.ans, p.en, prevP ? prevP.ans : null, prevP ? prevP.en : null, p.id);
               if (defaultText) icontent.appendChild(el('p', null, defaultText));
               else insightEmpty = true;
             }

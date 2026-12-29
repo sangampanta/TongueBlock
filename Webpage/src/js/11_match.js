@@ -220,7 +220,7 @@
 
           // Retrieve teacher insight child analogy if available
           if (typeof getSpecificGrammarInsight === 'function') {
-            var ins = getSpecificGrammarInsight(rightCard.prompt.ans, rightCard.prompt.en);
+            var ins = getSpecificGrammarInsight(rightCard.prompt.ans, rightCard.prompt.en, null, null, rightCard.prompt.id);
             if (ins && ins.child) {
               matchState.lastMatchedInsight = ins.child;
             }

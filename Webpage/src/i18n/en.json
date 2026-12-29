@@ -10,6 +10,7 @@
   "findCourse": "Find a course…",
   "noCourseMatch": "No courses match “{q}”",
   "levelsShort": "{n} levels",
+  "heldStagesExcluded": "On hold · {n} stages excluded",
   "chooseLevel": "Browse the course · choose any level",
   "chooseDiffLang": "Choose different language",
   "downloadOffline": "Download Offline App (.html)",

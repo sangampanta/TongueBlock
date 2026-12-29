@@ -90,8 +90,8 @@
         return (meta && meta.coach) || null;
       }
 
-      function getSpecificGrammarInsight(ans, en, prevAns, prevEn) {
-        var raw = coachTriggerInsight(ans, en, prevAns, prevEn);
+      function getSpecificGrammarInsight(ans, en, prevAns, prevEn, promptId) {
+        var raw = coachTriggerInsight(ans, en, prevAns, prevEn, promptId);
         if (!raw) return null;
         var overlay = coachOverlay();
         var local = overlay && overlay.insights && overlay.insights[raw.key];
@@ -103,10 +103,131 @@
         return coachIsCrossPair() ? null : raw;
       }
 
-      function coachTriggerInsight(ans, en, prevAns, prevEn) {
+      function coachTriggerInsight(ans, en, prevAns, prevEn, promptId) {
         var a = (ans || '').toLowerCase();
         var e = (en || '').toLowerCase();
         var coachKey = coachDispatchKey();
+        var routes = (courseMeta() || {}).routes;
+        if (routes && Object.prototype.hasOwnProperty.call(routes, promptId)) {
+          return {key: routes[promptId]};
+        }
+        if (state.lang === 'ne-fi' || state.lang === 'fi-az') {
+// Extra target-language matches for the private stages. Inserted before shared rules.
+// Keep the original spelling for Azerbaijani dotted I and dotless ı.
+if (coachKey === 'fi') {
+  if (/täytyy odottaa|ei tarvitse (odottaa|tehdä)|et saa (pysäköidä|odottaa)|saa(t|mme|vat)? lähteä/u.test(a)) return {key: 'fi_permissions'};
+  if (/, (tietääkö|tietävätkö|tuleeko|tulemmeko)/u.test(a)) return {key: 'fi_indirect'};
+  if (/^toivo(n|mme), että|^he toivovat, että/u.test(a)) return {key: 'fi_hope'};
+  if (/(luin|luimme|luki|lukivat) kirja[an]|kirjoiti\S* kirje|kirjoitti\S* kirje|etsi\S* avainta|löysi\S* avaimen|söi\S*, kun soitin/u.test(a)) return {key: 'fi_past_aspect'};
+  if (/pysty\S* (tulemaan|ymmärtämään)|halusi\S* jäädä|aioi\S* (tulla|soittaa)/u.test(a)) return {key: 'fi_capacity'};
+  if (/tarkoiti|tarkoitti|kuullut, mitä|kuulleet, mitä/u.test(a)) return {key: 'fi_clarify'};
+  if (/^voisi(tte|vat)?ko/u.test(a)) return {key: 'fi_polite_request'};
+  if (/\bolisi(n|mme|vat)? (tehnyt|tehneet|tulleet|tullut|soittanut|soittaneet)/u.test(a)) return {key: 'fi_past_if'};
+  if (/\b(olin|oli|olimme|olivat|ollut|olleet) (jo |vielä )?(lähtenyt|lähteneet|nähnyt|nähneet|kertonut|kertoneet|syönyt|syöneet|saapuneet|saapunut)/u.test(a)) return {key: 'fi_earlier'};
+  if (/\b(olen|on|olemme|ovat|ole|oletko|onko hän|ovatko he) (puhunut|puhuneet|ostanut|ostaneet|lähtenyt|lähteneet|nähnyt|nähneet|tehnyt|tehneet|ollut|olleet)/u.test(a)) return {key: 'fi_perfect'};
+  if (/nukuin hyvin|tunnen oloni energiseksi/u.test(a)) return {key: 'fi_rest'};
+  if (/^sano (hänelle|heille), että|pyysi.*(soittamaan|odottamaan)/u.test(a)) return {key: 'fi_request_report'};
+  if (/, että |, ettei |, mitä sano/u.test(a)) return {key: 'fi_subclause'};
+  if (/^ymmärrä(n|mme)\.$|^hän ymmärtää/u.test(a)) return {key: 'fi_person_ending'};
+  if (/\b(kotona|kotoa|kotiin)\b/u.test(a)) return {key: 'fi_home_cases'};
+  if (/^(halua\S*|hän haluaa|he haluavat|tiedän) (sen|kirjan)\.| (halua|tiedä) (sitä|kirjaa)\./u.test(a)) return {key: 'fi_object_choice'};
+  if (/^hän ei (ole|puhu|tule|halua|voi|ymmärrä)/u.test(a)) return {key: 'fi_negative_verb_conjugation'};
+  if (/^(missä |mikä tämä|milloin sinä)/u.test(a)) return {key: 'fi_wh_questions'};
+  if (/^\S+ (puhu\S*|tule\S*|\S+ täällä)\.$|^(halua\S+|voin|voimme|hän voi|hän haluaa|he haluavat) tulla\.$/u.test(a)) return {key: 'fi_present_forms'};
+  if (/lauseen|^rakentaa$|^kyllä, se on selvä/u.test(a)) return {key: 'fi_clause_practice'};
+  if (/ vaille | yli (viisi|kuusi|kahdeksan)|^puoli (kuusi|kahdeksan)/u.test(a)) return {key: 'fi_clock_minutes'};
+  if (/sataa|tuhat|^sata$|satakym|satakaksi/u.test(a)) return {key: 'fi_hundreds_thousands'};
+  if (/kymmentä/u.test(a)) return {key: 'fi_tens_kymmenta'};
+  if (/toista/u.test(a)) return {key: 'fi_teens_toista'};
+  if (/viisi/u.test(a)) return {key: 'fi_five'};
+  if (/ensimmäi|kolmas|kolmanne|neljäs|viides/u.test(a)) return {key: 'fi_ordinals'};
+  if (/^(talossa|kylässä)$/u.test(a)) return {key: 'fi_vowel_harmony_seesaw'};
+  if (/^(tuli|tuuli)$/u.test(a)) return {key: 'fi_beat_long_vowel'};
+  if (/^(kisa|kissa)$/u.test(a)) return {key: 'fi_geminate_trampoline'};
+  if (/kello kymmenen/u.test(a)) return {key: 'fi_clock'};
+  if (/^(yö|työ|kyllä|kylmä)$/u.test(a)) return {key: 'fi_whistle_y'};
+  if (/täytyi/u.test(a)) return {key: 'fi_obligation'};
+  if (/työskentelimme|odotin|odotimme/u.test(a)) return {key: 'fi_past_person'};
+  if (/ettei/u.test(a)) return {key: 'fi_report'};
+  if (/olleet|ollut/u.test(a)) return {key: 'fi_past_be'};
+  if (/^(?:tekisi|haluaisi|voisi|tulisi)/u.test(a)) return {key: 'fi_conditional_isi'};
+  if (/ostanut|ostaneet|ymmärtänyt|ymmärtäneet|nähnyt|nähneet/u.test(a)) return {key: 'fi_past_negative'};
+  if (/juuri[ .]/u.test(a) && !a.includes('juuri nyt')) return {key: 'fi_recent'};
+  if (/työskennellä|opiskella/u.test(a)) return {key: 'fi_begin'};
+  if (/\bkaksi /u.test(a)) return {key: 'fi_numbers_partitive'};
+  if (/myöhemmin|huomenna/u.test(a)) return {key: 'fi_plan'};
+  if (/^ymmärrä(n|t|mme|tte)$/u.test(a)) return {key: 'fi_person_ending'};
+  if (/^äl(ä|kää) /u.test(a)) return {key: 'fi_command'};
+  if (/^(odotetaan|mennään|aloitetaan|tehdään|ei odoteta|ei osteta)/u.test(a)) return {key: 'fi_suggest'};
+  if (/^(?:odotan |odotamme |hän odottaa |he odottavat )/u.test(a)) return {key: 'fi_wait'};
+  if (/ (?:siitä|puhumisesta|odottamisesta|asumisesta)[.?]$/u.test(a) && /pid|pitä/u.test(a)) {
+    return {key: 'fi_preference'};
+  }
+  if (/työskent|luen nyt|lukee nyt|luemme nyt|lukevat nyt/u.test(a)) return {key: 'fi_present_context'};
+  if (/\b(?:kiireisiä|valmiita|väsyneitä)(?=$|[ .?!])/u.test(a)) return {key: 'fi_plural_state'};
+  if (/\bpussissa\b/.test(a)) return {key: 'fi_inessive_ssa'};
+  if (/\bpussista\b/.test(a)) return {key: 'fi_elative_sta'};
+  if (/^(?:minne|mistä) /u.test(a)) return {key: 'fi_direction'};
+  if (/^ilman /u.test(a)) return {key: 'fi_without'};
+  if (/^jos /u.test(a)) return {key: 'fi_condition_clause'};
+}
+if (coachKey === 'az') {
+  if (/^baxmayaraq ki/u.test(a)) return {key: 'az_concession'};
+  if (/^üçün$|m[əa][kq] üçün /u.test(a)) return {key: 'az_purpose'};
+  if (/^çünki$|, çünki /u.test(a)) return {key: 'az_reason'};
+  if (/^ki$| ki, /u.test(a)) return {key: 'az_that'};
+  if (/(yağıb|olmuşam|olmamışam|oxumusan|oxumamışam|gedib|gəlməyib|unutmuşam|baxmışıq|verməmişik|eşitmisiniz|alıblar|tapmayıblar|qoyub|öyrənib|bağlanıb|soyuyub|gəlib|açıb|edib|bitiriblər|keçib)[.?!]$/u.test(a)) return {key: 'az_evidential'};
+  if (/(çörək aldı|çörək almadı|baxdınız|baxmadılar|içdim|yazdı|cavab vermədi|çatdıq|gözlədilər|yatdın|yatdım|öyrəndiniz|işə getdi|yağdı|zəng etdi|bitirdik|unutdum)[.?!]$/u.test(a)) return {key: 'az_past_event'};
+  if (/gələrəm|gəlmərəm|görərsən|görmərsən|kömək edər|imtina etməz|görüşərik|unutmarıq|bəyənərsiniz|çatarlar|gözləməzlər|yağar|zəng edər|danışmaz|oyanar|verərsən|verərəm/u.test(a)) return {key: 'az_open_future'};
+  if (/(getməli|gecikməməli|oxumalı|etməli|bitirməli|çıxmalı|atmalı)/u.test(a)) return {key: 'az_obligation'};
+  if (/(düşə|saxlaya|çala|edə|tapa|aça|yaza) bil(ir|mir|ər|mədi)/u.test(a)) return {key: 'az_ability'};
+  if (/istərdi|istəməzdi/u.test(a)) return {key: 'az_wish'};
+  if (/saydı|səydi|olardı/u.test(a)) return {key: 'az_hypothesis'};
+  if (/^əgər|^mümkünsə|^lazımsa|^lazım deyilsə|^vaxtı(m|n|nız) (ol|varsa)|^hava yaxşı olsa|^yağış yağsa|^cavabı bilsən|^problem yoxdursa|stəsəniz,|etmirsinizsə/u.test(a)) return {key: 'az_condition'};
+  if (/^(mən|sən|o|biz|siz|onlar)$/u.test(a)) return {key: 'az_subjects'};
+  if (/^onu mənə ver/u.test(a)) return {key: 'az_handover'};
+  if (/^biz onlarda|^sən harada|^sən evdə|^mən evdə|^biz şəhərdə|^o, iş(də|dən|ə)|^o, bakı(da|dan|ya)/u.test(a)) return {key: 'az_local_cases'};
+  if (/^(mən buradayam|sən buradasan|biz yorğunuq|siz haqlısınız)/u.test(a)) return {key: 'az_person'};
+  if (/dəqiqə (işlə|qal)|yarısıdır/u.test(a)) return {key: 'az_clock_minutes'};
+  if (/altmış|yetmiş|iyirmi|otuz|qırx|(?:^| )əlli(?= |$|[.,!?])|səksən|doxsan/u.test(a)) return {key: 'az_tens'};
+  if (/manat|qəpik/u.test(a)) return {key: 'az_price'};
+  if (/^(birinci|ikinci|üçüncü|dördüncü|beşinci|altıncı|yeddinci|səkkizinci|doqquzuncu|onuncu)/u.test(a)) return {key: 'az_order'};
+  if (/^(iki kitab|beş alma|üç ev|dörd dost|altı fincan|neçə kitab)/u.test(a)) return {key: 'az_count'};
+  if (/^(əl|el|qız|qış|iş|göz|gün|üç)$/u.test(a)) return {key: 'az_vowels'};
+  if (/^(çay|çox|gecə|necə|jurnal|qaraj|balaca|şəhər)$/u.test(a)) return {key: 'az_consonants'};
+  if (/^(sabahınız|axşamınız) xeyir/u.test(a)) return {key: 'az_rhythm'};
+  if (/^(sağ olun|salam!)/u.test(a)) return {key: 'az_greeting'};
+  if (/^(harada|evdə|işdə|bakıda|şəhərdə|məktəbdə|masada|otaqda|kitab harada)/u.test(a) && !a.includes('dan')) return {key: 'az_static'};
+  if (/^(haraya|haradan|evə|evdən|işə|işdən|bakıya|bakıdan|şəhərə|şəhərdən|otağa|otaqdan)$/u.test(a)) return {key: 'az_motion'};
+  if (/(getdi|getmədi|gəldi|gəlmədi|oxudu|oxumadı|gördü|görmədi|işlədi|işləmədi)/u.test(a)) return {key: 'az_simple_past'};
+  if (/(acaq|əcək|acağ|əcəy)/u.test(a)) return {key: 'az_future'};
+  if (/^(otaq|otağı|otaqda|uşaq|uşağı|çörək|çörəyi|çiçək|çiçəyi)$/u.test(a)) return {key: 'az_soften'};
+  if (/lazım/u.test(a)) return {key: 'az_need'};
+  if (/(olar|olmaz)([.?, ]|$)/u.test(a)) return {key: 'az_permission'};
+  if (/(ma|mə|mayın|məyin)!$/u.test(a)) return {key: 'az_prohibit'};
+  if (a.endsWith('!')) return {key: 'az_command'};
+  const words = (ans || '').toLocaleLowerCase('az').split(/[^\p{L}]+/u);
+  if (/(?:tapa|gələ|gedə|danışa|oxuya|edə|görə) bil(?:ir|mir)/u.test(a)) return {key: 'az_ability'};
+  if (words.includes('başa')) return {key: 'az_understand'};
+  if (words.includes('bakıda') || words.includes('harada')) return {key: 'az_city'};
+  if (words.some(w => /^(?:gəlmir|getmir|bilmir|danışmır|işləmir|görmür|yaşamır|sevmir|yemir)/u.test(w))) {
+    return {key: 'az_present_negative'};
+  }
+  if (words.some(w => /^(?:gəlir|gedir|işləyir|danışır|bilir|görür)/u.test(w))) return {key: 'az_action'};
+  if (words.some(w => ['kitabı','çayı','maşını','şəhəri','qapını','masanı','kofeni','suyu','məktubu','evi'].includes(w))) {
+    return {key: 'az_name_tag'};
+  }
+  if (words.includes('necəsən') || words.includes('necəsiniz')) return {key: 'az_address'};
+  if (words.some(w => ['hazıram','hazırsan','hazırıq','hazırsınız','hazırdırlar','hazır'].includes(w))) {
+    return {key: 'az_person'};
+  }
+  if (words.includes('burada') || words.includes('orada')) return {key: 'az_place'};
+  if (words.some(w => ['kitablar','evlər','maşınlar','şəhərlər','dostlar','masalar','qapılar','otaqlar','sözlər'].includes(w))) {
+    return {key: 'az_plural'};
+  }
+}
+
+        }
 
         if (coachKey === 'fi') {
           // 1. Predicative Adjective shift: mahdollinen -> mahdollista, välttämätön -> välttämätöntä, tärkeä -> tärkeää (The Box Rule)
@@ -4327,8 +4448,8 @@
         return null;
       }
 
-      function getTeacherInsight(ans, en, prevAns, prevEn) {
-        var specific = getSpecificGrammarInsight(ans, en, prevAns, prevEn);
+      function getTeacherInsight(ans, en, prevAns, prevEn, promptId) {
+        var specific = getSpecificGrammarInsight(ans, en, prevAns, prevEn, promptId);
         if (specific && specific.text) return specific.text;
         var overlay = coachOverlay();
         if (overlay && overlay.fallback) return overlay.fallback;

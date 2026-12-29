@@ -1,0 +1,94 @@
+{
+  "nativeName": "fin dili",
+  "id": "az-fi",
+  "from": "az",
+  "to": "fi",
+  "order": 10000,
+  "title": "Azərbaycan dilindən fin dilinə",
+  "pause": "Dayan və cümləni fin dilində ucadan de",
+  "micro": "İpucunu Azərbaycan dilində oxu və fin dilində cavab ver.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "İlk addımlar",
+      "desc": "İstəklərini bildir, sual ver və cavablandır."
+    },
+    "sound_and_numbers": {
+      "desc": "Səsləri, sayları və saatı məşq et.",
+      "name": "Səslər və saylar"
+    },
+    "grammar_inventory": {
+      "name": "Qrammatika",
+      "desc": "Əvəzlikləri və feilləri cümlədə işlət."
+    },
+    "structural_expansion": {
+      "name": "Cümlə quruluşu",
+      "desc": "Şərt və xahiş bildirən cümlələr qur."
+    },
+    "conversational_flow": {
+      "name": "Gündəlik söhbət",
+      "desc": "Söhbətə başla və fikrini bildir."
+    },
+    "exam_certification": {
+      "name": "İmtahana hazırlıq",
+      "desc": "Rəsmi qiymətləndirmə olmadan gündəlik ünsiyyəti məşq et."
+    },
+    "master_dialogues": {
+      "name": "Dialoqlar",
+      "desc": "Qısa ifadələrdən söhbət qur və danışıq dilini nağıllarda, gündəlik dialoqlarda tanı."
+    },
+    "real_world_scenarios": {
+      "name": "Gündəlik həyatda",
+      "desc": "Yol soruşmağı, kömək istəməyi və sifariş verməyi məşq et."
+    },
+    "word_architecture": {
+      "name": "Sözlərin quruluşu",
+      "desc": "Eyniköklü sözləri, şəkilçiləri və mürəkkəb sözləri öyrən."
+    },
+    "register": {
+      "name": "Ədəbi dil və gündəlik danışıq",
+      "desc": "Eyni fikri müxtəlif şəraitdə necə ifadə edəcəyini məşq et."
+    }
+  },
+  "download": {
+    "title": "Azərbaycan dilindən fin dilinə",
+    "meta": "AZ → FI",
+    "desc": "İstəklərini bildir, sual ver və cavablandır.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "fin dili",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "bu odur",
+      "mümkün (vəziyyət haqqında)",
+      "Bu mümkündür."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Bu mümkündür.",
+        "Dərs 1 — Kimə nə vacibdir?"
+      ],
+      [
+        "Stage_02_",
+        "Kitab oxuyuram.",
+        "Dərs 1 — Kitabı oxuyuram, yoxsa oxuyub bitirmişəm?"
+      ],
+      [
+        "Stage_04_",
+        "Onu tapa bilmirəm.",
+        "Dərs 1 — Anlamaq və gözləmək"
+      ],
+      [
+        "Stage_07_",
+        "Onu sabah alacağam.",
+        "Dərs 1 — Sabahkı planlar"
+      ]
+    ]
+  },
+  "heldStages": 3
+}

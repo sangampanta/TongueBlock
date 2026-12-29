@@ -1,12 +1,16 @@
 # 03 — Build Pipeline
 
 `../Webpage/build.py` is the only code path that produces shippable HTML. It is a single-file Python 3 script
-with **no third-party imports** (`argparse`, `base64`, `datetime`, `json`, `os`, `pathlib`, `re`, `sys`).
+with **no third-party imports** (`argparse`, `base64`, `gzip`, `datetime`, `json`, `os`, `pathlib`, `re`, `sys`).
 
 ```bash
 cd <repo root>
 python3 Webpage/build.py
 ```
+
+The normal build discovers all 30 courses from `Languages/**/course.json`. Nineteen
+integrated overlays carry pair-specific journey and coach routes. Their held-stage counts
+come from `course.json`; the held lesson files stay outside the active overlays.
 
 Paths are resolved from `__file__`, so the script works from any working directory.
 
@@ -84,12 +88,12 @@ letter, 2–28 characters, and ≤3 words, are collected (deduplicated) into the
 
 `get_template()` builds the HTML skeleton in memory:
 
-1. Read `src/template.html`.
+1. Read `src/template.html` and retain the existing optional web-font links.
 2. Concatenate every `src/css/*.css` (glob sorted) and replace `/* __INLINE_CSS__ */`.
 3. Concatenate every `src/js/*.js` (glob sorted) and replace `/* __INLINE_JS__ */`.
 4. Base64-inline `icons/icon-{32,180,256}.png` as data URIs, replacing `__ICON_32__`, `__ICON_180__`, `__ICON_256__`.
 
-`main()` asserts the marker/canonical/title tokens are present in the skeleton and were substituted per artifact (a silent no-op replacement used to leave a standalone copy advertising every language), then writes the thirteen artifacts and finishes two bookkeeping steps:
+`main()` asserts the marker/canonical/title tokens are present in the skeleton and were substituted per artifact (a silent no-op replacement used to leave a standalone copy advertising every language), then writes 32 artifacts and finishes two bookkeeping steps. Every standalone embeds plain JSON. The 30-route full edition embeds deterministic gzip-compressed JSON as base64 and opens it with `DecompressionStream`:
 
 | Step | Why |
 |---|---|
@@ -105,7 +109,7 @@ Because CSS and JS are concatenated in **filename sort order**, the numeric pref
 
 | Target | Content | Written by |
 |---|---|---|
-| `Webpage/TongueBlock.html` | All languages | `main()` → `OUT` |
+| `Webpage/TongueBlock.html` | All courses in the selected build mode | `main()` → `OUT` |
 | `Webpage/index.html` | **The same string**, written a second time | `main()` → `index_file` |
 | `Webpage/standalone/TongueBlock_<Course>.html` | One course only, filename from the course's `standalone` token | Loop over `data["languages"]` |
 
@@ -205,7 +209,7 @@ trees and only those blobs something has actually read. Measure with `git count-
 `.git` sits on the Google Drive mount, where `du` once reported `.git/objects` as 36 KB while a 3.57 MB pack
 sat inside it.
 
-**Release snapshot (2026-12-28, `v2026.12.2801`, after compaction):** **0 loose objects**, **6,307 packed objects in 2 packs / 67.81 MiB `size-pack`**, and no garbage. The owner authorized deleting recoverable unreachable objects; `git gc --prune=now` completed and `git fsck` passed after removing Finder metadata from `.git/refs`. Before compaction, the store held 85 loose objects / 51.12 MiB and 6,255 packed objects in 4 packs / 73.76 MiB. The prior 2026-12-04 snapshot was **0 loose objects**, **2,571 packed objects in 1 pack / 14.33 MiB**.
+**Current local measurement (2026-12-29, `v2026.12.2905`, before this release commit):** `git count-objects -vH` reports **0 loose objects**, **2,640 packed objects in 2 packs / 20.09 MiB `size-pack`**, and no garbage; `git fsck` exits cleanly. The requested `git gc --prune=now` was blocked by automatic approval review because it can delete recoverable unreachable objects before staging. The previous 2026-12-28 snapshot was **0 loose objects**, **6,307 packed objects in 2 packs / 67.81 MiB** after compaction.
 
 The store is only reset below that by the fresh-clone swap in GitPushMD §4, which is measured separately:
 `.git` **216 KB / 240 objects / one 60.48 KiB pack, no blobs**, and reading one historical blob fetches
@@ -213,7 +217,7 @@ exactly that blob (`git show HEAD~1:log.md` → 209.19 KiB, store 448 KB / 241 o
 leaves the working tree alone, `main` stays level with `origin/main`, `git hash-object` matches
 `git rev-parse HEAD:<file>`, and `git fetch origin` is silent (GitPushMD §5).
 
-Loose objects are the normal growth pattern — every build rewrites the thirteen artifacts and nothing repacks
+Loose objects are the normal growth pattern — every build rewrites the generated artifacts and nothing repacks
 them — so plain `git gc --prune=now` is the routine step (piles of 20.46 MiB, 22.79 MiB, 6.17 MiB, 22 MB
 and today's 12.01 MiB were each cleared to **0 loose**). It never rewrites branch history: `HEAD` and its
 tree hash stay byte-identical, the working tree stays clean, `git fsck` passes and checkpoint refs survive. Loose-and-
@@ -296,4 +300,4 @@ megabyte once packed — which is why `.git` lands near 4 MB and no further squa
 
 ---
 
-_Verified: 2026-12-28 (`v2026.12.2801`) — current build and object-store measurements refreshed. Earlier: 2026-12-09 (`v2026.12.0903`) — standalone filenames follow the course pair. Earlier: 2026-12-04 (`v2026.12.0410`) — `__SITE_URL__` substitution, sitemap `<loc>` and `robots.txt` rewrite added._
+_Verified: 2026-12-29 (`v2026.12.2905`) — 32-artifact build, version checks and pre-commit object-store measurement refreshed. Earlier: 2026-12-09 (`v2026.12.0903`) — standalone filenames follow the course pair._

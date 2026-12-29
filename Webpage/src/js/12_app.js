@@ -323,7 +323,7 @@
 
       // Register Service Worker for PWA (only when served via HTTP/HTTPS)
       if ('serviceWorker' in navigator && (window.location.protocol === 'http:' || window.location.protocol === 'https:')) {
-        window.addEventListener('load', function () {
+        function registerWorker() {
           navigator.serviceWorker.register('./sw.js').then(function (reg) {
             // 1. If a new worker is already waiting from a previous background download
             if (reg.waiting && navigator.serviceWorker.controller) {
@@ -364,6 +364,8 @@
             refreshing = true;
             window.location.reload();
           });
-        });
+        }
+        if (document.readyState === 'complete') registerWorker();
+        else window.addEventListener('load', registerWorker);
       }
 

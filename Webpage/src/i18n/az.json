@@ -10,6 +10,7 @@
   "findCourse": "Kurs axtar…",
   "noCourseMatch": "«{q}» üzrə kurs tapılmadı",
   "levelsShort": "{n} səviyyə",
+  "heldStagesExcluded": "Gözləmədə · {n} mərhələ daxil edilməyib",
   "chooseLevel": "Kursa baxın · istənilən səviyyəni seçin",
   "chooseDiffLang": "Başqa dil seçin",
   "downloadOffline": "Oflayn tətbiqi yükləyin (.html)",

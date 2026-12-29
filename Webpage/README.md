@@ -13,13 +13,13 @@ Android — just open the file.
 
 | Path | Purpose |
 |---|---|
-| `TongueBlock.html` | **The complete app.** Self-contained: CSS, JS, and all courses embedded (~2.1 MB). |
+| `TongueBlock.html` | **The complete app.** Self-contained: CSS, JS, and all published courses embedded. |
 | `index.html` | Cloudflare Pages & PWA production entry point with service worker. |
-| `src/` | **Modular developer sources**: HTML skeleton (`template.html`), 11 CSS files (`css/`), 13 JS modules (`js/`). |
-| `standalone/` | **Ultra-lightweight single-language builds** (`TongueBlock_Finnish.html`, `TongueBlock_Estonian.html`, `TongueBlock_Nepali.html`) for phone offline copying. The Nepali file carries the extra romanised tier, so it is larger in proportion to its prompt count. |
+| `src/` | **Modular developer sources**: HTML skeleton (`template.html`), 12 CSS files (`css/`), 17 JS modules (`js/`). |
+| `standalone/` | One self-contained HTML file per course (30 files). |
 | `build.py` | Build compiler: inlines `src/` modular sources + curriculum data into single-file targets. |
 | `next_version.py` | Version helper for the strict `vYYYY.MM.DDNN` scheme (system date + that date's build number): prints the next version, `--apply` writes it to all four locations, `--check` validates the current one. |
-| `verify_prompts.py` | Prompt-parity audit: compares every authored Markdown prompt row against the prompts shipped in all five artifacts, per language/level/lesson (`--per-lesson`, `--json`). Exits non-zero on any loss. |
+| `verify_prompts.py` | Prompt-parity audit: compares every authored Markdown prompt row against the prompts shipped in each artifact, per language/level/lesson (`--per-lesson`, `--json`). Exits non-zero on any loss. |
 | `manifest.json` & `sw.js` | Progressive Web App manifest and offline service worker. |
 
 ## Using the app
@@ -33,12 +33,11 @@ Android — just open the file.
 
 ## Rebuilding after content changes
 
-Course content lives in the markdown files under `../Languages/Finnish/` and
-`../Languages/Estonian/`. After editing them, regenerate the app:
+Published course content lives under `../Languages/`. After editing it, regenerate the app:
 
 ```bash
 python3 build.py
-python3 verify_prompts.py   # every authored prompt row must reach all five artifacts
+python3 verify_prompts.py   # every authored prompt row must reach every artifact
 ```
 
 The local build bumps the version once by default, in the strict `vYYYY.MM.DDNN`
@@ -52,6 +51,9 @@ python3 build.py --no-bump
 
 Adding a language = add a `Languages/<Language>/` folder with the same level structure, a
 `language.json` profile and a `course.json`; `build.py` discovers courses from these files.
+
+All 30 course overlays are under `../Languages/` and are included by the normal build.
+The newly integrated routes retain preview labels, and held stages are excluded pending review.
 
 ## Content mapping
 

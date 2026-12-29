@@ -6,7 +6,10 @@ const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'Webpage/index.html'), 'utf8');
-const course = JSON.parse(html.match(/window\.COURSE_DATA = (\{.*\});/)[1]);
+const embedded = JSON.parse(html.match(/var embedded = ([^\n]*);/)[1]);
+const course = typeof embedded === 'string'
+  ? JSON.parse(require('node:zlib').gunzipSync(Buffer.from(embedded, 'base64')))
+  : embedded;
 // Every compiled course, in build order — the course list comes from the curriculum folders.
 const COURSE_IDS = course.languages.map(l => l.id);
 // Courses still being authored on the any-to-any branch: their later levels do not exist yet, so the

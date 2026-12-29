@@ -151,7 +151,12 @@ def overlay_coach_audit():
     for c in courses:
         coach = c["_coach"]
         branch = c["to"] if c["to"] != "en" else c["id"]
-        expected = triggers.get(branch, [])
+        expected = list(triggers.get(branch, []))
+        if "_journey" in c:
+            import json
+            folder = ROOT.parent / "Languages" / c["folder"]
+            routes = folder / "coach_routes.json"
+            expected = sorted(set(expected) | set(json.loads(routes.read_text())[branch]))
         given = coach.get("insights", {})
         allowed = {c["from"], c["to"]}
         for key, ins in given.items():

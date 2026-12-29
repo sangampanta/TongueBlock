@@ -36,22 +36,22 @@ rule is AGENTS.md §5.
 ## Data flow
 
 ```
-Languages/<Language>/<Level>/Stage_*.md          ← human-authored source of truth
+Languages/<Language>/<Level>/Stage_*.md          ← published curriculum source
         │
         │  python3 Webpage/build.py   → parse_md() per file
         ▼
 COURSE_DATA {
-  version, built,
+  version, built, privatePreview,
   languages[] → levels[] → days[] → { prompts[], guide[], notes[], chips[] }
 }
         │
-        │  safe_json_dumps() → replaces the __COURSE_DATA__ marker in src/template.html
+        │  gzip + base64 for the 30-route full edition; plain JSON per standalone
         ▼
 single-file HTML  (CSS + JS + data all inlined)
         │
         ├── Webpage/TongueBlock.html                     all languages — offline file:// use
         ├── Webpage/index.html                           byte-identical clone — Cloudflare Pages / PWA entry
-        └── Webpage/standalone/TongueBlock_<Course>.html one per course (11) — lightweight phone copy:
+        └── Webpage/standalone/TongueBlock_<Course>.html one per course (30) — lightweight phone copy:
                                                           `<Target>` for an English-taught course
                                                           (`TongueBlock_Finnish.html`), otherwise
                                                           `<Source>_to_<Target>`
@@ -69,7 +69,7 @@ TongueBlock/
 ├── wrangler.toml              Cloudflare Pages config → pages_build_output_dir = "Webpage"
 ├── .agent/                    ← this architecture map (documentation only, never built)
 ├── 00-Documentation/          Human-only manual documentation (changelog + User Manual)
-├── 00-Development/            Design specs, research briefs and rollout plans (gitignored — local only, not shipped, not build inputs)
+├── 00-Development/            Gitignored local plans and integration history; not a build input
 ├── Languages/                 Curriculum source
 │   ├── Finnish/               README.md and Sources.md are compiler-ignored
 │   ├── Estonian/              Mirrors Finnish structure exactly for the shared levels
@@ -108,13 +108,12 @@ TongueBlock/
 |---|---|---|
 | `Webpage/TongueBlock.html` | Direct `file://` open on any device | All languages inlined |
 | `Webpage/index.html` | Cloudflare Pages, PWA install | Byte-identical clone of the above |
-| `Webpage/standalone/TongueBlock_{Finnish,Estonian,Nepali,Spanish,Azerbaijani}.html` | Phone offline copy for an English speaker | One English-taught course |
-| `Webpage/standalone/TongueBlock_{Finnish,Estonian,Spanish,Nepali,Azerbaijani}_to_English.html` | Phone offline copy for a speaker of that language | English course taught in that language |
-| `Webpage/standalone/TongueBlock_Azerbaijani_to_Estonian.html` | Phone offline copy for an Azerbaijani speaker | The first cross-pair course (`az-et`) |
+| `Webpage/standalone/TongueBlock_<Target>.html` | Phone offline copy for an English speaker | One English-taught target course |
+| `Webpage/standalone/TongueBlock_<Source>_to_<Target>.html` | Phone offline copy for a speaker of any of the other five languages | One directed pair course |
 
 Byte sizes for the current build are recorded once, in the build stamp at the foot of [`README.md`](./README.md).
 
-All thirteen are **generated artifacts**. Editing them by hand is lost work — change `src/` or `Languages/` and rebuild.
+All 32 HTML files are **generated artifacts**. Editing them by hand is lost work — change `src/` or `Languages/` and rebuild.
 
 ## Technology stack
 

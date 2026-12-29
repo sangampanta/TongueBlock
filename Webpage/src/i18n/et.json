@@ -10,6 +10,7 @@
   "findCourse": "Otsi kursust…",
   "noCourseMatch": "Ükski kursus ei vasta otsingule „{q}”",
   "levelsShort": "{n} taset",
+  "heldStagesExcluded": "Ootel · {n} etappi välja jäetud",
   "chooseLevel": "Sirvi kursust · vali tase",
   "chooseDiffLang": "Vali teine keel",
   "downloadOffline": "Laadi alla võrguühenduseta äpp (.html)",

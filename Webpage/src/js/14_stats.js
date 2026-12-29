@@ -34,7 +34,7 @@ var Stats = (function () {
   var lastFetchAt = 0;
 
   function endpointUrl() {
-    return (isOnlineHost() ? '' : STATS_API_ORIGIN) + '/api/stats';
+    return PRIVATE_INTEGRATION ? '' : (isOnlineHost() ? '' : STATS_API_ORIGIN) + '/api/stats';
   }
 
   function isOnlineHost() {
@@ -51,7 +51,7 @@ var Stats = (function () {
      so a caller can distinguish "will be counted" from "suppressed" (Do Not Track, offline,
      or a browser with neither `sendBeacon` nor `fetch`). */
   function track(category, action) {
-    if (!category || !action) return false;
+    if (!endpointUrl() || !category || !action) return false;
     if (dntActive()) return false;
     /* A failed POST is invisible to the learner but shows up in the console as a network
        error on every tap while the device is offline, so queue nothing at all. */
@@ -209,7 +209,7 @@ var Stats = (function () {
 
     var endpoint = endpointUrl();
 
-    if (typeof navigator.onLine === 'boolean' && !navigator.onLine) {
+    if (!endpoint || (typeof navigator.onLine === 'boolean' && !navigator.onLine)) {
       if (callback) callback(cached, false);
       return;
     }

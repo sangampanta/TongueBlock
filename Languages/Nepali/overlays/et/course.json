@@ -1,0 +1,95 @@
+{
+  "nativeName": "nepali keel",
+  "id": "et-ne",
+  "from": "et",
+  "to": "ne",
+  "order": 10000,
+  "title": "Eelvaade eesti keelest nepali keelde",
+  "pause": "Peatu ja ütle lause valjusti nepali keeles",
+  "micro": "Loe eestikeelset vihjet ja vasta nepali keeles.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Põhitõed",
+      "desc": "Nimeta asju, kirjelda asukohta ja vali sobiv kõneviis."
+    },
+    "sound_and_numbers": {
+      "desc": "Harjuta hääldust, arve ja kellaaegu.",
+      "name": "Häälikud ja arvud"
+    },
+    "grammar_inventory": {
+      "name": "Grammatika",
+      "desc": "Harjuta asesõnu, tegusõnu ja küsimusi."
+    },
+    "structural_expansion": {
+      "name": "Keerukamad laused",
+      "desc": "Harjuta tingimuste, soovide ja palvete väljendamist."
+    },
+    "conversational_flow": {
+      "name": "Igapäevane vestlus",
+      "desc": "Tervita, küsi ja avalda oma arvamust."
+    },
+    "exam_certification": {
+      "name": "Eksamiharjutused",
+      "desc": "Harjuta keelekasutust ilma ametliku hindamiseta."
+    },
+    "master_dialogues": {
+      "name": "Vestlused ja lood",
+      "desc": "Vaheta mõtteid ja jutusta lugusid."
+    },
+    "real_world_scenarios": {
+      "name": "Igapäevaolukorrad",
+      "desc": "Harjuta suhtlemist kohtumistel ja teeninduses."
+    },
+    "word_architecture": {
+      "name": "Sõnamoodustus",
+      "desc": "Uuri sõnaperesid, liiteid ja sõnaühendeid."
+    },
+    "register": {
+      "name": "Kõne- ja kirjakeel",
+      "desc": "Võrdle argivestlust ja kirjakeelt."
+    }
+  },
+  "download": {
+    "title": "Eelvaade eesti keelest nepali keelde",
+    "meta": "ET → NE",
+    "desc": "Nimeta asju, kirjelda asukohta ja vali sobiv kõneviis.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "nepali keel",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "see siin",
+      "on (ütled, mis miski on)",
+      "maja",
+      "See on maja."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "See on maja.",
+        "1. õppetund — Mis see on?"
+      ],
+      [
+        "Stage_02_",
+        "Ma olen kodus.",
+        "1. õppetund — Kodus, koolis või tööl"
+      ],
+      [
+        "Stage_04_",
+        "Ma lähen koju.",
+        "1. õppetund — Mida sa täna teed?"
+      ],
+      [
+        "Stage_07_",
+        "Ma söön praegu riisi.",
+        "1. õppetund — Mis sul praegu käsil on?"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

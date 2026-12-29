@@ -1,0 +1,94 @@
+{
+  "nativeName": "estonio",
+  "id": "es-et",
+  "from": "es",
+  "to": "et",
+  "order": 10000,
+  "title": "Vista previa del español al estonio",
+  "pause": "Haz una pausa y dilo en voz alta en estonio",
+  "micro": "Lee la pista en español y responde en estonio.",
+  "levels": {
+    "foundation_blocks": {
+      "name": "Fundamentos",
+      "desc": "Explica para quién es algo y propón ir a una cafetería."
+    },
+    "sound_and_numbers": {
+      "desc": "Distingue sonidos y practica cantidades, fechas y horas.",
+      "name": "Sonidos y números"
+    },
+    "grammar_inventory": {
+      "name": "Gramática",
+      "desc": "Practica pronombres, formas verbales y preguntas."
+    },
+    "structural_expansion": {
+      "name": "Estructuras complejas",
+      "desc": "Combina condiciones, acciones y puntos de vista."
+    },
+    "conversational_flow": {
+      "name": "Conversación",
+      "desc": "Saluda, opina y participa en conversaciones cotidianas."
+    },
+    "exam_certification": {
+      "name": "Práctica de examen",
+      "desc": "Simulaciones sin acreditación oficial."
+    },
+    "master_dialogues": {
+      "name": "Diálogos y relatos",
+      "desc": "Alterna voces y cuenta historias."
+    },
+    "real_world_scenarios": {
+      "name": "Situaciones cotidianas",
+      "desc": "Practica encuentros y gestiones en azerbaiyano."
+    },
+    "word_architecture": {
+      "name": "Formación de palabras",
+      "desc": "Reconoce raíces y sufijos en contexto."
+    },
+    "register": {
+      "name": "Registros",
+      "desc": "Compara el habla y la escritura."
+    }
+  },
+  "download": {
+    "title": "Vista previa del español al estonio",
+    "meta": "ES → ET",
+    "desc": "Explica para quién es algo y propón ir a una cafetería.",
+    "button": "HTML"
+  },
+  "journey": {
+    "place": "estonio",
+    "stages": [
+      "Stage_01_",
+      "Stage_02_",
+      "Stage_03_"
+    ],
+    "demo": [
+      "esto es",
+      "posible",
+      "Esto es posible."
+    ],
+    "checks": [
+      [
+        "Stage_01_",
+        "Esto es posible.",
+        "Lección 1 — ¿Para quién?"
+      ],
+      [
+        "Stage_02_",
+        "Estoy leyendo un libro.",
+        "Lección 1 — Leer y terminar"
+      ],
+      [
+        "Stage_04_",
+        "No lo encuentro.",
+        "Lección 1 — Entender y buscar"
+      ],
+      [
+        "Stage_07_",
+        "Lo compraré mañana.",
+        "Lección 1 — Una cita para mañana"
+      ]
+    ]
+  },
+  "heldStages": 0
+}

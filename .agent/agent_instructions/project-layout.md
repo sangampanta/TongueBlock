@@ -75,7 +75,7 @@ Adaptations from the template pack, and why:
 | What the app is and how to use it | [`../../00-Documentation/User Manual/User-Manual.md`](../../00-Documentation/User%20Manual/User-Manual.md) (+ `.html`) | link to it |
 | What shipped in release X | [`../../00-Documentation/changelog.md`](../../00-Documentation/changelog.md) | link to it |
 | How the system is built and wired (modules, data flow, contracts) | [`../README.md`](../README.md) + `../01-…08-*.md` | link to it |
-| What happened in a work round | [`../../log.md`](../../log.md) | link to it |
+| What happened in a work round | private local `log.md` | keep it out of public links |
 | The current version number | the four version files (`01_constants.js`, `sw.js`, `template.html` ×2) | read it there; never from a document |
 | How to build / verify / bump | [`../03-build-pipeline.md`](../03-build-pipeline.md) | link to it |
 | How to commit and push | [`GitPushMD.md`](./GitPushMD.md) | link to it |

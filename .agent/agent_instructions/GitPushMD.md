@@ -58,7 +58,8 @@ git reflog expire --expire=now --all && git gc --prune=now   # drop old reflogs 
 | `Webpage/TongueBlock.html`, `Webpage/standalone/*.html` | ✅ | the downloadable offline copies |
 | `Webpage/sw.js`, `manifest.json`, `icons/` | ✅ | PWA layer (service worker caches by version) |
 | `functions/**`, `wrangler.toml`, `_headers` | ✅ | edge/TTS layer |
-| `.agent/**`, `00-Documentation/**`, `log.md` | ✅ | documentation and history |
+| `.agent/**`, `00-Documentation/**` | ✅ | public documentation and release notes |
+| `log.md` | ❌ | private local work history; intentionally gitignored |
 | `00-Development/**` | ❌ | gitignored internal working notes — local only |
 | `.DS_Store` | ❌ | already in `.gitignore`; Finder junk |
 
@@ -120,7 +121,7 @@ find .git -name .DS_Store -delete
 git gc --prune=now
 
 # 3. Review tree — ensure ONLY absolutely necessary workspace files are present
-git status                  # expect the five artifacts + sources + log.md — no accidental scratch files
+git status                  # expect generated artifacts, sources and public docs — no accidental scratch files
 
 # 4. Commit and push (push ONLY with explicit permission and after steps 1 & 2 pass)
 git add -A
